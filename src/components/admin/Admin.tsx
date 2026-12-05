@@ -219,7 +219,8 @@ function PlaceEditor({ initial, data, act, onDone }: { initial: Restaurant; data
   const isNew = !data.restaurants.some((x) => x.id === initial.id) || !initial.id;
   const set = <K extends keyof Restaurant>(k: K, v: Restaurant[K]) => setR((p) => ({ ...p, [k]: v }));
   const [photo, setPhoto] = useState<Partial<Photo>>({});
-  const [social, setSocial] = useState({ platform: "instagram", url: "", official: true });
+  const [social, setSocial] = useState({ platform: "instagram", url: "", official: true, label: "" });
+  const [embed, setEmbed] = useState({ url: "", credit: "", dishId: "" });
 
   const save = async () => {
     const id = r.id || `${r.cityId}-${r.name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`;
@@ -318,11 +319,40 @@ function PlaceEditor({ initial, data, act, onDone }: { initial: Restaurant; data
           </p>
         ))}
         <div className="grid gap-2 md:grid-cols-[160px_1fr_auto_auto]">
-          <Select label="Platform" value={social.platform} options={["instagram", "facebook", "website", "youtube", "x", "zomato", "swiggy", "other"]} onChange={(v) => setSocial({ ...social, platform: v })} />
+          <Select label="Platform" value={social.platform} options={["instagram", "facebook", "website", "youtube", "x", "zomato", "swiggy", "eazydiner", "magicpin", "lbb", "other"]} onChange={(v) => setSocial({ ...social, platform: v })} />
           <Field label="URL" value={social.url} onChange={(v) => setSocial({ ...social, url: v })} />
           <Check label="Official" checked={social.official} onChange={(v) => setSocial({ ...social, official: v })} />
-          <button type="button" className="btn self-end !text-sm" disabled={!social.url} onClick={() => { set("socials", [...r.socials, social as Restaurant["socials"][number]]); setSocial({ ...social, url: "" }); }}>Add</button>
+          <button type="button" className="btn self-end !text-sm" disabled={!social.url} onClick={() => { set("socials", [...r.socials, { ...social, label: social.label || undefined } as Restaurant["socials"][number]]); setSocial({ ...social, url: "", label: "" }); }}>Add</button>
         </div>
+        <Field label="Label (optional, e.g. 'Swiggy (order online)')" value={social.label} onChange={(v) => setSocial({ ...social, label: v })} />
+      </fieldset>
+
+      <fieldset className="space-y-2 rounded-2xl border-2 border-line p-3">
+        <legend className="px-1 text-sm font-bold">🎞️ Embedded posts (public Instagram posts/reels, YouTube videos)</legend>
+        {(r.embeds ?? []).map((e) => (
+          <p key={e.id} className="text-sm">
+            {e.kind}: {e.url} · by {e.credit}{e.dishId ? ` · ${e.dishId}` : ""}{" "}
+            <button type="button" className="text-tomato underline" onClick={() => set("embeds", (r.embeds ?? []).filter((x) => x.id !== e.id))}>remove</button>
+          </p>
+        ))}
+        <div className="grid gap-2 md:grid-cols-[1fr_200px_180px_auto]">
+          <Field label="Post / reel / video URL" value={embed.url} onChange={(v) => setEmbed({ ...embed, url: v })} />
+          <Field label="Credit (account or channel)" value={embed.credit} onChange={(v) => setEmbed({ ...embed, credit: v })} />
+          <Select label="Shows dish" value={embed.dishId} options={["", ...data.dishes.map((d) => d.id)]} onChange={(v) => setEmbed({ ...embed, dishId: v })} />
+          <button
+            type="button"
+            className="btn self-end !text-sm disabled:opacity-40"
+            disabled={!embed.url || !embed.credit}
+            onClick={() => {
+              const kind = /instagram\.com/.test(embed.url) ? "instagram" : "youtube";
+              set("embeds", [...(r.embeds ?? []), { id: uid(), kind, url: embed.url, credit: embed.credit, dishId: embed.dishId || undefined, addedOn: today() }]);
+              setEmbed({ url: "", credit: "", dishId: "" });
+            }}
+          >
+            Add
+          </button>
+        </div>
+        <p className="text-xs text-ink-soft">Shown through the platform&apos;s own embed player, credited to the poster. Only public posts; remove on request.</p>
       </fieldset>
 
       <div className="flex flex-wrap gap-2">

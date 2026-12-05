@@ -35,7 +35,7 @@ export default function BrandPage() {
           <p className="eyebrow">Brand kit v1</p>
           <h1 className="display text-6xl md:text-7xl">Meet <Wordmark /></h1>
           <p className="mt-3 text-lg text-ink-soft">
-            A sleepy, satisfied elephant leaning on a burger it absolutely did not share. Half food-startup, half street-food zine,
+            An elephant hugging a giant burger like the love of its life, eyes shut, hearts floating. It is not sharing. Half food-startup, half street-food zine,
             all appetite. Sticker outlines, hard shadows, warm colours.
           </p>
         </div>

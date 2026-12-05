@@ -38,7 +38,7 @@ export default async function Home() {
           <div className="absolute inset-6 -z-10 rotate-3 rounded-[40px] border-[3px] border-line bg-tomato" />
           <div className="sticker -rotate-2 p-6">
             <Mascot className="w-full" />
-            <p className="mt-2 text-center font-mono text-xs text-ink-soft">psst, poke the elephant</p>
+            <p className="mt-2 text-center font-mono text-xs text-ink-soft">psst, poke the elephant (it really loves that burger)</p>
           </div>
         </div>
       </section>

@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="FoOdLY icon">
-  <path d="M14 96 Q14 52 60 50 Q106 52 106 96 Z" fill="#D9621F" stroke="#1C120C" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M14 96 q8 -8 16 0 q8 -8 16 0 q8 -8 16 0 q8 -8 16 0 q8 -8 16 0 q6 -6 12 0 l0 6 L14 102 Z" fill="#6DBE45" stroke="#1C120C" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-  <rect x="12" y="100" width="96" height="12" rx="6" fill="#5A3A26" stroke="#1C120C" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M40 28 Q8 22 10 52 Q12 74 38 66 Z" fill="#A99FBC" stroke="#1C120C" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="58" cy="50" r="26" fill="#A99FBC" stroke="#1C120C" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M62 70 C 62 82, 76 88, 86 80" fill="none" stroke="#1C120C" stroke-width="15" stroke-linecap="round"/>
-  <path d="M62 70 C 62 82, 76 88, 86 80" fill="none" stroke="#A99FBC" stroke-width="8" stroke-linecap="round"/>
-  <path d="M46 48 q5 5 10 0 M64 46 q5 5 10 0" fill="none" stroke="#1C120C" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="44" cy="58" r="4.5" fill="#F49A8C"/><circle cx="76" cy="56" r="4.5" fill="#F49A8C"/>
-  <g fill="#FFF4E0" font-family="'Bricolage Grotesque','Arial Black',sans-serif" font-weight="800">
-    <text x="86" y="30" font-size="16">z</text><text x="98" y="16" font-size="12">z</text>
-  </g>
+  <path d="M28 42 Q2 38 4 66 Q8 88 30 80 Z" fill="#A99FBC" stroke="#1C120C" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M22 96 Q22 54 66 52 Q112 54 112 96 Z" fill="#D9621F" stroke="#1C120C" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M22 96 q8 -8 15 0 q8 -8 15 0 q8 -8 15 0 q8 -8 15 0 q8 -8 15 0 q8 -8 15 0 l0 6 L22 102 Z" fill="#6DBE45" stroke="#1C120C" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="20" y="100" width="94" height="12" rx="6" fill="#5A3A26" stroke="#1C120C" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <g fill="#FFF4E0" stroke="#1C120C" stroke-width="1.2"><ellipse cx="84" cy="80" rx="3" ry="1.8"/><ellipse cx="96" cy="88" rx="3" ry="1.8"/><ellipse cx="74" cy="90" rx="3" ry="1.8"/></g>
+  <circle cx="40" cy="64" r="25" fill="#A99FBC" stroke="#1C120C" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M58 72 C 68 50, 90 40, 104 50 C 113 57, 111 68, 103 70" fill="none" stroke="#1C120C" stroke-width="15" stroke-linecap="round"/>
+  <path d="M58 72 C 68 50, 90 40, 104 50 C 113 57, 111 68, 103 70" fill="none" stroke="#A99FBC" stroke-width="8" stroke-linecap="round"/>
+  <path d="M28 62 q5 -6 10 0 M44 59 q5 -6 10 0" fill="none" stroke="#1C120C" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M36 74 q5 5 10 0" fill="none" stroke="#1C120C" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="28" cy="72" r="4.5" fill="#F49A8C"/><circle cx="54" cy="68" r="4" fill="#F49A8C"/>
+  <path class="" transform="translate(98 22) scale(1.6666666666666667)" d="M0 -3 C0 -8 -7 -8 -7 -3 C-7 2 0 6 0 9 C0 6 7 2 7 -3 C7 -8 0 -8 0 -3Z" fill="#E8432E" stroke="#1C120C" stroke-width="1.2" stroke-linejoin="round"/>
 </svg>

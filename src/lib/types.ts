@@ -74,9 +74,24 @@ export interface Hours {
 }
 
 export interface SocialLink {
-  platform: "instagram" | "facebook" | "website" | "youtube" | "x" | "zomato" | "swiggy" | "other";
+  platform: "instagram" | "facebook" | "website" | "youtube" | "x" | "zomato" | "swiggy" | "eazydiner" | "magicpin" | "lbb" | "other";
   url: string;
+  /** Run by the restaurant itself (vs a listing/directory page about it). */
   official: boolean;
+  label?: string;
+}
+
+/**
+ * A public post shown through the platform's own embed player. The content stays
+ * hosted by Instagram/YouTube and credited to its owner; we never copy the image.
+ */
+export interface Embed {
+  id: string;
+  kind: "instagram" | "youtube";
+  url: string;
+  dishId?: string;
+  credit: string; // account or channel name
+  addedOn: string;
 }
 
 export interface Restaurant {
@@ -97,6 +112,7 @@ export interface Restaurant {
   /** Supplementary only. Never an input to the FoOdLY score. */
   googleRating?: { value: number; count: number; checkedOn: string };
   photos: Photo[];
+  embeds?: Embed[];
   tags: string[];
   researchStatus: "verified" | "partially-verified" | "needs-research";
   updatedOn: string;

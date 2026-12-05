@@ -3,13 +3,13 @@
 import { useState } from "react";
 import { mascotSvg, iconSvg, type BrandMode } from "@/brand/art";
 
-/** The sleepy elephant. Click to poke it awake for a second. */
+/** The burger-hugging elephant. Poke it for an extra-tight squeeze and a burst of hearts. */
 export function Mascot({ className = "", mode = "light" }: { className?: string; mode?: BrandMode }) {
   const [awake, setAwake] = useState(false);
   return (
     <button
       type="button"
-      aria-label="Poke the FoOdLY elephant"
+      aria-label="Give the FoOdLY elephant a poke"
       onClick={() => {
         setAwake(true);
         setTimeout(() => setAwake(false), 1400);

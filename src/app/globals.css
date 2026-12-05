@@ -160,15 +160,19 @@ body {
 
 /* ---------- Mascot motion (CSS so it also works in static SVG) ---------- */
 .fl-belly {
-  transform-origin: 92px 186px;
+  transform-origin: 78px 182px;
   animation: fl-breathe 3.6s ease-in-out infinite;
 }
 .fl-head {
-  transform-origin: 96px 120px;
-  animation: fl-nod 3.6s ease-in-out infinite;
+  transform-origin: 110px 110px;
+  animation: fl-nuzzle 3.6s ease-in-out infinite;
+}
+.fl-arm {
+  transform-origin: 92px 132px;
+  animation: fl-squeeze 3.6s ease-in-out infinite;
 }
 .fl-ear {
-  transform-origin: 58px 94px;
+  transform-origin: 82px 90px;
   animation: fl-ear 7s ease-in-out infinite;
 }
 .fl-z {
@@ -182,8 +186,10 @@ body {
   animation-delay: 1.2s;
 }
 .mascot-awake .fl-z {
-  animation: none;
-  opacity: 0;
+  animation: fl-float 0.9s ease-out 2;
+}
+.mascot-awake .fl-arm {
+  animation: fl-squeeze 0.3s ease-in-out 3;
 }
 .mascot-awake .fl-head {
   animation: fl-startle 0.6s ease-out;
@@ -206,6 +212,24 @@ body {
     transform: rotate(3deg) translateY(2px);
   }
 }
+@keyframes fl-nuzzle {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(-3deg) translateX(2px);
+  }
+}
+@keyframes fl-squeeze {
+  0%,
+  100% {
+    transform: scaleX(1);
+  }
+  50% {
+    transform: scaleX(1.03);
+  }
+}
 @keyframes fl-ear {
   0%,
   86%,
@@ -222,19 +246,19 @@ body {
 @keyframes fl-float {
   0% {
     opacity: 0;
-    transform: translate(0, 8px);
+    translate: 0 8px;
   }
   30% {
     opacity: 1;
   }
   100% {
     opacity: 0;
-    transform: translate(-8px, -14px);
+    translate: -6px -16px;
   }
 }
 @keyframes fl-startle {
   30% {
-    transform: rotate(-8deg) translateY(-6px);
+    transform: rotate(-6deg) translate(-4px, -4px);
   }
 }
 
@@ -264,6 +288,4 @@ body {
   scrollbar-width: none;
 }
 
-.dark .fl-zzz {
-  fill: var(--cream);
-}
+

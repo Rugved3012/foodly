@@ -18,7 +18,26 @@
         "basis": "editorial-estimate",
         "note": "Listing reviews describe it as crowded for its small size, with slow service at times (unverified)."
       },
-      "socials": [],
+      "socials": [
+        {
+          "platform": "lbb",
+          "url": "https://lbb.in/places/Tawa-Street-pune-3d5dd0",
+          "official": false,
+          "label": "LBB place page"
+        },
+        {
+          "platform": "lbb",
+          "url": "https://lbb.in/pune/tawa-street-restaurants-in-vimannagar-pune",
+          "official": false,
+          "label": "LBB: North Indian in Viman Nagar"
+        },
+        {
+          "platform": "other",
+          "url": "https://yappe.in/maharashtra/pune/tawa-street/354239",
+          "official": false,
+          "label": "Yappe listing"
+        }
+      ],
       "photos": [],
       "tags": [
         "north-indian",
@@ -40,7 +59,26 @@
         "currency": "INR",
         "basis": "editorial-estimate"
       },
-      "socials": [],
+      "socials": [
+        {
+          "platform": "swiggy",
+          "url": "https://www.swiggy.com/restaurants/delhi-kitchen-dp-road-aundh-pune-7415",
+          "official": false,
+          "label": "Swiggy (order online)"
+        },
+        {
+          "platform": "eazydiner",
+          "url": "https://www.eazydiner.com/pune/delhi-kitchen-aundh-pune-500130/menu",
+          "official": false,
+          "label": "EazyDiner menu"
+        },
+        {
+          "platform": "lbb",
+          "url": "https://lbb.in/places/Delhi-Kitchen-aundh-79f40d",
+          "official": false,
+          "label": "LBB place page"
+        }
+      ],
       "photos": [],
       "tags": [
         "punjabi"
@@ -61,7 +99,32 @@
         "currency": "INR",
         "basis": "editorial-estimate"
       },
-      "socials": [],
+      "socials": [
+        {
+          "platform": "magicpin",
+          "url": "https://magicpin.in/Pune/Kothrud/Restaurant/Goila-Butter-Chicken/store/15810b8",
+          "official": false,
+          "label": "magicpin: Kothrud kitchen"
+        },
+        {
+          "platform": "magicpin",
+          "url": "https://magicpin.in/Pune/Baner-Gaon/Restaurant/Goila-Butter-Chicken/store/15810b7/reviews",
+          "official": false,
+          "label": "magicpin: Baner kitchen"
+        },
+        {
+          "platform": "lbb",
+          "url": "https://lbb.in/places/Goila-Butter-Chicken-80d559",
+          "official": false,
+          "label": "LBB place page"
+        },
+        {
+          "platform": "other",
+          "url": "https://www.punekarnews.in/?p=152707",
+          "official": false,
+          "label": "Punekar News: Pune launch (2023)"
+        }
+      ],
       "photos": [],
       "tags": [
         "chain",

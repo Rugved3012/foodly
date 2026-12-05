@@ -1,0 +1,10 @@
+docs/
+research/
+scripts/
+supabase/
+*.md
+!README.md
+vitest.config.mts
+*.test.ts
+.env*
+!.env.example

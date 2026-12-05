@@ -10,6 +10,7 @@ const spaceMono = Space_Mono({ variable: "--font-space-mono", subsets: ["latin"]
 
 export const metadata: Metadata = {
   title: { default: "FoOdLY: Discover the real taste of every city", template: "%s · FoOdLY" },
+  authors: [{ name: "Rugved Korhale" }, { name: "Nikita Kaner" }],
   description:
     "City-by-city, dish-by-dish rankings of the places locals actually recommend: street stalls, hidden gems and local legends.",
 };
@@ -51,6 +52,20 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             </Link>
             <span className="text-ink-soft">
               Rankings never use Google ratings as an input. Estimates are labelled as estimates.
+            </span>
+            <span className="w-full text-ink-soft">
+              Built by{" "}
+              <a href="https://www.linkedin.com/in/rugved-korhale-302168353/" target="_blank" rel="noopener noreferrer" className="font-bold underline">
+                Rugved Korhale
+              </a>{" "}
+              &amp;{" "}
+              <a href="https://www.linkedin.com/in/nikita-kaner-5535a22a2/" target="_blank" rel="noopener noreferrer" className="font-bold underline">
+                Nikita Kaner
+              </a>{" "}
+              · © 2026 · MIT licence ·{" "}
+              <a href="https://rugved-nikita.vercel.app" target="_blank" rel="noopener noreferrer" className="font-bold underline">
+                More of our projects
+              </a>
             </span>
           </div>
         </footer>

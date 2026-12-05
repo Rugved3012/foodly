@@ -1,7 +1,20 @@
 {
   "name": "foodly",
   "version": "0.1.0",
+  "description": "FoOdLY: a city-by-city, dish-by-dish food guide with evidence-based rankings.",
   "private": true,
+  "license": "MIT",
+  "author": "Rugved Korhale and Nikita Kaner",
+  "contributors": [
+    {
+      "name": "Rugved Korhale",
+      "url": "https://github.com/Rugved3012"
+    },
+    {
+      "name": "Nikita Kaner",
+      "url": "https://github.com/nikitaa679"
+    }
+  ],
   "scripts": {
     "dev": "next dev",
     "build": "next build",

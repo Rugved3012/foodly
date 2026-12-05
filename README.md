@@ -88,6 +88,22 @@ Instagram: the official Graph API only covers business accounts you manage, so r
 - [x] Phase 3 (engine): configurable evidence-based ranking, confidence, crowd meter, bill estimates
 - [x] Phase 4: roulette, hidden gems, favourites, bucket list, been there, maps, recommendations
 - [x] Phase 5 (structure): Mumbai beta, Diveagar destination with Rane Bandhu Khanawal
-- [ ] Research pass for each Pune board; licensed photos; verified hours, prices, coordinates
+- [x] First research pass on every Pune and Mumbai board
+- [ ] Human verification of sources; licensed photos; verified hours, prices, coordinates
 - [ ] Image uploads to storage/CDN (Supabase Storage or Vercel Blob) with moderation
 - [ ] Accounts to sync personal lists; live crowd data from a licensed source
+
+## Team
+
+FoOdLY is built by **Rugved Korhale** and **Nikita Kaner**.
+
+| | GitHub | LinkedIn |
+| --- | --- | --- |
+| Rugved Korhale | [@Rugved3012](https://github.com/Rugved3012) | [rugved-korhale](https://www.linkedin.com/in/rugved-korhale-302168353/) |
+| Nikita Kaner | [@nikitaa679](https://github.com/nikitaa679) | [nikita-kaner](https://www.linkedin.com/in/nikita-kaner-5535a22a2/) |
+
+More of our work: [rugved-nikita.vercel.app](https://rugved-nikita.vercel.app)
+
+## License
+
+[MIT](LICENSE) © 2026 Rugved Korhale and Nikita Kaner. The licence covers the code only; linked reviews, articles, listings and photos belong to their owners.

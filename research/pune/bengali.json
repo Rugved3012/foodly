@@ -70,6 +70,35 @@
       ],
       "researchStatus": "needs-research",
       "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-wow-kolkata",
+      "name": "Wow Kolkata",
+      "cityId": "pune",
+      "mapsQuery": "Wow Kolkata, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "bengali"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-eden-gardens",
+      "name": "Eden Gardens",
+      "cityId": "pune",
+      "area": "Kharadi",
+      "mapsQuery": "Eden Gardens, Kharadi, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "bengali"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
     }
   ],
   "listings": [
@@ -82,7 +111,7 @@
       "why": "The most consistently praised Bengali spot: famous among locals, reviewers single out the biryani and fish.",
       "evidence": [
         {
-          "id": "ev-20261205-94",
+          "id": "ev-20261205-97",
           "type": "blog",
           "url": "https://www.district.in/dining/pune/chilimili-pimple-saudagar",
           "title": "District: Chilimili, Pimple Saudagar (diner reviews)",
@@ -94,7 +123,7 @@
           "verified": false
         },
         {
-          "id": "ev-20261205-95",
+          "id": "ev-20261205-98",
           "type": "blog",
           "url": "https://zeezest.com/food/best-bengali-restaurants-in-pune-authentic-bengali-cuisine-and-top-dining-spots-7084",
           "title": "Zee Zest: From Kolkata, With Love, Best Bengali Restaurants In Pune",
@@ -118,7 +147,7 @@
       "why": "Several outlets; called one of the best Bengali restaurants in Pune.",
       "evidence": [
         {
-          "id": "ev-20261205-96",
+          "id": "ev-20261205-99",
           "type": "blog",
           "url": "https://lbb.in/delhi/aha-bengali-food-delivery-pune",
           "title": "LBB: This Bengali Restaurant Will Make You Say Khub Bhalo With Every Bite",
@@ -130,7 +159,7 @@
           "verified": false
         },
         {
-          "id": "ev-20261205-97",
+          "id": "ev-20261205-100",
           "type": "blog",
           "url": "https://lbb.in/pune/aha-baangali-1eb1a4/",
           "title": "LBB Pune: Aha Baangali (reader post)",
@@ -154,7 +183,7 @@
       "why": "'Pure Bengali cuisine filled with spice and flavours.'",
       "evidence": [
         {
-          "id": "ev-20261205-98",
+          "id": "ev-20261205-101",
           "type": "blog",
           "url": "https://curlytales.com/restaurants-in-pune-that-serve-authentic-bengali-meals/amp/",
           "title": "Curly Tales: 5 Restaurants In Pune That Serve Authentic Bengali Meals",
@@ -178,7 +207,7 @@
       "why": "Good food ratings, but one diner found it lacking authenticity.",
       "evidence": [
         {
-          "id": "ev-20261205-99",
+          "id": "ev-20261205-102",
           "type": "blog",
           "url": "https://www.district.in/dining/pune/just-bengali-restaurant-hadapsar",
           "title": "District: Just Bengali Restaurant, Hadapsar (diner reviews)",
@@ -192,9 +221,63 @@
       ],
       "pinnedRank": null,
       "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-wow-kolkata__bengali",
+      "restaurantId": "pune-wow-kolkata",
+      "dishId": "bengali",
+      "cityId": "pune",
+      "signatureItem": "Pabda jhaal, chanar dalna, kosha mangsho",
+      "why": "Diners loved the pabda jhaal and chanar dalna, and want to come back for the kosha mangsho.",
+      "evidence": [
+        {
+          "id": "ev-20261205-103",
+          "type": "blog",
+          "url": "https://lbb.in/pune/wow-kolkata",
+          "title": "LBB Pune: Wow Kolkata (reader post)",
+          "summary": "Per search summary: Diners praised the pabda jhaal and chanar dalna and said they can't wait to go back for the kosha mangsho.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-eden-gardens__bengali",
+      "restaurantId": "pune-eden-gardens",
+      "dishId": "bengali",
+      "cityId": "pune",
+      "signatureItem": "Kosha mangsho, chingri malai curry, shorshe ilish",
+      "why": "Singled out for kosha mangsho, chingri malai curry and shorshe ilish.",
+      "evidence": [
+        {
+          "id": "ev-20261205-104",
+          "type": "blog",
+          "url": "https://zeezest.com/food/best-bengali-restaurants-in-pune-authentic-bengali-cuisine-and-top-dining-spots-7084",
+          "title": "Zee Zest: From Kolkata, With Love, Best Bengali Restaurants In Pune",
+          "summary": "Per search summary: Eden Gardens (Kharadi): kosha mangsho, chingri malai curry and shorshe ilish singled out. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
     }
   ],
   "leads": [
+    {
+      "name": "Bengali Kitchen",
+      "area": "Hinjawadi",
+      "note": "Budget fish thalis praised for flavour and portions, but only a handful of ratings.",
+      "source": "https://magicpin.in/Pune/Hinjawadi/Restaurant/Bengali-Kitchen/store/454553"
+    },
     {
       "name": "The Bengal Kitchen",
       "area": "Pimple Saudagar",

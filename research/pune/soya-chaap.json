@@ -66,6 +66,22 @@
       ],
       "researchStatus": "needs-research",
       "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-khalsa-veg",
+      "name": "Khalsa Veg",
+      "cityId": "pune",
+      "area": "Viman Nagar",
+      "mapsQuery": "Khalsa Veg, Viman Nagar, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "veg",
+        "punjabi"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
     }
   ],
   "listings": [
@@ -78,7 +94,7 @@
       "why": "Called THE destination for chaap in Pune, notable for tandoori chaap without heavy cream.",
       "evidence": [
         {
-          "id": "ev-20261205-73",
+          "id": "ev-20261205-75",
           "type": "blog",
           "url": "https://urbanly.in/pune/?p=12925",
           "title": "Urbanly Pune: The Ultimate Chaap House, Wanowrie",
@@ -102,7 +118,7 @@
       "why": "A sampler platter of four chaaps; one reviewer rated the malai chaap highly.",
       "evidence": [
         {
-          "id": "ev-20261205-74",
+          "id": "ev-20261205-76",
           "type": "blog",
           "url": "https://yappe.in/maharashtra/pune/punjabi-chaap-corner/1607176",
           "title": "Yappe: Punjabi Chaap Corner (reviews)",
@@ -126,7 +142,7 @@
       "why": "Highlighted in a street-food guide.",
       "evidence": [
         {
-          "id": "ev-20261205-75",
+          "id": "ev-20261205-77",
           "type": "blog",
           "url": "https://www.yukio.in/blog/?p=205",
           "title": "Yukio: 10 Best Street Food Places in Pune",
@@ -150,13 +166,37 @@
       "why": "All-veg chaap house that EazyDiner reviewers recommend; no standout dish named.",
       "evidence": [
         {
-          "id": "ev-20261205-76",
+          "id": "ev-20261205-78",
           "type": "blog",
           "url": "https://www.eazydiner.com/pune/chaap-de-phatte-kondhwa-pune-684965",
           "title": "EazyDiner: Chaap De Phatte, Kondhwa (reviews)",
           "summary": "Per search summary: 100% vegetarian; reviewers recommend it, though no specific dish is singled out.",
           "sentiment": "positive",
           "dishSpecific": false,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-khalsa-veg__soya-chaap",
+      "restaurantId": "pune-khalsa-veg",
+      "dishId": "soya-chaap",
+      "cityId": "pune",
+      "signatureItem": "Reshmi chaap",
+      "why": "A Tripadvisor review titled 'Best Chaaps in Pune!' picks the reshmi chaap; expect a weekend wait.",
+      "evidence": [
+        {
+          "id": "ev-20261205-79",
+          "type": "blog",
+          "url": "https://www.tripadvisor.in/ShowUserReviews-g297654-d12932597-r562664066-Khalsa_Veg-Pune_Pune_District_Maharashtra.html",
+          "title": "Tripadvisor review: 'Best Chaaps in Pune!' (Khalsa Veg)",
+          "summary": "Per search summary: The reviewer names the reshmi chaap the top dish; the kulcha thali was a letdown; it gets crowded with a wait on weekends.",
+          "sentiment": "positive",
+          "dishSpecific": true,
           "local": false,
           "capturedOn": "2026-12-05",
           "verified": false
@@ -187,9 +227,15 @@
     },
     {
       "name": "Delhi Chaap Express",
-      "area": "Camp",
-      "note": "Listing only.",
-      "source": "https://www.district.in/dining/pune/delhi-chaap-express-camp-area"
+      "area": "Camp (outside Clover Centre); Viman Nagar kiosk",
+      "note": "Called the best chaap in Viman Nagar, a branch of the famous Camp shop; source is a directory page. Find a review.",
+      "source": "https://in.worldorgs.com/catalog/pune/fast-food-restaurant/delhi-chaap-express"
+    },
+    {
+      "name": "Sagy's Chaapwala",
+      "area": "Kothrud",
+      "note": "Flavours praised but some say undercooked.",
+      "source": "https://www.district.in/dining/pune/sagys-chaapwala-kothrud"
     },
     {
       "name": "LBB reader post on malai chaap",

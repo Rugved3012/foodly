@@ -70,6 +70,22 @@
       ],
       "researchStatus": "needs-research",
       "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-home-plate-eatfit",
+      "name": "Home Plate by EatFit",
+      "cityId": "pune",
+      "area": "JM Road",
+      "mapsQuery": "Home Plate by EatFit, JM Road, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "veg",
+        "jain-options"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
     }
   ],
   "listings": [
@@ -82,7 +98,7 @@
       "why": "LBB calls it the best destination for Jain foodies.",
       "evidence": [
         {
-          "id": "ev-20261205-100",
+          "id": "ev-20261205-105",
           "type": "blog",
           "url": "https://lbb.in/pune/date-night-jain-food-options-well-help-make-picking-place-easier",
           "title": "LBB Pune: Date Night But Only A Few Jain Food Options?",
@@ -106,7 +122,7 @@
       "why": "Flat charge, unlimited homely Jain food.",
       "evidence": [
         {
-          "id": "ev-20261205-101",
+          "id": "ev-20261205-106",
           "type": "blog",
           "url": "https://yappe.in/maharashtra/pune/himmat-jain-bhojanshala/313630",
           "title": "Yappe: Himmat Jain Bhojanshala (reviews)",
@@ -130,7 +146,7 @@
       "why": "A cafe built around veg and Jain options.",
       "evidence": [
         {
-          "id": "ev-20261205-102",
+          "id": "ev-20261205-107",
           "type": "blog",
           "url": "https://www.district.in/dining/pune/aura-cafe-eatery-boba-bibvewadi",
           "title": "District: Aura Cafe, Bibvewadi",
@@ -154,7 +170,7 @@
       "why": "Gujarati/Rajasthani dining hall with Jain options.",
       "evidence": [
         {
-          "id": "ev-20261205-103",
+          "id": "ev-20261205-108",
           "type": "blog",
           "url": "https://magicpin.in/Pune/Budhwar-Peth/Restaurant/Jagruti-Dining-Hall/store/83288",
           "title": "magicpin: Jagruti Dining Hall, Budhwar Peth",
@@ -168,9 +184,45 @@
       ],
       "pinnedRank": null,
       "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-home-plate-eatfit__jain-food",
+      "restaurantId": "pune-home-plate-eatfit",
+      "dishId": "jain-food",
+      "cityId": "pune",
+      "signatureItem": "Jain dal khichdi",
+      "why": "Reviewers like its no-onion-no-garlic Jain dal khichdi, though the overall rating is low.",
+      "evidence": [
+        {
+          "id": "ev-20261205-109",
+          "type": "blog",
+          "url": "https://magicpin.in/Pune/Jm-Road/Restaurant/Home-Plate-By-Eatfit/store/7c9b14",
+          "title": "magicpin: Home Plate by EatFit, JM Road (reviews)",
+          "summary": "Per search summary: Reviewers praise the rajma and the Jain dal khichdi for a balanced no-onion-no-garlic preparation; overall rating only 3.3 from 92 ratings.",
+          "sentiment": "mixed",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
     }
   ],
   "leads": [
+    {
+      "name": "Shreyas",
+      "area": "Deccan",
+      "note": "Tripadvisor listing says it has a Jain thali without onion and garlic; no opinion on it yet.",
+      "source": "https://www.tripadvisor.in/Restaurant_Review-g297654-d3661975-Reviews-Shreyas-Pune_Pune_District_Maharashtra.html"
+    },
+    {
+      "name": "Satvik Thali",
+      "area": "",
+      "note": "Warning: a reviewer found raw onion in the salad despite the 'satvik' name. Not Jain-safe without asking.",
+      "source": "https://yappe.in/maharashtra/pune/satvik-thali/306756"
+    },
     {
       "name": "Jain Bhojanshala",
       "area": "",

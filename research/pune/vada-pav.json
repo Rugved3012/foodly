@@ -48,6 +48,22 @@
           "label": "Wanderlog: Balgandharva main branch"
         }
       ]
+    },
+    {
+      "id": "pune-vaze-bandhu",
+      "name": "Vaze Bandhu (Khidaki Vada Pav)",
+      "cityId": "pune",
+      "area": "Erandwane",
+      "mapsQuery": "Vaze Bandhu (Khidaki Vada Pav), Erandwane, Pune",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street",
+        "budget"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
     }
   ],
   "listings": [
@@ -182,9 +198,45 @@
       ],
       "pinnedRank": null,
       "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-vaze-bandhu__vada-pav",
+      "restaurantId": "pune-vaze-bandhu",
+      "dishId": "vada-pav",
+      "cityId": "pune",
+      "signatureItem": "Khidaki vada pav",
+      "why": "The 'window' vada pav of Erandwane: big and cheap.",
+      "evidence": [
+        {
+          "id": "ev-20261205-8",
+          "type": "blog",
+          "url": "https://lbb.in/delhi/khidaki-vadapav-e725d9",
+          "title": "LBB: Khidaki Vadapav (reader post)",
+          "summary": "Per search summary: Vaze Bandhu's 'Khidaki Vada' in Erandwane: the size is big, and INR 15 got a generous serving at the time.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
     }
   ],
   "leads": [
+    {
+      "name": "Shiv Shankar Vada Pav",
+      "area": "",
+      "note": "Hand-cart; one reviewer ranks it above Garden. Location and page not pinned down.",
+      "source": "https://wanderlog.com/list/geoCategory/38313/fast-food"
+    },
+    {
+      "name": "Kadam's Famous Vada Pav",
+      "area": "Bakori Road",
+      "note": "One reviewer: 'one of the best vada pav I have ever had'. Page not pinned down.",
+      "source": "https://wanderlog.com/list/geoCategory/38313/fast-food"
+    },
     {
       "name": "Warje Vada Pav Centre",
       "area": "Warje",

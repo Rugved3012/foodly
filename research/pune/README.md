@@ -12,7 +12,7 @@ Butter chicken has its own detailed log in `butter-chicken.md`.
 - **Negative reviews:** mixed or negative reviews are kept and marked `sentiment: "mixed"`, for example Guru Sawant, Bangalore Canteen, Pind Punjab's dal makhani, Shreyas and Tawa Street's dal makhani.
 
 ## Numbers
-- 24 boards and 127 researched listings, about 60 open leads.
+- 24 boards and 136 researched listings, about 70 open leads. Every board now has 5 places (a second pass on 2026-12-05 filled the seven boards that had only 4).
 - 0 verified items and 0 Reddit threads. Every board is still **provisional**.
 
 ## Known issues for the verifier

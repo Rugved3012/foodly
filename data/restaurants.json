@@ -814,6 +814,35 @@
     "updatedOn": "2026-12-05"
   },
   {
+    "id": "pune-wow-kolkata",
+    "name": "Wow Kolkata",
+    "cityId": "pune",
+    "mapsQuery": "Wow Kolkata, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "bengali"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-eden-gardens",
+    "name": "Eden Gardens",
+    "cityId": "pune",
+    "area": "Kharadi",
+    "mapsQuery": "Eden Gardens, Kharadi, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "bengali"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
     "id": "pune-khiva",
     "name": "Khiva",
     "cityId": "pune",
@@ -1580,6 +1609,22 @@
     "updatedOn": "2026-12-05"
   },
   {
+    "id": "pune-home-plate-eatfit",
+    "name": "Home Plate by EatFit",
+    "cityId": "pune",
+    "area": "JM Road",
+    "mapsQuery": "Home Plate by EatFit, JM Road, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "veg",
+      "jain-options"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
     "id": "pune-kc-momos",
     "name": "KC Momos Center",
     "cityId": "pune",
@@ -1992,6 +2037,43 @@
     "updatedOn": "2026-12-05"
   },
   {
+    "id": "pune-donna-cucina",
+    "name": "Donna Cucina",
+    "cityId": "pune",
+    "area": "Kalyani Nagar",
+    "mapsQuery": "Donna Cucina, Kalyani Nagar, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "italian",
+      "handmade-pasta"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-buon-cibo",
+    "name": "Buon Cibo",
+    "cityId": "pune",
+    "area": "Baner",
+    "mapsQuery": "Buon Cibo, Baner, Pune",
+    "kind": "cafe",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "italian"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05",
+    "costForTwo": {
+      "min": 900,
+      "max": 900,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    }
+  },
+  {
     "id": "pune-mh12-pav-bhaji",
     "name": "MH 12 Pav Bhaji",
     "cityId": "pune",
@@ -2122,6 +2204,22 @@
     "cityId": "pune",
     "area": "Near Kamla Nehru Park",
     "mapsQuery": "Da'nonna Pizzeria, Near Kamla Nehru Park, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "pizza",
+      "italian"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-subakes",
+    "name": "SuBakes",
+    "cityId": "pune",
+    "area": "Sadashiv Peth (near SP College)",
+    "mapsQuery": "SuBakes, Sadashiv Peth, Pune",
     "kind": "restaurant",
     "socials": [],
     "photos": [],
@@ -2279,6 +2377,21 @@
     "photos": [],
     "tags": [
       "street"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-shawarma-and-co",
+    "name": "Shawarma & Co",
+    "cityId": "pune",
+    "area": "Kondhwa (near Salunke Vihar Road)",
+    "mapsQuery": "Shawarma & Co, Kondhwa, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "lebanese"
     ],
     "researchStatus": "needs-research",
     "updatedOn": "2026-12-05"
@@ -2448,6 +2561,22 @@
     "updatedOn": "2026-12-05"
   },
   {
+    "id": "pune-khalsa-veg",
+    "name": "Khalsa Veg",
+    "cityId": "pune",
+    "area": "Viman Nagar",
+    "mapsQuery": "Khalsa Veg, Viman Nagar, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "veg",
+      "punjabi"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
     "id": "pune-taaareef",
     "name": "Taaareef",
     "cityId": "pune",
@@ -2524,6 +2653,22 @@
     "tags": [
       "street",
       "spicy"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-vaze-bandhu",
+    "name": "Vaze Bandhu (Khidaki Vada Pav)",
+    "cityId": "pune",
+    "area": "Erandwane",
+    "mapsQuery": "Vaze Bandhu (Khidaki Vada Pav), Erandwane, Pune",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street",
+      "budget"
     ],
     "researchStatus": "needs-research",
     "updatedOn": "2026-12-05"

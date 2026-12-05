@@ -67,6 +67,43 @@
       ],
       "researchStatus": "needs-research",
       "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-donna-cucina",
+      "name": "Donna Cucina",
+      "cityId": "pune",
+      "area": "Kalyani Nagar",
+      "mapsQuery": "Donna Cucina, Kalyani Nagar, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "italian",
+        "handmade-pasta"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-buon-cibo",
+      "name": "Buon Cibo",
+      "cityId": "pune",
+      "area": "Baner",
+      "mapsQuery": "Buon Cibo, Baner, Pune",
+      "kind": "cafe",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "italian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05",
+      "costForTwo": {
+        "min": 900,
+        "max": 900,
+        "currency": "INR",
+        "basis": "editorial-estimate"
+      }
     }
   ],
   "listings": [
@@ -79,7 +116,7 @@
       "why": "A reviewer calls it 'the best best pasta'; guides list the ravioli and gnocchi as must-haves.",
       "evidence": [
         {
-          "id": "ev-20261205-130",
+          "id": "ev-20261205-138",
           "type": "blog",
           "url": "https://wanderlog.com/place/details/6614588/toscano",
           "title": "Wanderlog: Toscano (reviews)",
@@ -91,7 +128,7 @@
           "verified": false
         },
         {
-          "id": "ev-20261205-131",
+          "id": "ev-20261205-139",
           "type": "blog",
           "url": "https://eazydiner.com/food-trends/5-best-italian-restaurants-in-pune",
           "title": "EazyDiner: 5 Best Italian Restaurants in Pune",
@@ -115,7 +152,7 @@
       "why": "One reviewer: 'possibly the finest in Pune'.",
       "evidence": [
         {
-          "id": "ev-20261205-132",
+          "id": "ev-20261205-140",
           "type": "blog",
           "url": "https://wanderlog.com/list/geoCategory/52592/best-italian-restaurants-in-pune",
           "title": "Wanderlog: Best Italian restaurants in Pune",
@@ -139,7 +176,7 @@
       "why": "Called the best pasta choice in one guide.",
       "evidence": [
         {
-          "id": "ev-20261205-133",
+          "id": "ev-20261205-141",
           "type": "blog",
           "url": "https://eazydiner.com/food-trends/5-best-italian-restaurants-in-pune",
           "title": "EazyDiner: 5 Best Italian Restaurants in Pune",
@@ -163,7 +200,7 @@
       "why": "Italian with vegan options; pumpkin ravioli named.",
       "evidence": [
         {
-          "id": "ev-20261205-134",
+          "id": "ev-20261205-142",
           "type": "blog",
           "url": "https://lbb.in/pune/best-italian-restaurants-in-pune",
           "title": "LBB Pune: Best Italian Restaurants In Pune",
@@ -177,20 +214,86 @@
       ],
       "pinnedRank": null,
       "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-donna-cucina__pasta",
+      "restaurantId": "pune-donna-cucina",
+      "dishId": "pasta",
+      "cityId": "pune",
+      "signatureItem": "Handmade fresh pasta",
+      "why": "Pasta made by hand daily in a show kitchen; a diner calls the handmade pasta the star.",
+      "evidence": [
+        {
+          "id": "ev-20261205-143",
+          "type": "news",
+          "url": "https://www.punekarnews.in/?p=194006",
+          "title": "Punekar News: Donna Cucina, A Love Letter to Italy in Every Bite",
+          "summary": "Per search summary: Pastas made fresh daily by hand with Italian '00' flour and semolina; a show kitchen lets diners watch the pasta being made.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-20261205-144",
+          "type": "blog",
+          "url": "https://www.district.in/dining/pune/donna-cucina-kalyani-nagar",
+          "title": "District: Donna Cucina, Kalyani Nagar (diner reviews)",
+          "summary": "Per search summary: A diner review calls the handmade pasta 'the star here'.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-buon-cibo__pasta",
+      "restaurantId": "pune-buon-cibo",
+      "dishId": "pasta",
+      "cityId": "pune",
+      "signatureItem": "Pasta & risotto",
+      "why": "Reviewers call the pasta and risotto the standout dishes.",
+      "evidence": [
+        {
+          "id": "ev-20261205-145",
+          "type": "blog",
+          "url": "https://wanderlog.com/place/details/1394782/buon-cibo-the-italian-cafe",
+          "title": "Wanderlog: Buon Cibo (reviews)",
+          "summary": "Per search summary: Reviewers say the pasta and risotto are standout choices with fresh ingredients.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
     }
   ],
   "leads": [
+    {
+      "name": "Nanna's Negroni",
+      "area": "Baner",
+      "note": "One reviewer: vodka-sauce pasta 'simple but exquisite'. ₹2,500 for two.",
+      "source": "https://www.district.in/dining/pune/nannas-negroni-baner"
+    },
+    {
+      "name": "Pergola De Pines",
+      "area": "Kalyani Nagar",
+      "note": "magicpin calls it a 'cozy pasta haven'; 3.8 from 68 ratings.",
+      "source": "https://magicpin.in/Pune/Kalyani-Nagar/Restaurant/Pergola-De-Pines/store/3752b5"
+    },
     {
       "name": "Little Italy",
       "area": "Shivaji Nagar",
       "note": "Wide menu; nothing pasta-specific.",
       "source": "https://www.district.in/dining/pune/little-italy-shivaji-nagar"
-    },
-    {
-      "name": "Donna Cucina",
-      "area": "Kalyani Nagar",
-      "note": "Listing only.",
-      "source": "https://www.district.in/dining/pune/donna-cucina-kalyani-nagar"
     }
   ]
 }

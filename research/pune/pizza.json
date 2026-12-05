@@ -72,6 +72,22 @@
       ],
       "researchStatus": "needs-research",
       "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-subakes",
+      "name": "SuBakes",
+      "cityId": "pune",
+      "area": "Sadashiv Peth (near SP College)",
+      "mapsQuery": "SuBakes, Sadashiv Peth, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "pizza",
+        "italian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
     }
   ],
   "listings": [
@@ -84,7 +100,7 @@
       "why": "Wood-fired; one diner calls it 'undoubtedly the best pizza in Pune'.",
       "evidence": [
         {
-          "id": "ev-20261205-126",
+          "id": "ev-20261205-132",
           "type": "blog",
           "url": "https://www.district.in/dining/pune/neapolian-pizzeria-wakad",
           "title": "District: Neapolian Pizzeria, Wakad (diner reviews)",
@@ -108,7 +124,7 @@
       "why": "LBB: 'some of the best Neapolitan pizzas in the city'.",
       "evidence": [
         {
-          "id": "ev-20261205-127",
+          "id": "ev-20261205-133",
           "type": "blog",
           "url": "https://lbb.in/pune/best-pizzas-in-pune",
           "title": "LBB Pune: Best Pizzas In Pune, 10 Spots That Serve Slices Of Perfection",
@@ -132,7 +148,7 @@
       "why": "Known for wood-fired pizzas you design yourself.",
       "evidence": [
         {
-          "id": "ev-20261205-128",
+          "id": "ev-20261205-134",
           "type": "blog",
           "url": "https://housing.com/news/pizza-shops-in-pune/",
           "title": "Housing.com: Pune's top pizza shops to explore",
@@ -156,7 +172,7 @@
       "why": "A relaxed Neapolitan specialist near Kamla Nehru Park.",
       "evidence": [
         {
-          "id": "ev-20261205-129",
+          "id": "ev-20261205-135",
           "type": "blog",
           "url": "https://wanderlog.com/place/details/10500628/da-nonnas-pizzeria",
           "title": "Wanderlog: Da'nonna Pizzeria",
@@ -170,15 +186,45 @@
       ],
       "pinnedRank": null,
       "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-subakes__pizza",
+      "restaurantId": "pune-subakes",
+      "dishId": "pizza",
+      "cityId": "pune",
+      "signatureItem": "Wood-fired Neapolitan pizza",
+      "why": "A wood-fired Neapolitan pizzeria in Sadashiv Peth; users praise the pizzas and the European-style room, but the menu is short.",
+      "evidence": [
+        {
+          "id": "ev-20261205-136",
+          "type": "blog",
+          "url": "https://lbb.in/pune/best-pizzas-in-pune",
+          "title": "LBB Pune: Best Pizzas In Pune, 10 Spots That Serve Slices Of Perfection",
+          "summary": "Per search summary: SuBakes in Sadashiv Peth specialises in wood-fired Neapolitan pizzas and other Italian dishes. (The social handle LBB gives belongs to a different restaurant.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-20261205-137",
+          "type": "blog",
+          "url": "https://yappe.in/maharashtra/pune/subakes/317355",
+          "title": "Yappe: SuBakes (reviews)",
+          "summary": "Per search summary: Users praise the wood-fired Neapolitan pizzas and European-style ambience; a limited menu and small seating are flagged.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
     }
   ],
   "leads": [
-    {
-      "name": "SuBakes",
-      "area": "Sadashiv Peth",
-      "note": "One guide calls it a top pick for wood-fired Neapolitan pizza; source page not pinned down.",
-      "source": "https://lbb.in/pune/best-pizzas-in-pune"
-    },
     {
       "name": "Olio - The Wood Fired Pizzeria",
       "area": "Kothrud; Hadapsar",

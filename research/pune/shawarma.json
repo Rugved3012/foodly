@@ -83,6 +83,21 @@
       ],
       "researchStatus": "needs-research",
       "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-shawarma-and-co",
+      "name": "Shawarma & Co",
+      "cityId": "pune",
+      "area": "Kondhwa (near Salunke Vihar Road)",
+      "mapsQuery": "Shawarma & Co, Kondhwa, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "lebanese"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
     }
   ],
   "listings": [
@@ -95,7 +110,7 @@
       "why": "Tops one '8 best shawarma' list, and diners at the Dhankawadi outlet back it up.",
       "evidence": [
         {
-          "id": "ev-20261205-29",
+          "id": "ev-20261205-30",
           "type": "blog",
           "url": "https://curlytales.com/?p=547997",
           "title": "Curly Tales: 8 Best Shawarma Spots In Pune",
@@ -107,7 +122,7 @@
           "verified": false
         },
         {
-          "id": "ev-20261205-30",
+          "id": "ev-20261205-31",
           "type": "blog",
           "url": "https://www.district.in/dining/pune/marrakesh-dhankawadi",
           "title": "District: Marrakesh, Dhankawadi (diner reviews)",
@@ -131,7 +146,7 @@
       "why": "Reviewers call it one of the most consistent in Balewadi, with generous portions.",
       "evidence": [
         {
-          "id": "ev-20261205-31",
+          "id": "ev-20261205-32",
           "type": "blog",
           "url": "https://www.district.in/dining/pune/shandaar-shawarma-balewadi",
           "title": "District: Shandaar Shawarma, Balewadi (diner reviews)",
@@ -155,7 +170,7 @@
       "why": "Reviewers recommend the shawarma as one of the best in Pune.",
       "evidence": [
         {
-          "id": "ev-20261205-32",
+          "id": "ev-20261205-33",
           "type": "blog",
           "url": "https://wanderlog.com/place/details/1991097/arabian-bites",
           "title": "Wanderlog: Arabian Bites (reviews)",
@@ -179,7 +194,7 @@
       "why": "On LBB's short list of top shawarma places.",
       "evidence": [
         {
-          "id": "ev-20261205-33",
+          "id": "ev-20261205-34",
           "type": "blog",
           "url": "https://lbb.in/pune/explore-love-lebanese-flavors-best-places-shawarma-starting-inr-40",
           "title": "LBB Pune: 4 Best Places To Have Shawarma",
@@ -193,9 +208,39 @@
       ],
       "pinnedRank": null,
       "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-shawarma-and-co__shawarma",
+      "restaurantId": "pune-shawarma-and-co",
+      "dishId": "shawarma",
+      "cityId": "pune",
+      "signatureItem": "Brota shawarma (12+ varieties)",
+      "why": "A Kondhwa shawarma specialist with 12+ varieties, including a rare brota shawarma, and a loyal following.",
+      "evidence": [
+        {
+          "id": "ev-20261205-35",
+          "type": "news",
+          "url": "https://www.punekarnews.in/?p=238478",
+          "title": "Punekar News: This Kondhwa Outlet Serves 12+ Varieties, Including a Rare Brota Shawarma",
+          "summary": "Per search summary: Shawarma & Co near Salunke Vihar Road has 12+ shawarma varieties including Brota Shawarma and has built a loyal customer base.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
     }
   ],
   "leads": [
+    {
+      "name": "Fareedi's Food",
+      "area": "MG Road (Camp)",
+      "note": "Turkish/Middle Eastern shawarmas; a news feature, no diner opinion found yet.",
+      "source": "https://www.punekarnews.in/?p=246122"
+    },
     {
       "name": "Shawarma Spot",
       "area": "Swargate (also Kharadi)",

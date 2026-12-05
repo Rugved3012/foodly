@@ -736,17 +736,50 @@
     "id": "diveagar-rane-bandhu",
     "name": "Rane Bandhu Khanawal",
     "cityId": "diveagar",
-    "mapsQuery": "Rane Bandhu Khanawal, Diveagar",
+    "mapsQuery": "Rane Bandhu Khanawal, Rupnarayan Pakhadi, Diveagar",
     "kind": "khanawal",
-    "socials": [],
+    "socials": [
+      {
+        "platform": "other",
+        "url": "https://www.tripadvisor.in/Restaurant_Review-g2287416-d7707783-Reviews-Rane_Bandhu_Kanawal-Diveagar_Maharashtra.html",
+        "official": false,
+        "label": "Tripadvisor (listed as Rane Bandhu Kanawal)"
+      },
+      {
+        "platform": "other",
+        "url": "https://wanderlog.com/place/details/2686417/rane-bandhu-khanawal",
+        "official": false,
+        "label": "Wanderlog reviews"
+      },
+      {
+        "platform": "other",
+        "url": "https://restaurant-guru.in/Rane-Bandhu-Kanawal-Diveagar",
+        "official": false,
+        "label": "Restaurant Guru"
+      }
+    ],
     "photos": [],
     "tags": [
       "konkani",
       "seafood",
-      "featured"
+      "featured",
+      "cash-friendly"
     ],
     "researchStatus": "needs-research",
-    "updatedOn": "2026-12-05"
+    "updatedOn": "2026-12-05",
+    "area": "Rupnarayan Pakhadi",
+    "address": "Rupnarayan Pakhadi, Diveagar, Maharashtra 402404",
+    "hours": {
+      "text": "12:00 to 22:00, as listed on review sites. Not confirmed with the khanawal.",
+      "verified": false,
+      "checkedOn": "2026-12-05"
+    },
+    "crowd": {
+      "level": "packed",
+      "basis": "editorial-estimate",
+      "note": "From reviews (unverified): one weekend visitor waited about an hour for a seat; another suggests coming for dinner around 7pm to beat the rush.",
+      "checkedOn": "2026-12-05"
+    }
   },
   {
     "id": "pune-chilimili",

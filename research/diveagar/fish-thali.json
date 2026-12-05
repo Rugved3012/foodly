@@ -1,0 +1,111 @@
+{
+  "board": {
+    "cityId": "diveagar",
+    "dishId": "fish-thali"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of Tripadvisor, Wanderlog and listing pages). The pages could not be opened from the research environment, so nothing is verified yet. Ratings differ wildly between platforms (Tripadvisor 3.7/47, Wanderlog 3.6, Restaurant Guru 4.8) and are not used in the score.",
+  "restaurants": [
+    {
+      "id": "diveagar-rane-bandhu",
+      "name": "Rane Bandhu Khanawal",
+      "cityId": "diveagar",
+      "area": "Rupnarayan Pakhadi",
+      "address": "Rupnarayan Pakhadi, Diveagar, Maharashtra 402404",
+      "mapsQuery": "Rane Bandhu Khanawal, Rupnarayan Pakhadi, Diveagar",
+      "kind": "khanawal",
+      "hours": {
+        "text": "12:00 to 22:00, as listed on review sites. Not confirmed with the khanawal.",
+        "verified": false,
+        "checkedOn": "2026-12-05"
+      },
+      "crowd": {
+        "level": "packed",
+        "basis": "editorial-estimate",
+        "note": "From reviews (unverified): one weekend visitor waited about an hour for a seat; another suggests coming for dinner around 7pm to beat the rush.",
+        "checkedOn": "2026-12-05"
+      },
+      "socials": [
+        {
+          "platform": "other",
+          "url": "https://www.tripadvisor.in/Restaurant_Review-g2287416-d7707783-Reviews-Rane_Bandhu_Kanawal-Diveagar_Maharashtra.html",
+          "official": false,
+          "label": "Tripadvisor (listed as Rane Bandhu Kanawal)"
+        },
+        {
+          "platform": "other",
+          "url": "https://wanderlog.com/place/details/2686417/rane-bandhu-khanawal",
+          "official": false,
+          "label": "Wanderlog reviews"
+        },
+        {
+          "platform": "other",
+          "url": "https://restaurant-guru.in/Rane-Bandhu-Kanawal-Diveagar",
+          "official": false,
+          "label": "Restaurant Guru"
+        }
+      ],
+      "photos": [],
+      "tags": [
+        "konkani",
+        "seafood",
+        "featured",
+        "cash-friendly"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "diveagar-rane-bandhu__fish-thali",
+      "restaurantId": "diveagar-rane-bandhu",
+      "dishId": "fish-thali",
+      "cityId": "diveagar",
+      "signatureItem": "Surmai or prawn thali",
+      "why": "The thali is the popular order, but it splits reviewers: some found the gravy bland or the sol kadhi too salty. Get a fry on the side.",
+      "evidence": [
+        {
+          "id": "dv-5",
+          "type": "blog",
+          "url": "https://wanderlog.com/place/details/2686417/rane-bandhu-khanawal",
+          "title": "Wanderlog: Rane Bandhu Khanawal (reviews)",
+          "summary": "Per search summary: Thalis get mixed reviews: one found the gravy bland and the sol kadhi too salty; another found the fish thali acceptable but it came without sol kadhi; a third thought the crab thali lacked flavour.",
+          "sentiment": "mixed",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "dv-6",
+          "type": "blog",
+          "url": "https://www.tripadvisor.in/Restaurant_Review-g2287416-d7707783-Reviews-Rane_Bandhu_Kanawal-Diveagar_Maharashtra.html",
+          "title": "Tripadvisor: Rane Bandhu Kanawal (all reviews)",
+          "summary": "Per search summary: Its thalis are popular, with surmai and prawn the most praised; service speed and ambience get mixed reports. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "mixed",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Seafood Point",
+      "area": "Diveagar",
+      "note": "Split reviews: one calls it the best seafood in Diveagar (surmai thali, ukadiche modak), another 'very average'. Not shown: the Diveagar board is deliberately Rane Bandhu only for now.",
+      "source": "https://wanderlog.com/place/details/10816401/sea-food-point-restaurants"
+    },
+    {
+      "name": "Shree Ganesh Beach Resort / Lotus Beach Resort",
+      "area": "Beachfront",
+      "note": "Only mentioned in auto-generated travel itineraries. Not evidence.",
+      "source": "https://layla.ai/itinerary/diveagar-maharashtra-3-days"
+    }
+  ]
+}

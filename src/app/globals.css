@@ -289,3 +289,19 @@ body {
 }
 
 
+
+/* Diveagar beach hero */
+@keyframes dv-wave {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes dv-bob {
+  0%, 100% { translate: 0 0; rotate: -3deg; }
+  50% { translate: 0 -10px; rotate: 3deg; }
+}
+.dv-wave { animation: dv-wave 14s linear infinite; }
+.dv-wave-slow { animation-duration: 22s; }
+.dv-bob { animation: dv-bob 3.2s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .dv-wave, .dv-bob { animation: none; }
+}

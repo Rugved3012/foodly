@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -16 244 214" role="img" aria-label="FoOdLY mascot: a sleepy elephant leaning on a giant burger"><title>FoOdLY mascot</title>
+  <g class="fl-burger">
+    <path d="M104 162 Q104 186 128 188 L206 188 Q230 186 230 162 Z" fill="#D9621F" stroke="#3B2416" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect x="98" y="138" width="138" height="24" rx="12" fill="#5A3A26" stroke="#3B2416" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M100 136 L236 136 L232 146 Q224 146 222 156 Q218 146 206 146 L176 146 Q172 160 166 146 L130 146 Q124 154 118 146 L104 146 Z" fill="#F2B705" stroke="#3B2416" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M96 132 q8 -10 16 0 q8 -10 16 0 q8 -10 16 0 q8 -10 16 0 q8 -10 16 0 q8 -10 16 0 q8 -10 16 0 q8 -10 16 0 q8 -10 16 0 l0 6 L96 138 Z" fill="#6DBE45" stroke="#3B2416" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="130" cy="124" rx="16" ry="6" fill="#E8432E" stroke="#3B2416" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="200" cy="124" rx="16" ry="6" fill="#E8432E" stroke="#3B2416" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M98 124 Q98 52 167 50 Q236 52 236 124 Z" fill="#D9621F" stroke="#3B2416" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M114 100 Q122 66 160 60" fill="none" stroke="#F2B705" stroke-width="6" stroke-linecap="round" opacity=".7"/>
+    <g fill="#FFF4E0" stroke="#3B2416" stroke-width="1.5">
+      <ellipse cx="150" cy="76" rx="4" ry="2.4" transform="rotate(-20 150 76)"/>
+      <ellipse cx="176" cy="70" rx="4" ry="2.4" transform="rotate(15 176 70)"/>
+      <ellipse cx="200" cy="82" rx="4" ry="2.4" transform="rotate(30 200 82)"/>
+      <ellipse cx="164" cy="94" rx="4" ry="2.4" transform="rotate(-10 164 94)"/>
+      <ellipse cx="214" cy="104" rx="4" ry="2.4" transform="rotate(40 214 104)"/>
+      <ellipse cx="188" cy="100" rx="4" ry="2.4"/>
+    </g>
+  </g>
+  <g class="fl-elephant">
+    <path d="M132 150 q14 -2 16 10" fill="none" stroke="#3B2416" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <g class="fl-belly">
+      <ellipse cx="92" cy="146" rx="50" ry="40" fill="#A99FBC" stroke="#3B2416" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="86" cy="154" rx="30" ry="24" fill="#CFC6DD"/>
+      <path d="M72 150 q6 4 12 0 M90 160 q6 4 12 0" fill="none" stroke="#8C82A3" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <ellipse cx="66" cy="182" rx="16" ry="10" fill="#A99FBC" stroke="#3B2416" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="116" cy="184" rx="16" ry="10" fill="#A99FBC" stroke="#3B2416" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <g fill="#FFF4E0" stroke="#3B2416" stroke-width="2">
+      <circle cx="58" cy="186" r="3"/><circle cx="66" cy="188" r="3"/><circle cx="74" cy="186" r="3"/>
+      <circle cx="108" cy="188" r="3"/><circle cx="116" cy="190" r="3"/><circle cx="124" cy="188" r="3"/>
+    </g>
+    <g class="fl-head">
+      <path class="fl-ear" d="M58 66 Q16 58 18 100 Q20 134 56 122 Z" fill="#A99FBC" stroke="#3B2416" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M50 76 Q28 74 30 100 Q32 118 52 112 Z" fill="#F49A8C" opacity=".55"/>
+      <circle cx="80" cy="92" r="34" fill="#A99FBC" stroke="#3B2416" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M100 110 q16 2 18 -12" fill="none" stroke="#FFF4E0" stroke-width="5" stroke-linecap="round"/>
+      <path class="fl-trunk" d="M86 112 C 84 130, 66 132, 62 144 C 58 156, 72 162, 76 152" fill="none" stroke="#3B2416" stroke-width="17" stroke-linecap="round"/>
+      <path class="fl-trunk" d="M86 112 C 84 130, 66 132, 62 144 C 58 156, 72 162, 76 152" fill="none" stroke="#A99FBC" stroke-width="10" stroke-linecap="round"/>
+      <path d="M68 90 q6 6 12 0" fill="none" stroke="#3B2416" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M90 86 q6 6 12 0" fill="none" stroke="#3B2416" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="66" cy="102" r="6" fill="#F49A8C" opacity=".8"/>
+      <circle cx="104" cy="98" r="6" fill="#F49A8C" opacity=".8"/>
+      <path d="M58 60 q10 -8 20 -2" fill="none" stroke="#8C82A3" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g fill="#F2B705" stroke="#3B2416" stroke-width="1.5">
+      <circle cx="108" cy="134" r="2.5"/><circle cx="96" cy="128" r="2"/><circle cx="118" cy="142" r="2"/>
+    </g>
+  </g>
+  <g class="fl-zzz" fill="#3B2416" font-family="'Bricolage Grotesque', 'Arial Black', sans-serif" font-weight="800">
+    <text class="fl-z fl-z1" x="34" y="52" font-size="16">z</text>
+    <text class="fl-z fl-z2" x="22" y="34" font-size="22">z</text>
+    <text class="fl-z fl-z3" x="6" y="12" font-size="28">Z</text>
+  </g></svg>

@@ -1,0 +1,743 @@
+[
+  {
+    "id": "pune-garden-vada-pav",
+    "name": "Garden Vada Pav Centre",
+    "cityId": "pune",
+    "area": "Camp",
+    "mapsQuery": "Garden Vada Pav Centre, Camp, Pune",
+    "kind": "stall",
+    "costForTwo": {
+      "min": 60,
+      "max": 120,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "crowd": {
+      "level": "packed",
+      "basis": "editorial-estimate",
+      "note": "Queues are commonly reported in the evenings."
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street",
+      "legend"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-joshi-wadewale",
+    "name": "Joshi Wadewale",
+    "cityId": "pune",
+    "mapsQuery": "Joshi Wadewale, Pune",
+    "kind": "stall",
+    "costForTwo": {
+      "min": 60,
+      "max": 120,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "crowd": {
+      "level": "moderate",
+      "basis": "editorial-estimate"
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street",
+      "chain"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-sp-biryani",
+    "name": "SP's Biryani House",
+    "cityId": "pune",
+    "area": "Sadashiv Peth",
+    "mapsQuery": "SP's Biryani House, Sadashiv Peth, Pune",
+    "kind": "restaurant",
+    "costForTwo": {
+      "min": 500,
+      "max": 800,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "crowd": {
+      "level": "packed",
+      "basis": "editorial-estimate",
+      "note": "Known for waits at peak lunch and dinner hours."
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "old-pune"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-dorabjee",
+    "name": "Dorabjee & Sons",
+    "cityId": "pune",
+    "area": "Camp",
+    "mapsQuery": "Dorabjee & Sons, Camp, Pune",
+    "kind": "restaurant",
+    "costForTwo": {
+      "min": 600,
+      "max": 1000,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "crowd": {
+      "level": "moderate",
+      "basis": "editorial-estimate"
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "parsi",
+      "heritage"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-blue-nile",
+    "name": "Blue Nile",
+    "cityId": "pune",
+    "area": "Camp",
+    "mapsQuery": "Blue Nile, Camp, Pune",
+    "kind": "restaurant",
+    "costForTwo": {
+      "min": 700,
+      "max": 1100,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "crowd": {
+      "level": "moderate",
+      "basis": "editorial-estimate"
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "heritage"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-george",
+    "name": "George Restaurant",
+    "cityId": "pune",
+    "area": "Camp",
+    "mapsQuery": "George Restaurant, Camp, Pune",
+    "kind": "restaurant",
+    "costForTwo": {
+      "min": 600,
+      "max": 1000,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "crowd": {
+      "level": "moderate",
+      "basis": "editorial-estimate"
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "heritage"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-kayani",
+    "name": "Kayani Bakery",
+    "cityId": "pune",
+    "area": "Camp",
+    "mapsQuery": "Kayani Bakery, Camp, Pune",
+    "kind": "bakery",
+    "costForTwo": {
+      "min": 200,
+      "max": 500,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "crowd": {
+      "level": "crazy",
+      "basis": "editorial-estimate",
+      "note": "Famous for queues, and for selling out early."
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "bakery",
+      "heritage"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-german-bakery",
+    "name": "German Bakery",
+    "cityId": "pune",
+    "area": "Koregaon Park",
+    "mapsQuery": "German Bakery, Koregaon Park, Pune",
+    "kind": "cafe",
+    "costForTwo": {
+      "min": 500,
+      "max": 900,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "crowd": {
+      "level": "moderate",
+      "basis": "editorial-estimate"
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "cafe"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-marzorin",
+    "name": "Marz-o-rin",
+    "cityId": "pune",
+    "area": "Camp",
+    "mapsQuery": "Marz-o-rin, Camp, Pune",
+    "kind": "cafe",
+    "costForTwo": {
+      "min": 300,
+      "max": 600,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "crowd": {
+      "level": "moderate",
+      "basis": "editorial-estimate"
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "cafe",
+      "heritage"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-vaishali",
+    "name": "Vaishali",
+    "cityId": "pune",
+    "area": "FC Road",
+    "mapsQuery": "Vaishali, FC Road, Pune",
+    "kind": "restaurant",
+    "costForTwo": {
+      "min": 300,
+      "max": 600,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "crowd": {
+      "level": "packed",
+      "basis": "editorial-estimate",
+      "note": "Morning and weekend waits are part of the ritual."
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "breakfast",
+      "student-favourite"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-rupali",
+    "name": "Rupali",
+    "cityId": "pune",
+    "area": "FC Road",
+    "mapsQuery": "Rupali, FC Road, Pune",
+    "kind": "restaurant",
+    "costForTwo": {
+      "min": 250,
+      "max": 500,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "crowd": {
+      "level": "packed",
+      "basis": "editorial-estimate"
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "breakfast"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-wadeshwar",
+    "name": "Wadeshwar",
+    "cityId": "pune",
+    "area": "FC Road",
+    "mapsQuery": "Wadeshwar, FC Road, Pune",
+    "kind": "restaurant",
+    "costForTwo": {
+      "min": 250,
+      "max": 500,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "crowd": {
+      "level": "moderate",
+      "basis": "editorial-estimate"
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "breakfast"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-shreyas",
+    "name": "Shreyas",
+    "cityId": "pune",
+    "area": "Deccan",
+    "mapsQuery": "Shreyas, Deccan, Pune",
+    "kind": "restaurant",
+    "costForTwo": {
+      "min": 600,
+      "max": 900,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "crowd": {
+      "level": "packed",
+      "basis": "editorial-estimate",
+      "note": "Weekend lunch is the busiest slot."
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "thali",
+      "maharashtrian",
+      "veg"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-durvankur",
+    "name": "Durvankur Dining Hall",
+    "cityId": "pune",
+    "area": "Sadashiv Peth",
+    "mapsQuery": "Durvankur Dining Hall, Sadashiv Peth, Pune",
+    "kind": "dining-hall",
+    "costForTwo": {
+      "min": 600,
+      "max": 900,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "crowd": {
+      "level": "moderate",
+      "basis": "editorial-estimate"
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "thali",
+      "veg"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-nisarga",
+    "name": "Nisarga",
+    "cityId": "pune",
+    "mapsQuery": "Nisarga, Pune",
+    "kind": "restaurant",
+    "costForTwo": {
+      "min": 900,
+      "max": 1500,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "crowd": {
+      "level": "moderate",
+      "basis": "editorial-estimate"
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "malvani",
+      "seafood"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-ashok-vada-pav",
+    "name": "Ashok Vada Pav",
+    "cityId": "mumbai",
+    "area": "Dadar",
+    "mapsQuery": "Ashok Vada Pav, Dadar, Mumbai",
+    "kind": "stall",
+    "costForTwo": {
+      "min": 40,
+      "max": 100,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "crowd": {
+      "level": "crazy",
+      "basis": "editorial-estimate",
+      "note": "Lunchtime rush near Kirti College is well known."
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street",
+      "legend"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-sardar-pav-bhaji",
+    "name": "Sardar Pav Bhaji",
+    "cityId": "mumbai",
+    "area": "Tardeo",
+    "mapsQuery": "Sardar Pav Bhaji, Tardeo, Mumbai",
+    "kind": "restaurant",
+    "costForTwo": {
+      "min": 300,
+      "max": 600,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "crowd": {
+      "level": "packed",
+      "basis": "editorial-estimate"
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street",
+      "legend"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-elco",
+    "name": "Elco Pani Puri Centre",
+    "cityId": "mumbai",
+    "area": "Bandra",
+    "mapsQuery": "Elco Pani Puri Centre, Bandra, Mumbai",
+    "kind": "stall",
+    "costForTwo": {
+      "min": 150,
+      "max": 350,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "crowd": {
+      "level": "packed",
+      "basis": "editorial-estimate"
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-bademiya",
+    "name": "Bademiya",
+    "cityId": "mumbai",
+    "area": "Colaba",
+    "mapsQuery": "Bademiya, Colaba, Mumbai",
+    "kind": "stall",
+    "costForTwo": {
+      "min": 500,
+      "max": 900,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "crowd": {
+      "level": "packed",
+      "basis": "editorial-estimate",
+      "note": "Late-night crowd."
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "late-night",
+      "kebabs"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-delhi-darbar",
+    "name": "Jaffer Bhai's Delhi Darbar",
+    "cityId": "mumbai",
+    "mapsQuery": "Jaffer Bhai's Delhi Darbar, Mumbai",
+    "kind": "restaurant",
+    "costForTwo": {
+      "min": 700,
+      "max": 1200,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "crowd": {
+      "level": "moderate",
+      "basis": "editorial-estimate"
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "mughlai"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-britannia",
+    "name": "Britannia & Co.",
+    "cityId": "mumbai",
+    "area": "Ballard Estate",
+    "mapsQuery": "Britannia & Co., Ballard Estate, Mumbai",
+    "kind": "restaurant",
+    "costForTwo": {
+      "min": 1000,
+      "max": 1600,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "crowd": {
+      "level": "packed",
+      "basis": "editorial-estimate",
+      "note": "Lunch only; queues at peak."
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "parsi",
+      "heritage"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-cafe-madras",
+    "name": "Café Madras",
+    "cityId": "mumbai",
+    "area": "Matunga",
+    "mapsQuery": "Café Madras, Matunga, Mumbai",
+    "kind": "restaurant",
+    "costForTwo": {
+      "min": 300,
+      "max": 600,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "crowd": {
+      "level": "packed",
+      "basis": "editorial-estimate"
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "breakfast",
+      "heritage"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-ram-ashraya",
+    "name": "Ram Ashraya",
+    "cityId": "mumbai",
+    "area": "Matunga",
+    "mapsQuery": "Ram Ashraya, Matunga, Mumbai",
+    "kind": "restaurant",
+    "costForTwo": {
+      "min": 250,
+      "max": 500,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "crowd": {
+      "level": "packed",
+      "basis": "editorial-estimate"
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "breakfast"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-thaker",
+    "name": "Shree Thaker Bhojanalay",
+    "cityId": "mumbai",
+    "area": "Kalbadevi",
+    "mapsQuery": "Shree Thaker Bhojanalay, Kalbadevi, Mumbai",
+    "kind": "dining-hall",
+    "costForTwo": {
+      "min": 1000,
+      "max": 1600,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "crowd": {
+      "level": "moderate",
+      "basis": "editorial-estimate"
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "thali",
+      "veg",
+      "gujarati"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-trishna",
+    "name": "Trishna",
+    "cityId": "mumbai",
+    "area": "Fort",
+    "mapsQuery": "Trishna, Fort, Mumbai",
+    "kind": "restaurant",
+    "costForTwo": {
+      "min": 2500,
+      "max": 4000,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "crowd": {
+      "level": "moderate",
+      "basis": "editorial-estimate"
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "seafood"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-mahesh",
+    "name": "Mahesh Lunch Home",
+    "cityId": "mumbai",
+    "area": "Fort",
+    "mapsQuery": "Mahesh Lunch Home, Fort, Mumbai",
+    "kind": "restaurant",
+    "costForTwo": {
+      "min": 1800,
+      "max": 3000,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "crowd": {
+      "level": "moderate",
+      "basis": "editorial-estimate"
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "seafood",
+      "mangalorean"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-gajalee",
+    "name": "Gajalee",
+    "cityId": "mumbai",
+    "area": "Vile Parle",
+    "mapsQuery": "Gajalee, Vile Parle, Mumbai",
+    "kind": "restaurant",
+    "costForTwo": {
+      "min": 1800,
+      "max": 3000,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "crowd": {
+      "level": "moderate",
+      "basis": "editorial-estimate"
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "seafood",
+      "malvani"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-k-rustom",
+    "name": "K. Rustom & Co.",
+    "cityId": "mumbai",
+    "area": "Churchgate",
+    "mapsQuery": "K. Rustom & Co., Churchgate, Mumbai",
+    "kind": "stall",
+    "costForTwo": {
+      "min": 150,
+      "max": 300,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "crowd": {
+      "level": "moderate",
+      "basis": "editorial-estimate"
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "ice-cream",
+      "heritage"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "diveagar-rane-bandhu",
+    "name": "Rane Bandhu Khanawal",
+    "cityId": "diveagar",
+    "mapsQuery": "Rane Bandhu Khanawal, Diveagar",
+    "kind": "khanawal",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "konkani",
+      "seafood",
+      "featured"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  }
+]

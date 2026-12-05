@@ -1,0 +1,271 @@
+[
+  {
+    "id": "vada-pav",
+    "name": "Vada Pav",
+    "group": "street",
+    "glyph": "🥔",
+    "accent": "#E8432E",
+    "description": "Maharashtra's pocket-sized hero: spiced potato vada, soft pav, fiery chutney.",
+    "aliases": [
+      "wada pav",
+      "vadapav"
+    ]
+  },
+  {
+    "id": "pani-puri",
+    "name": "Pani Puri",
+    "group": "street",
+    "glyph": "🫧",
+    "accent": "#2FA36B",
+    "description": "Crisp puris, tangy mint water, the one-bite flavour bomb.",
+    "aliases": [
+      "golgappa",
+      "puchka"
+    ]
+  },
+  {
+    "id": "pav-bhaji",
+    "name": "Pav Bhaji",
+    "group": "street",
+    "glyph": "🧈",
+    "accent": "#F26B1D",
+    "description": "Buttery mashed-veg bhaji with toasted pav. Extra butter is a lifestyle.",
+    "aliases": []
+  },
+  {
+    "id": "chole-bhature",
+    "name": "Chole Bhature",
+    "group": "street",
+    "glyph": "🫓",
+    "accent": "#D9831F",
+    "description": "Puffed bhature and slow-cooked chole, North India's weekend ritual.",
+    "aliases": []
+  },
+  {
+    "id": "shawarma",
+    "name": "Shawarma",
+    "group": "street",
+    "glyph": "🌯",
+    "accent": "#B5651D",
+    "description": "Spit-roasted meat, garlic toum, wrapped tight. Late-night essential.",
+    "aliases": []
+  },
+  {
+    "id": "momos",
+    "name": "Momos",
+    "group": "street",
+    "glyph": "🥟",
+    "accent": "#C94F7C",
+    "description": "Steamed or fried dumplings with that red-hot chutney.",
+    "aliases": [
+      "dumplings"
+    ]
+  },
+  {
+    "id": "butter-chicken",
+    "name": "Butter Chicken",
+    "group": "main",
+    "glyph": "🍗",
+    "accent": "#E2572B",
+    "description": "Tandoor-charred chicken in a silky tomato-butter makhani gravy.",
+    "aliases": [
+      "murgh makhani",
+      "chicken makhani"
+    ]
+  },
+  {
+    "id": "tandoori-chicken",
+    "name": "Tandoori Chicken & Kebabs",
+    "group": "main",
+    "glyph": "🔥",
+    "accent": "#C0392B",
+    "description": "Yoghurt-marinated, clay-oven blistered, smoky to the bone.",
+    "aliases": [
+      "kebab",
+      "tikka"
+    ]
+  },
+  {
+    "id": "chicken-thali",
+    "name": "Chicken Thali",
+    "group": "main",
+    "glyph": "🍛",
+    "accent": "#D35400",
+    "description": "Full-plate chicken meals: sukka, rassa, bhakri and all the sides.",
+    "aliases": []
+  },
+  {
+    "id": "mutton-thali",
+    "name": "Mutton Thali",
+    "group": "main",
+    "glyph": "🥘",
+    "accent": "#8E3B2E",
+    "description": "Kolhapuri-style mutton thalis with tambda and pandhra rassa.",
+    "aliases": [
+      "tambda rassa",
+      "pandhra rassa"
+    ]
+  },
+  {
+    "id": "mutton-specialties",
+    "name": "Mutton Specialties",
+    "group": "main",
+    "glyph": "🍖",
+    "accent": "#7A2E1F",
+    "description": "Nihari, raan, kheema, dhansak: the slow-cooked mutton greats.",
+    "aliases": [
+      "kheema",
+      "nihari",
+      "dhansak"
+    ]
+  },
+  {
+    "id": "biryani",
+    "name": "Biryani",
+    "group": "main",
+    "glyph": "🍚",
+    "accent": "#E0A21B",
+    "description": "Layered rice, meat and spice. Every city has its war over it.",
+    "aliases": [
+      "biriyani"
+    ]
+  },
+  {
+    "id": "soya-chaap",
+    "name": "Soya Chaap",
+    "group": "main",
+    "glyph": "🌿",
+    "accent": "#6B8E23",
+    "description": "Delhi's vegetarian tandoor star, malai or masala.",
+    "aliases": []
+  },
+  {
+    "id": "north-indian-meal",
+    "name": "Proper North Indian Meal",
+    "group": "main",
+    "glyph": "🍽️",
+    "accent": "#A0522D",
+    "description": "Dal makhani, paneer, rotis off the tandoor. The full spread.",
+    "aliases": []
+  },
+  {
+    "id": "south-indian",
+    "name": "South Indian",
+    "group": "main",
+    "glyph": "🥞",
+    "accent": "#E5B53A",
+    "description": "Dosas, idlis, vadas, filter coffee. Breakfast of champions.",
+    "aliases": [
+      "dosa",
+      "idli",
+      "uttapam"
+    ]
+  },
+  {
+    "id": "bengali",
+    "name": "Bengali Cuisine",
+    "group": "main",
+    "glyph": "🐟",
+    "accent": "#C4512E",
+    "description": "Kosha mangsho, shorshe ilish, mishti doi. Bengal on a plate.",
+    "aliases": []
+  },
+  {
+    "id": "jain-food",
+    "name": "Jain Food",
+    "group": "main",
+    "glyph": "🥗",
+    "accent": "#5E9E5A",
+    "description": "No onion, no garlic, no root veg, and absolutely no compromise on taste.",
+    "aliases": [
+      "jain"
+    ]
+  },
+  {
+    "id": "veg-thali",
+    "name": "Veg Thali",
+    "group": "main",
+    "glyph": "🟢",
+    "accent": "#4E8F3A",
+    "description": "Unlimited Maharashtrian and Gujarati thalis: the full vegetarian spread.",
+    "aliases": [
+      "maharashtrian thali",
+      "gujarati thali"
+    ]
+  },
+  {
+    "id": "fish-thali",
+    "name": "Fish Thali",
+    "group": "main",
+    "glyph": "🐠",
+    "accent": "#1E8C93",
+    "description": "Konkani and Malvani thalis: fried fish, curry, rice, sol kadhi.",
+    "aliases": [
+      "malvani",
+      "konkani thali"
+    ]
+  },
+  {
+    "id": "burgers",
+    "name": "Burgers",
+    "group": "world",
+    "glyph": "🍔",
+    "accent": "#C0392B",
+    "description": "Smash, stacked or old-school. Juicy, messy, worth it.",
+    "aliases": []
+  },
+  {
+    "id": "pizza",
+    "name": "Pizza",
+    "group": "world",
+    "glyph": "🍕",
+    "accent": "#E74C3C",
+    "description": "Wood-fired, Neapolitan or local-style loaded slices.",
+    "aliases": []
+  },
+  {
+    "id": "pasta",
+    "name": "Pasta",
+    "group": "world",
+    "glyph": "🍝",
+    "accent": "#E67E22",
+    "description": "Fresh, al dente, sauced right.",
+    "aliases": []
+  },
+  {
+    "id": "cakes-desserts",
+    "name": "Cakes & Desserts",
+    "group": "world",
+    "glyph": "🍰",
+    "accent": "#D96C9C",
+    "description": "Old bakeries and new patisseries. Mawa cakes to cheesecakes.",
+    "aliases": [
+      "bakery",
+      "dessert"
+    ]
+  },
+  {
+    "id": "gelato",
+    "name": "Gelato & Ice Cream",
+    "group": "world",
+    "glyph": "🍨",
+    "accent": "#8E6CC9",
+    "description": "Dense, silky gelato and the city's classic ice-cream counters.",
+    "aliases": [
+      "ice cream"
+    ]
+  },
+  {
+    "id": "seafood",
+    "name": "Seafood",
+    "group": "world",
+    "glyph": "🦐",
+    "accent": "#1F6F8B",
+    "description": "Coastal curries, rava fry, butter-garlic crab. Freshness is everything.",
+    "aliases": [
+      "fish",
+      "prawns",
+      "crab"
+    ]
+  }
+]

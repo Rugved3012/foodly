@@ -1,0 +1,794 @@
+[
+  {
+    "id": "pune-garden-vada-pav__vada-pav",
+    "restaurantId": "pune-garden-vada-pav",
+    "dishId": "vada-pav",
+    "cityId": "pune",
+    "signatureItem": "Vada pav",
+    "why": "A Camp institution for vada pav, often named when Punekars argue about the city's best.",
+    "evidence": [
+      {
+        "id": "pune-garden-vada-pav__vada-pav__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 5,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-joshi-wadewale__vada-pav",
+    "restaurantId": "pune-joshi-wadewale",
+    "dishId": "vada-pav",
+    "cityId": "pune",
+    "signatureItem": "Vada pav",
+    "why": "A long-running Pune vada pav name with multiple outlets; consistent and easy to find.",
+    "evidence": [
+      {
+        "id": "pune-joshi-wadewale__vada-pav__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 3,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-sp-biryani__biryani",
+    "restaurantId": "pune-sp-biryani",
+    "dishId": "biryani",
+    "cityId": "pune",
+    "signatureItem": "Mutton biryani",
+    "why": "Old-Pune biryani house that comes up whenever Pune biryani is discussed.",
+    "evidence": [
+      {
+        "id": "pune-sp-biryani__biryani__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 5,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-dorabjee__biryani",
+    "restaurantId": "pune-dorabjee",
+    "dishId": "biryani",
+    "cityId": "pune",
+    "signatureItem": "Mutton biryani",
+    "why": "Heritage Parsi-run restaurant in Camp, around for generations.",
+    "evidence": [
+      {
+        "id": "pune-dorabjee__biryani__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 3,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-dorabjee__mutton-specialties",
+    "restaurantId": "pune-dorabjee",
+    "dishId": "mutton-specialties",
+    "cityId": "pune",
+    "signatureItem": "Mutton dhansak",
+    "why": "Parsi classics, dhansak in particular, at one of Camp's oldest eateries.",
+    "evidence": [
+      {
+        "id": "pune-dorabjee__mutton-specialties__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 4,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-blue-nile__biryani",
+    "restaurantId": "pune-blue-nile",
+    "dishId": "biryani",
+    "cityId": "pune",
+    "signatureItem": "Chicken biryani",
+    "why": "A Camp biryani stalwart with a loyal following.",
+    "evidence": [
+      {
+        "id": "pune-blue-nile__biryani__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 4,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-george__biryani",
+    "restaurantId": "pune-george",
+    "dishId": "biryani",
+    "cityId": "pune",
+    "signatureItem": "Biryani",
+    "why": "Old Camp restaurant known for Mughlai food and biryani.",
+    "evidence": [
+      {
+        "id": "pune-george__biryani__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 3,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-kayani__cakes-desserts",
+    "restaurantId": "pune-kayani",
+    "dishId": "cakes-desserts",
+    "cityId": "pune",
+    "signatureItem": "Mawa cake & Shrewsbury biscuits",
+    "why": "The bakery Punekars send boxes of to relatives abroad.",
+    "evidence": [
+      {
+        "id": "pune-kayani__cakes-desserts__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 5,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-german-bakery__cakes-desserts",
+    "restaurantId": "pune-german-bakery",
+    "dishId": "cakes-desserts",
+    "cityId": "pune",
+    "signatureItem": "Cakes & pastries",
+    "why": "A Koregaon Park landmark café and bakery.",
+    "evidence": [
+      {
+        "id": "pune-german-bakery__cakes-desserts__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 3,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-marzorin__cakes-desserts",
+    "restaurantId": "pune-marzorin",
+    "dishId": "cakes-desserts",
+    "cityId": "pune",
+    "signatureItem": "Desserts",
+    "why": "A Camp café generations of Punekars grew up with.",
+    "evidence": [
+      {
+        "id": "pune-marzorin__cakes-desserts__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 3,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-vaishali__south-indian",
+    "restaurantId": "pune-vaishali",
+    "dishId": "south-indian",
+    "cityId": "pune",
+    "signatureItem": "SPDP & dosa",
+    "why": "FC Road's breakfast address and a student rite of passage.",
+    "evidence": [
+      {
+        "id": "pune-vaishali__south-indian__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 5,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-rupali__south-indian",
+    "restaurantId": "pune-rupali",
+    "dishId": "south-indian",
+    "cityId": "pune",
+    "signatureItem": "Dosa & idli",
+    "why": "Vaishali's FC Road neighbour with its own loyal camp.",
+    "evidence": [
+      {
+        "id": "pune-rupali__south-indian__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 4,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-wadeshwar__south-indian",
+    "restaurantId": "pune-wadeshwar",
+    "dishId": "south-indian",
+    "cityId": "pune",
+    "signatureItem": "Dosa",
+    "why": "FC Road South Indian spot often listed alongside Vaishali and Rupali.",
+    "evidence": [
+      {
+        "id": "pune-wadeshwar__south-indian__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 3,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-shreyas__veg-thali",
+    "restaurantId": "pune-shreyas",
+    "dishId": "veg-thali",
+    "cityId": "pune",
+    "signatureItem": "Maharashtrian veg thali",
+    "why": "Deccan's go-to Maharashtrian thali house.",
+    "evidence": [
+      {
+        "id": "pune-shreyas__veg-thali__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 4,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-durvankur__veg-thali",
+    "restaurantId": "pune-durvankur",
+    "dishId": "veg-thali",
+    "cityId": "pune",
+    "signatureItem": "Unlimited veg thali",
+    "why": "Sadashiv Peth dining hall serving unlimited vegetarian thalis.",
+    "evidence": [
+      {
+        "id": "pune-durvankur__veg-thali__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 4,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-nisarga__seafood",
+    "restaurantId": "pune-nisarga",
+    "dishId": "seafood",
+    "cityId": "pune",
+    "signatureItem": "Malvani seafood",
+    "why": "Malvani seafood restaurant frequently recommended for fish thalis.",
+    "evidence": [
+      {
+        "id": "pune-nisarga__seafood__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 4,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-nisarga__fish-thali",
+    "restaurantId": "pune-nisarga",
+    "dishId": "fish-thali",
+    "cityId": "pune",
+    "signatureItem": "Malvani fish thali",
+    "why": "Malvani-style fish thali in Pune.",
+    "evidence": [
+      {
+        "id": "pune-nisarga__fish-thali__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 4,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-ashok-vada-pav__vada-pav",
+    "restaurantId": "mumbai-ashok-vada-pav",
+    "dishId": "vada-pav",
+    "cityId": "mumbai",
+    "signatureItem": "Vada pav & chura pav",
+    "why": "Widely credited as one of Mumbai's definitive vada pavs, near Kirti College.",
+    "evidence": [
+      {
+        "id": "mumbai-ashok-vada-pav__vada-pav__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 5,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-sardar-pav-bhaji__pav-bhaji",
+    "restaurantId": "mumbai-sardar-pav-bhaji",
+    "dishId": "pav-bhaji",
+    "cityId": "mumbai",
+    "signatureItem": "Butter pav bhaji",
+    "why": "Mumbai's famous butter-loaded pav bhaji in Tardeo.",
+    "evidence": [
+      {
+        "id": "mumbai-sardar-pav-bhaji__pav-bhaji__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 5,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-elco__pani-puri",
+    "restaurantId": "mumbai-elco",
+    "dishId": "pani-puri",
+    "cityId": "mumbai",
+    "signatureItem": "Pani puri",
+    "why": "Bandra's long-running chaat counter.",
+    "evidence": [
+      {
+        "id": "mumbai-elco__pani-puri__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 4,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-bademiya__tandoori-chicken",
+    "restaurantId": "mumbai-bademiya",
+    "dishId": "tandoori-chicken",
+    "cityId": "mumbai",
+    "signatureItem": "Seekh kebab & chicken tikka",
+    "why": "Colaba's late-night kebab institution.",
+    "evidence": [
+      {
+        "id": "mumbai-bademiya__tandoori-chicken__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 4,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-delhi-darbar__biryani",
+    "restaurantId": "mumbai-delhi-darbar",
+    "dishId": "biryani",
+    "cityId": "mumbai",
+    "signatureItem": "Mutton biryani",
+    "why": "Mughlai restaurant long associated with Mumbai biryani.",
+    "evidence": [
+      {
+        "id": "mumbai-delhi-darbar__biryani__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 3,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-britannia__biryani",
+    "restaurantId": "mumbai-britannia",
+    "dishId": "biryani",
+    "cityId": "mumbai",
+    "signatureItem": "Berry pulao",
+    "why": "Parsi berry pulao at a heritage Irani café. Not biryani, but the debate is half the fun.",
+    "evidence": [
+      {
+        "id": "mumbai-britannia__biryani__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 4,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-cafe-madras__south-indian",
+    "restaurantId": "mumbai-cafe-madras",
+    "dishId": "south-indian",
+    "cityId": "mumbai",
+    "signatureItem": "Dosa & filter coffee",
+    "why": "Matunga's classic South Indian café.",
+    "evidence": [
+      {
+        "id": "mumbai-cafe-madras__south-indian__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 5,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-ram-ashraya__south-indian",
+    "restaurantId": "mumbai-ram-ashraya",
+    "dishId": "south-indian",
+    "cityId": "mumbai",
+    "signatureItem": "Idli & dosa",
+    "why": "Early-morning Matunga breakfast staple.",
+    "evidence": [
+      {
+        "id": "mumbai-ram-ashraya__south-indian__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 4,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-thaker__veg-thali",
+    "restaurantId": "mumbai-thaker",
+    "dishId": "veg-thali",
+    "cityId": "mumbai",
+    "signatureItem": "Gujarati thali",
+    "why": "Kalbadevi's well-known Gujarati thali house.",
+    "evidence": [
+      {
+        "id": "mumbai-thaker__veg-thali__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 4,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-trishna__seafood",
+    "restaurantId": "mumbai-trishna",
+    "dishId": "seafood",
+    "cityId": "mumbai",
+    "signatureItem": "Butter garlic crab",
+    "why": "Kala Ghoda seafood name known for its crab.",
+    "evidence": [
+      {
+        "id": "mumbai-trishna__seafood__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 5,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-mahesh__seafood",
+    "restaurantId": "mumbai-mahesh",
+    "dishId": "seafood",
+    "cityId": "mumbai",
+    "signatureItem": "Mangalorean seafood",
+    "why": "Fort's Mangalorean seafood classic.",
+    "evidence": [
+      {
+        "id": "mumbai-mahesh__seafood__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 4,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-gajalee__seafood",
+    "restaurantId": "mumbai-gajalee",
+    "dishId": "seafood",
+    "cityId": "mumbai",
+    "signatureItem": "Malvani seafood",
+    "why": "Malvani seafood restaurant in Vile Parle.",
+    "evidence": [
+      {
+        "id": "mumbai-gajalee__seafood__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 4,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-gajalee__fish-thali",
+    "restaurantId": "mumbai-gajalee",
+    "dishId": "fish-thali",
+    "cityId": "mumbai",
+    "signatureItem": "Malvani fish thali",
+    "why": "Malvani fish thali in Mumbai's western suburbs.",
+    "evidence": [
+      {
+        "id": "mumbai-gajalee__fish-thali__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 3,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-k-rustom__gelato",
+    "restaurantId": "mumbai-k-rustom",
+    "dishId": "gelato",
+    "cityId": "mumbai",
+    "signatureItem": "Ice-cream sandwich",
+    "why": "Churchgate's old ice-cream sandwich counter.",
+    "evidence": [
+      {
+        "id": "mumbai-k-rustom__gelato__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 4,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "diveagar-rane-bandhu__fish-thali",
+    "restaurantId": "diveagar-rane-bandhu",
+    "dishId": "fish-thali",
+    "cityId": "diveagar",
+    "signatureItem": "Konkani fish thali",
+    "why": "Requested FoOdLY destination pick for home-style coastal seafood in Diveagar. Menu, prices and hours pending verification.",
+    "evidence": [
+      {
+        "id": "diveagar-rane-bandhu__fish-thali__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 5,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "diveagar-rane-bandhu__seafood",
+    "restaurantId": "diveagar-rane-bandhu",
+    "dishId": "seafood",
+    "cityId": "diveagar",
+    "signatureItem": "Catch of the day",
+    "why": "Requested FoOdLY destination pick for fresh Konkan-coast seafood. Details pending verification.",
+    "evidence": [
+      {
+        "id": "diveagar-rane-bandhu__seafood__editorial",
+        "type": "editorial",
+        "title": "FoOdLY editorial seed",
+        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": true,
+        "editorialStrength": 5,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  }
+]

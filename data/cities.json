@@ -1,0 +1,38 @@
+[
+  {
+    "id": "pune",
+    "name": "Pune",
+    "kind": "city",
+    "state": "Maharashtra",
+    "tagline": "Peth lanes, Camp bakeries, FC Road breakfasts.",
+    "blurb": "Our launch city. From Sadashiv Peth biryani to Camp's old bakeries, Pune hides its best plates in places that never chase ratings.",
+    "status": "live",
+    "accent": "#E8432E"
+  },
+  {
+    "id": "mumbai",
+    "name": "Mumbai",
+    "kind": "city",
+    "state": "Maharashtra",
+    "tagline": "Vada pav at the station, berry pulao at noon, seafood after dark.",
+    "blurb": "The city that eats standing up. Street legends, Irani cafés and coastal kitchens.",
+    "status": "beta",
+    "accent": "#F2A516"
+  },
+  {
+    "id": "diveagar",
+    "name": "Diveagar",
+    "kind": "destination",
+    "state": "Maharashtra · Raigad coast",
+    "tagline": "Konkan coast. Fish thali. Slow afternoons.",
+    "blurb": "A quiet beach village on the Raigad coast. Come for the sea, stay for home-style Konkani fish thalis served in family-run khanawals.",
+    "status": "beta",
+    "highlights": [
+      "Konkani fish thali",
+      "Fresh catch of the day",
+      "Sol kadhi",
+      "Home-style khanawals"
+    ],
+    "accent": "#1E8C93"
+  }
+]

@@ -1,0 +1,290 @@
+{
+  "board": {
+    "cityId": "mumbai",
+    "dishId": "north-indian-meal"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page, places outside Mumbai proper (Thane, Navi Mumbai) and places that may have closed are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "mumbai-khyber",
+      "name": "Khyber",
+      "cityId": "mumbai",
+      "area": "Fort (Kala Ghoda)",
+      "mapsQuery": "Khyber, Fort, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "north-indian",
+        "legend"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-dum-pukht",
+      "name": "Dum Pukht (ITC Maratha)",
+      "cityId": "mumbai",
+      "area": "Sahar (Andheri East)",
+      "mapsQuery": "Dum Pukht (ITC Maratha), Sahar, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "fine-dine",
+        "awadhi"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-great-punjab",
+      "name": "The Great Punjab",
+      "cityId": "mumbai",
+      "area": "Bandra West",
+      "mapsQuery": "The Great Punjab, Bandra West, Mumbai",
+      "kind": "restaurant",
+      "socials": [
+        {
+          "platform": "other",
+          "url": "https://wanderlog.com/place/details/1550140/the-great-punjab-restaurant",
+          "official": false,
+          "label": "Wanderlog reviews"
+        }
+      ],
+      "photos": [],
+      "tags": [
+        "north-indian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-lotus-cafe",
+      "name": "Lotus Cafe (JW Marriott Juhu)",
+      "cityId": "mumbai",
+      "area": "Juhu",
+      "mapsQuery": "Lotus Cafe (JW Marriott Juhu), Juhu, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "hotel"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-pritam-da-dhaba",
+      "name": "Pritam Da Dhaba",
+      "cityId": "mumbai",
+      "area": "Dadar East",
+      "mapsQuery": "Pritam Da Dhaba, Dadar East, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "north-indian",
+        "dhaba"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-mini-punjab",
+      "name": "Mini Punjab",
+      "cityId": "mumbai",
+      "area": "Powai (and other branches)",
+      "mapsQuery": "Mini Punjab, Powai, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "north-indian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "mumbai-khyber__north-indian-meal",
+      "restaurantId": "mumbai-khyber",
+      "dishId": "north-indian-meal",
+      "cityId": "mumbai",
+      "signatureItem": "Dal, kebabs & curries",
+      "why": "Named the city's best North Indian restaurant by a chef.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-80",
+          "type": "blog",
+          "url": "https://www.timeout.com/mumbai/restaurants/chef-rijul-gulati-guide-to-punjabi-comfort-food-in-mumbai",
+          "title": "Time Out Mumbai: Chef Rijul Gulati's Guide to Punjabi Comfort Food",
+          "summary": "Per search summary: Khyber called the best North Indian restaurant in the city.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-dum-pukht__north-indian-meal",
+      "restaurantId": "mumbai-dum-pukht",
+      "dishId": "north-indian-meal",
+      "cityId": "mumbai",
+      "signatureItem": "Dal makhani",
+      "why": "ITC Maratha's Awadhi room; a 'killer' dal at about ₹720.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-81",
+          "type": "blog",
+          "url": "https://www.timeout.com/mumbai/restaurants/chef-rijul-gulati-guide-to-punjabi-comfort-food-in-mumbai",
+          "title": "Time Out Mumbai: Chef Rijul Gulati's Guide to Punjabi Comfort Food",
+          "summary": "Per search summary: Dum Pukht's dal makhani (about ₹720) called a killer dal.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-great-punjab__north-indian-meal",
+      "restaurantId": "mumbai-great-punjab",
+      "dishId": "north-indian-meal",
+      "cityId": "mumbai",
+      "signatureItem": "Dal makhani",
+      "why": "Bandra; serving Punjabi food for 30+ years.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-82",
+          "type": "news",
+          "url": "https://www.freepressjournal.in/amp/lifestyle/the-great-punjab-bandra-mumbai-has-been-serving-authentic-punjabi-food-for-more-than-three-decades",
+          "title": "Free Press Journal: The Great Punjab, Bandra",
+          "summary": "Per search summary: Dedicated piece: serving Punjabi food for more than three decades.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-mum-20261205-83",
+          "type": "blog",
+          "url": "https://wanderlog.com/place/details/1550140/the-great-punjab-restaurant",
+          "title": "Wanderlog: The Great Punjab (reviews)",
+          "summary": "Per search summary: Reviewers praise the dal makhani.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-lotus-cafe__north-indian-meal",
+      "restaurantId": "mumbai-lotus-cafe",
+      "dishId": "north-indian-meal",
+      "cityId": "mumbai",
+      "signatureItem": "24-hour dal makhani",
+      "why": "JW Marriott Juhu's coffee shop, known for slow-cooked dal.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-84",
+          "type": "blog",
+          "url": "https://curlytales.com/best-dal-makhani-places-in-mumbai",
+          "title": "Curly Tales: Best Dal Makhani Places in Mumbai",
+          "summary": "Per search summary: Lotus Cafe at JW Marriott Juhu listed for its 24-hour dal makhani. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-pritam-da-dhaba__north-indian-meal",
+      "restaurantId": "mumbai-pritam-da-dhaba",
+      "dishId": "north-indian-meal",
+      "cityId": "mumbai",
+      "signatureItem": "Dal makhani & Punjabi spread",
+      "why": "Dadar East dhaba, on two dal lists.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-85",
+          "type": "blog",
+          "url": "https://curlytales.com/best-dal-makhani-places-in-mumbai",
+          "title": "Curly Tales: Best Dal Makhani Places in Mumbai",
+          "summary": "Per search summary: Pritam's Dhaba listed for dal makhani. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-mum-20261205-86",
+          "type": "blog",
+          "url": "https://www.eazydiner.com/food-trends/punjabi-restaurants-in-mumbai-where-the-city-goes-for-dal-makhani-butter-chicken-sarson-da-saag-and-dhaba-style-feasts",
+          "title": "EazyDiner: Punjabi Restaurants in Mumbai (2026)",
+          "summary": "Per search summary: Pritam's named in a 2026 guide to Punjabi restaurants. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2026-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-mini-punjab__north-indian-meal",
+      "restaurantId": "mumbai-mini-punjab",
+      "dishId": "north-indian-meal",
+      "cityId": "mumbai",
+      "signatureItem": "Punjabi thali & dal",
+      "why": "In a 2026 Punjabi guide.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-87",
+          "type": "blog",
+          "url": "https://www.eazydiner.com/food-trends/punjabi-restaurants-in-mumbai-where-the-city-goes-for-dal-makhani-butter-chicken-sarson-da-saag-and-dhaba-style-feasts",
+          "title": "EazyDiner: Punjabi Restaurants in Mumbai (2026)",
+          "summary": "Per search summary: Mini Punjab named in a 2026 guide to Punjabi restaurants. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2026-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Punjab Grill (BKC) / Oye Kake (Lower Parel)",
+      "area": "",
+      "note": "Both in the 2026 EazyDiner Punjabi guide.",
+      "source": "https://www.eazydiner.com/food-trends/punjabi-restaurants-in-mumbai-where-the-city-goes-for-dal-makhani-butter-chicken-sarson-da-saag-and-dhaba-style-feasts"
+    }
+  ]
+}

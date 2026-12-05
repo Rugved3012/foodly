@@ -1,0 +1,269 @@
+{
+  "board": {
+    "cityId": "mumbai",
+    "dishId": "cakes-desserts"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page, places outside Mumbai proper (Thane, Navi Mumbai) and places that may have closed are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "mumbai-yazdani",
+      "name": "Yazdani Bakery",
+      "cityId": "mumbai",
+      "area": "Fort",
+      "mapsQuery": "Yazdani Bakery, Fort, Mumbai",
+      "kind": "bakery",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "irani",
+        "legend"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-sassanian",
+      "name": "Sassanian Boulangerie",
+      "cityId": "mumbai",
+      "area": "Marine Lines",
+      "mapsQuery": "Sassanian Boulangerie, Marine Lines, Mumbai",
+      "kind": "bakery",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "irani",
+        "legend"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-kyani",
+      "name": "Kyani & Co.",
+      "cityId": "mumbai",
+      "area": "Dhobi Talao",
+      "mapsQuery": "Kyani & Co., Dhobi Talao, Mumbai",
+      "kind": "cafe",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "irani",
+        "legend"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-theobroma",
+      "name": "Theobroma",
+      "cityId": "mumbai",
+      "area": "Several outlets (first in Colaba)",
+      "mapsQuery": "Theobroma, Several outlets, Mumbai",
+      "kind": "bakery",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "patisserie"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-cafe-andora",
+      "name": "Café Andora",
+      "cityId": "mumbai",
+      "area": "Bandra West",
+      "mapsQuery": "Café Andora, Bandra West, Mumbai",
+      "kind": "bakery",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "old-school"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-goriawallas",
+      "name": "Goriawalla's Cake Shop",
+      "cityId": "mumbai",
+      "mapsQuery": "Goriawalla's Cake Shop, Mumbai",
+      "kind": "bakery",
+      "socials": [
+        {
+          "platform": "other",
+          "url": "https://wanderlog.com/place/details/9576601/goriawallas-cake-shop",
+          "official": false,
+          "label": "Wanderlog reviews"
+        }
+      ],
+      "photos": [],
+      "tags": [
+        "old-school"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "mumbai-yazdani__cakes-desserts",
+      "restaurantId": "mumbai-yazdani",
+      "dishId": "cakes-desserts",
+      "cityId": "mumbai",
+      "signatureItem": "Mawa cake",
+      "why": "Fort Irani bakery; the mawa cake is the icon.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-147",
+          "type": "blog",
+          "url": "https://www.eazydiner.com/food-trends/mumbais-sweet-spots-6-famous-bakeries-in-mumbai-you-cant-miss",
+          "title": "EazyDiner: 6 Famous Bakeries in Mumbai",
+          "summary": "Per search summary: Yazdani's mawa cake is the most iconic thing on its menu. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-sassanian__cakes-desserts",
+      "restaurantId": "mumbai-sassanian",
+      "dishId": "cakes-desserts",
+      "cityId": "mumbai",
+      "signatureItem": "Mawa cake, brun pav",
+      "why": "Established 1913; one of Mumbai's oldest.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-148",
+          "type": "blog",
+          "url": "https://magicpin.in/blog/unveiling-delightful-journey-exploring-mumbais-top-5-iconic-bakeries-irresistible-treats",
+          "title": "magicpin: Mumbai's Top 5 Iconic Bakeries",
+          "summary": "Per search summary: Sassanian Boulangerie, est. 1913, famous for mawa cake and brun pav. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-kyani__cakes-desserts",
+      "restaurantId": "mumbai-kyani",
+      "dishId": "cakes-desserts",
+      "cityId": "mumbai",
+      "signatureItem": "Bakes & biscuits",
+      "why": "Irani café from 1904.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-149",
+          "type": "blog",
+          "url": "https://magicpin.in/blog/unveiling-delightful-journey-exploring-mumbais-top-5-iconic-bakeries-irresistible-treats",
+          "title": "magicpin: Mumbai's Top 5 Iconic Bakeries",
+          "summary": "Per search summary: Kyani & Co., from 1904, one of the oldest Irani cafés; baked biscuits, cakes and snacks. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-theobroma__cakes-desserts",
+      "restaurantId": "mumbai-theobroma",
+      "dishId": "cakes-desserts",
+      "cityId": "mumbai",
+      "signatureItem": "Brownies & cakes",
+      "why": "Opened 2004; now a Mumbai icon.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-150",
+          "type": "blog",
+          "url": "https://magicpin.in/blog/unveiling-delightful-journey-exploring-mumbais-top-5-iconic-bakeries-irresistible-treats",
+          "title": "magicpin: Mumbai's Top 5 Iconic Bakeries",
+          "summary": "Per search summary: Theobroma, opened 2004, has become an iconic Mumbai bakery. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-cafe-andora__cakes-desserts",
+      "restaurantId": "mumbai-cafe-andora",
+      "dishId": "cakes-desserts",
+      "cityId": "mumbai",
+      "signatureItem": "Lemon tart, walnut brownie",
+      "why": "Old-school Bandra bakery.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-151",
+          "type": "blog",
+          "url": "https://lbb.in/mumbai/best-bakeries-bandra",
+          "title": "LBB Mumbai: 16 Bakeries in Bandra",
+          "summary": "Per search summary: Café Andora, an old-school Bandra bakery, known for lemon tarts and walnut brownies. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-goriawallas__cakes-desserts",
+      "restaurantId": "mumbai-goriawallas",
+      "dishId": "cakes-desserts",
+      "cityId": "mumbai",
+      "signatureItem": "Celebration cakes",
+      "why": "30-year regulars, but recent reviewers see a decline.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-152",
+          "type": "blog",
+          "url": "https://wanderlog.com/place/details/9576601/goriawallas-cake-shop",
+          "title": "Wanderlog: Goriawalla's Cake Shop (reviews)",
+          "summary": "Per search summary: Customers returning for 30+ years; some reviewers say quality has dropped.",
+          "sentiment": "mixed",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Merwan & Co.",
+      "area": "Grant Road",
+      "note": "Founded 1914; famous mawa cake. Check it is open before ranking.",
+      "source": "https://theculturetrip.com/asia/india/articles/10-bakeries-in-mumbai-all-food-lovers-need-to-try"
+    },
+    {
+      "name": "Magnolia Bakery",
+      "area": "",
+      "note": "New York chain; opening news only.",
+      "source": "https://www.harpersbazaar.in/travel-food/story/exclusive-nycs-iconic-magnolia-bakery-from-sex-and-the-city-makes-its-way-to-mumbai-699863-2023-10-25"
+    }
+  ]
+}

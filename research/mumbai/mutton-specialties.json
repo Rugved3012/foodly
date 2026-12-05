@@ -1,0 +1,199 @@
+{
+  "board": {
+    "cityId": "mumbai",
+    "dishId": "mutton-specialties"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page, places outside Mumbai proper (Thane, Navi Mumbai) and places that may have closed are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "mumbai-noor-mohammadi",
+      "name": "Noor Mohammadi",
+      "cityId": "mumbai",
+      "area": "Bhendi Bazaar",
+      "mapsQuery": "Noor Mohammadi, Bhendi Bazaar, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "mughlai",
+        "legend"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-surti-12-handi",
+      "name": "Surti 12 Handi",
+      "cityId": "mumbai",
+      "area": "Bhendi Bazaar",
+      "mapsQuery": "Surti 12 Handi, Bhendi Bazaar, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "mughlai",
+        "legend"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-shalimar",
+      "name": "Shalimar",
+      "cityId": "mumbai",
+      "area": "Bhendi Bazaar (Mohammed Ali Road)",
+      "mapsQuery": "Shalimar, Bhendi Bazaar, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "mughlai"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-flavor-cottage",
+      "name": "Flavor Cottage",
+      "cityId": "mumbai",
+      "area": "Mohammed Ali Road",
+      "mapsQuery": "Flavor Cottage, Mohammed Ali Road, Mumbai",
+      "kind": "restaurant",
+      "socials": [
+        {
+          "platform": "other",
+          "url": "https://www.district.in/dining/mumbai/flavor-cottage-mohammad-ali-road",
+          "official": false,
+          "label": "District listing"
+        }
+      ],
+      "photos": [],
+      "tags": [
+        "mughlai"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "mumbai-noor-mohammadi__mutton-specialties",
+      "restaurantId": "mumbai-noor-mohammadi",
+      "dishId": "mutton-specialties",
+      "cityId": "mumbai",
+      "signatureItem": "Nalli nihari",
+      "why": "Bhendi Bazaar, serving nalli nihari since the 1920s.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-63",
+          "type": "news",
+          "url": "https://www.freepressjournal.in/lifestyle/noor-mohammadi-a-meaty-paradise-where-sanju-baba-meets-nihari",
+          "title": "Free Press Journal: Noor Mohammadi, a Meaty Paradise",
+          "summary": "Per search summary: Dedicated piece on Noor Mohammadi and its nihari; dates the restaurant to the 1920s.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-mum-20261205-64",
+          "type": "blog",
+          "url": "https://curlytales.com/best-nihari-places-in-mumbai-for-the-ultimate-meat-lovers",
+          "title": "Curly Tales: Best Nihari Places in Mumbai",
+          "summary": "Per search summary: Noor Mohammadi listed for nalli nihari. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-surti-12-handi__mutton-specialties",
+      "restaurantId": "mumbai-surti-12-handi",
+      "dishId": "mutton-specialties",
+      "cityId": "mumbai",
+      "signatureItem": "12 Handi (slow-cooked mutton pots)",
+      "why": "Bhendi Bazaar since 1938.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-65",
+          "type": "blog",
+          "url": "https://www.localsamosa.com/2022/04/28/bhendi-bazaar-food-trail-relish-on-lip-smacking-non-veg-and-heavenly-desserts-at-mumbais-iconic-bhendi-bazaar",
+          "title": "Local Samosa: Bhendi Bazaar Food Trail (2022)",
+          "summary": "Per search summary: Surti 12 Handi, running since 1938, on a Bhendi Bazaar food trail. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2022-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-shalimar__mutton-specialties",
+      "restaurantId": "mumbai-shalimar",
+      "dishId": "mutton-specialties",
+      "cityId": "mumbai",
+      "signatureItem": "Nalli nihari",
+      "why": "A 2016 food blog rated its nalli nihari 4.5/5.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-66",
+          "type": "blog",
+          "url": "https://yummraj.com/2016/11/04/shalimar-vazir-building-shalimar-corner-bhendi-bazaar-sandhurst-road-mohammad-ali-road-mumbai",
+          "title": "Yummraj: Shalimar, Bhendi Bazaar (2016)",
+          "summary": "Per search summary: Food blog rates Shalimar's nalli nihari 4.5 out of 5.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2016-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-flavor-cottage__mutton-specialties",
+      "restaurantId": "mumbai-flavor-cottage",
+      "dishId": "mutton-specialties",
+      "cityId": "mumbai",
+      "signatureItem": "Nihari",
+      "why": "Mohammed Ali Road.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-67",
+          "type": "blog",
+          "url": "https://www.district.in/dining/mumbai/flavor-cottage-mohammad-ali-road",
+          "title": "District: Flavor Cottage, Mohammad Ali Road",
+          "summary": "Per search summary: Flavor Cottage recommended for nihari.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Chinese & Grill (Barkat Manzil)",
+      "area": "Mohammed Ali Road",
+      "note": "Homegrown calls its Shahi nalli nihari the best, but it is mostly beef, so it doesn't fit a mutton board.",
+      "source": "https://homegrown.co.in/homegrown-explore/eating-our-way-through-mohammad-ali-road"
+    }
+  ]
+}

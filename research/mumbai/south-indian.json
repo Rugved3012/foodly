@@ -1,0 +1,246 @@
+{
+  "board": {
+    "cityId": "mumbai",
+    "dishId": "south-indian"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page, places outside Mumbai proper (Thane, Navi Mumbai) and places that may have closed are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "mumbai-ayyappan-idli",
+      "name": "Ayyappan Idli Stall",
+      "cityId": "mumbai",
+      "area": "Matunga",
+      "mapsQuery": "Ayyappan Idli Stall, Matunga, Mumbai",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "south-indian",
+        "street"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-arya-bhavan",
+      "name": "Arya Bhavan",
+      "cityId": "mumbai",
+      "area": "Matunga",
+      "mapsQuery": "Arya Bhavan, Matunga, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "south-indian",
+        "udupi"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-manis-lunch-home",
+      "name": "Mani's Lunch Home",
+      "cityId": "mumbai",
+      "area": "Matunga East",
+      "mapsQuery": "Mani's Lunch Home, Matunga East, Mumbai",
+      "kind": "restaurant",
+      "socials": [
+        {
+          "platform": "other",
+          "url": "https://www.district.in/dining/mumbai/manis-lunch-home-since-1937-matunga-east",
+          "official": false,
+          "label": "District listing"
+        }
+      ],
+      "photos": [],
+      "tags": [
+        "south-indian",
+        "legend"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-thambbi",
+      "name": "Thambbi",
+      "cityId": "mumbai",
+      "area": "Matunga East",
+      "mapsQuery": "Thambbi, Matunga East, Mumbai",
+      "kind": "restaurant",
+      "socials": [
+        {
+          "platform": "other",
+          "url": "https://www.district.in/dining/mumbai/thambbi-matunga-east",
+          "official": false,
+          "label": "District listing"
+        }
+      ],
+      "photos": [],
+      "tags": [
+        "south-indian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "mumbai-ram-ashraya__south-indian",
+      "restaurantId": "mumbai-ram-ashraya",
+      "dishId": "south-indian",
+      "cityId": "mumbai",
+      "signatureItem": "Mysore sada dosa, medu vada, sheera",
+      "why": "Matunga breakfast institution; opens around 5am.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-88",
+          "type": "blog",
+          "url": "https://homegrown.co.in/homegrown-explore/the-ultimate-matunga-food-guide-11-best-south-indian-restaurants-what-to-eat-at-each",
+          "title": "Homegrown: The Ultimate Matunga Food Guide",
+          "summary": "Per search summary: Ram Ashraya opens at 5am; known for sheera, medu vada and Mysore sada dosa. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-ayyappan-idli__south-indian",
+      "restaurantId": "mumbai-ayyappan-idli",
+      "dishId": "south-indian",
+      "cityId": "mumbai",
+      "signatureItem": "Butter podi idli, thatte idli",
+      "why": "Matunga stall; sambar called the best in the area.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-89",
+          "type": "blog",
+          "url": "https://homegrown.co.in/homegrown-explore/the-ultimate-matunga-food-guide-11-best-south-indian-restaurants-what-to-eat-at-each",
+          "title": "Homegrown: The Ultimate Matunga Food Guide",
+          "summary": "Per search summary: Ayyappan Idli Stall known for butter podi idli and thatte idli; sambar called Matunga's best. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-cafe-madras__south-indian",
+      "restaurantId": "mumbai-cafe-madras",
+      "dishId": "south-indian",
+      "cityId": "mumbai",
+      "signatureItem": "Filter kaapi & dosas",
+      "why": "76-year-old Matunga café; reviews are mixed.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-90",
+          "type": "news",
+          "url": "https://theinfatuation.com/mumbai/reviews/cafe-madras",
+          "title": "The Infatuation: Café Madras review",
+          "summary": "Per search summary: International review of the Matunga café.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-mum-20261205-91",
+          "type": "blog",
+          "url": "https://www.district.in/dining/mumbai/cafe-madras-matunga-east",
+          "title": "District: Café Madras, Matunga East",
+          "summary": "Per search summary: One reviewer calls the ghee podi idli awful.",
+          "sentiment": "negative",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-arya-bhavan__south-indian",
+      "restaurantId": "mumbai-arya-bhavan",
+      "dishId": "south-indian",
+      "cityId": "mumbai",
+      "signatureItem": "Molagapodi idli, rava garlic masala dosa",
+      "why": "Matunga Udupi.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-92",
+          "type": "blog",
+          "url": "https://theculturetrip.com/asia/india/articles/the-6-best-south-indian-eateries-of-matunga",
+          "title": "Culture Trip: The 6 Best South Indian Eateries of Matunga",
+          "summary": "Per search summary: Arya Bhavan recommended for molagapodi idli and rava garlic masala dosa. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-manis-lunch-home__south-indian",
+      "restaurantId": "mumbai-manis-lunch-home",
+      "dishId": "south-indian",
+      "cityId": "mumbai",
+      "signatureItem": "Onion rava masala dosa",
+      "why": "Matunga since 1937.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-93",
+          "type": "blog",
+          "url": "https://www.district.in/dining/mumbai/manis-lunch-home-since-1937-matunga-east",
+          "title": "District: Mani's Lunch Home (since 1937)",
+          "summary": "Per search summary: Onion rava masala dosa recommended.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-thambbi__south-indian",
+      "restaurantId": "mumbai-thambbi",
+      "dishId": "south-indian",
+      "cityId": "mumbai",
+      "signatureItem": "Dosas & idlis",
+      "why": "Matunga East.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-94",
+          "type": "blog",
+          "url": "https://www.district.in/dining/mumbai/thambbi-matunga-east",
+          "title": "District: Thambbi, Matunga East",
+          "summary": "Per search summary: A reviewer calls it the best place for South Indian.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": []
+}

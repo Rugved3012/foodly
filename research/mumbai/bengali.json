@@ -1,0 +1,221 @@
+{
+  "board": {
+    "cityId": "mumbai",
+    "dishId": "bengali"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page, places outside Mumbai proper (Thane, Navi Mumbai) and places that may have closed are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "mumbai-oh-calcutta",
+      "name": "Oh! Calcutta",
+      "cityId": "mumbai",
+      "mapsQuery": "Oh! Calcutta, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "bengali",
+        "seafood"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-calcutta-club",
+      "name": "Calcutta Club",
+      "cityId": "mumbai",
+      "area": "Bandra East; Jogeshwari",
+      "mapsQuery": "Calcutta Club, Bandra East, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "bengali"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-bijoli-grill",
+      "name": "Bijoli Grill",
+      "cityId": "mumbai",
+      "area": "Powai (and Thane)",
+      "mapsQuery": "Bijoli Grill, Powai, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "bengali"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-hanglas",
+      "name": "Hangla's",
+      "cityId": "mumbai",
+      "mapsQuery": "Hangla's, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "bengali"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-mustard",
+      "name": "Mustard",
+      "cityId": "mumbai",
+      "area": "Worli",
+      "mapsQuery": "Mustard, Worli, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "bengali",
+        "french"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "mumbai-oh-calcutta__bengali",
+      "restaurantId": "mumbai-oh-calcutta",
+      "dishId": "bengali",
+      "cityId": "mumbai",
+      "signatureItem": "Bhetki & prawn malaikari",
+      "why": "Mumbai's first dedicated Bengali restaurant (ex-Only Fish).",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-95",
+          "type": "blog",
+          "url": "https://www.timeout.com/mumbai/restaurants/best-bengali-food",
+          "title": "Time Out Mumbai: Best Bengali Food",
+          "summary": "Per search summary: Oh! Calcutta described as the first dedicated Bengali restaurant in Mumbai. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-mum-20261205-96",
+          "type": "blog",
+          "url": "https://www.freepressjournal.in/food/best-bengali-restaurants-to-visit-in-mumbai",
+          "title": "Free Press Journal: Best Bengali Restaurants in Mumbai",
+          "summary": "Per search summary: Oh! Calcutta won a Times Food Award in 2015. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-calcutta-club__bengali",
+      "restaurantId": "mumbai-calcutta-club",
+      "dishId": "bengali",
+      "cityId": "mumbai",
+      "signatureItem": "Bengali home-style meal",
+      "why": "Called the oldest of the lot.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-97",
+          "type": "blog",
+          "url": "https://curlytales.com/best-bengali-restaurants-in-mumbai",
+          "title": "Curly Tales: Best Bengali Restaurants in Mumbai",
+          "summary": "Per search summary: Calcutta Club (Bandra East / Jogeshwari) described as one of the oldest Bengali places. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-bijoli-grill__bengali",
+      "restaurantId": "mumbai-bijoli-grill",
+      "dishId": "bengali",
+      "cityId": "mumbai",
+      "signatureItem": "Bengali thali",
+      "why": "Powai; in a 2026 Durga Puja guide.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-98",
+          "type": "blog",
+          "url": "https://www.eazydiner.com/food-trends/durga-puja-2026-5-must-visit-bengali-restaurants-in-mumbai-for-family-meals",
+          "title": "EazyDiner: Durga Puja 2026, 5 Must-Visit Bengali Restaurants",
+          "summary": "Per search summary: Bijoli Grill named for Pujo meals. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2026-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-hanglas__bengali",
+      "restaurantId": "mumbai-hanglas",
+      "dishId": "bengali",
+      "cityId": "mumbai",
+      "signatureItem": "Daab chingri, smoked hilsa",
+      "why": "Bengali chain.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-99",
+          "type": "blog",
+          "url": "https://curlytales.com/best-bengali-restaurants-in-mumbai",
+          "title": "Curly Tales: Best Bengali Restaurants in Mumbai",
+          "summary": "Per search summary: Hangla's recommended for daab chingri and smoked hilsa. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-mustard__bengali",
+      "restaurantId": "mumbai-mustard",
+      "dishId": "bengali",
+      "cityId": "mumbai",
+      "signatureItem": "Bengali plates",
+      "why": "Worli; Bengali alongside French.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-100",
+          "type": "blog",
+          "url": "https://www.timeout.com/mumbai/restaurants/best-bengali-food",
+          "title": "Time Out Mumbai: Best Bengali Food",
+          "summary": "Per search summary: Mustard in Worli listed for Bengali food. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": []
+}

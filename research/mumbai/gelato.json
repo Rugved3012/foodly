@@ -1,0 +1,219 @@
+{
+  "board": {
+    "cityId": "mumbai",
+    "dishId": "gelato"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page, places outside Mumbai proper (Thane, Navi Mumbai) and places that may have closed are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "mumbai-coppetto",
+      "name": "Coppetto Artisan Gelato",
+      "cityId": "mumbai",
+      "area": "Juhu (and other outlets)",
+      "mapsQuery": "Coppetto Artisan Gelato, Juhu, Mumbai",
+      "kind": "cafe",
+      "socials": [
+        {
+          "platform": "other",
+          "url": "https://www.district.in/dining/mumbai/coppetto-artisan-gelato-1-juhu",
+          "official": false,
+          "label": "District listing: Juhu"
+        }
+      ],
+      "photos": [],
+      "tags": [
+        "gelato"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-felici",
+      "name": "Felici Gelato",
+      "cityId": "mumbai",
+      "area": "Bandra West",
+      "mapsQuery": "Felici Gelato, Bandra West, Mumbai",
+      "kind": "cafe",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "gelato"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-scoop",
+      "name": "Scoop Gelateria",
+      "cityId": "mumbai",
+      "mapsQuery": "Scoop Gelateria, Mumbai",
+      "kind": "cafe",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "gelato",
+        "veg"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-gelato-bar",
+      "name": "The Gelato Bar",
+      "cityId": "mumbai",
+      "area": "Pali Hill (Bandra West)",
+      "mapsQuery": "The Gelato Bar, Pali Hill, Mumbai",
+      "kind": "cafe",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "gelato"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "mumbai-coppetto__gelato",
+      "restaurantId": "mumbai-coppetto",
+      "dishId": "gelato",
+      "cityId": "mumbai",
+      "signatureItem": "Sicilian pistachio, dark chocolate",
+      "why": "Hailed as the city's best gelato.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-153",
+          "type": "blog",
+          "url": "https://lbb.in/mumbai/best-gelato-mumbai",
+          "title": "LBB Mumbai: 10 Gelato Spots in Mumbai",
+          "summary": "Per search summary: Coppetto hailed as the best gelato place in the city. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-mum-20261205-154",
+          "type": "blog",
+          "url": "https://www.district.in/dining/mumbai/coppetto-artisan-gelato-1-juhu",
+          "title": "District: Coppetto Artisan Gelato, Juhu",
+          "summary": "Per search summary: Standout flavours: dark chocolate, Sicilian pistachio, tiramisu, Ferrero Rocher.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-felici__gelato",
+      "restaurantId": "mumbai-felici",
+      "dishId": "gelato",
+      "cityId": "mumbai",
+      "signatureItem": "Gelato",
+      "why": "Bandra West; 'best gelato I've had in Mumbai'.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-155",
+          "type": "blog",
+          "url": "https://www.eazydiner.com/mumbai/felici-gelato-bandra-west-western-suburbs-709770/reviews",
+          "title": "EazyDiner: Felici Gelato (reviews)",
+          "summary": "Per search summary: A visitor calls it the best gelato they've had in Mumbai.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-k-rustom__gelato",
+      "restaurantId": "mumbai-k-rustom",
+      "dishId": "gelato",
+      "cityId": "mumbai",
+      "signatureItem": "Ice cream sandwich",
+      "why": "Churchgate institution; shaved ice cream, not gelato.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-156",
+          "type": "blog",
+          "url": "https://lbb.in/mumbai/best-iconic-ice-cream-parlours-in-mumbai",
+          "title": "LBB Mumbai: 11 Best Ice Cream Parlours Mumbaikars Swear By",
+          "summary": "Per search summary: K. Rustom's called a Mumbai institution; cream is set and shaved off an ice-cold roller. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-scoop__gelato",
+      "restaurantId": "mumbai-scoop",
+      "dishId": "gelato",
+      "cityId": "mumbai",
+      "signatureItem": "Gelato (eggless, gelatin-free)",
+      "why": "Called one of the best; 100% vegetarian.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-157",
+          "type": "blog",
+          "url": "https://lbb.in/mumbai/best-gelato-mumbai",
+          "title": "LBB Mumbai: 10 Gelato Spots in Mumbai",
+          "summary": "Per search summary: Scoop Gelateria called one of the best; 100% vegetarian and gelatin-free. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-gelato-bar__gelato",
+      "restaurantId": "mumbai-gelato-bar",
+      "dishId": "gelato",
+      "cityId": "mumbai",
+      "signatureItem": "Gelato, sundaes, ice-cream sandwiches",
+      "why": "New Pali Hill gelateria.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-158",
+          "type": "blog",
+          "url": "https://elle.in/new-gelato-bar-mumbai-rachi-gupta/",
+          "title": "Elle India: New Gelato Bar in Mumbai",
+          "summary": "Per search summary: The Gelato Bar in Pali Hill offers exclusive flavours, sundaes and ice-cream sandwiches.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Sucres Des Terres / Bono",
+      "area": "",
+      "note": "Artisanal ice cream; LBB list.",
+      "source": "https://lbb.in/mumbai/artisanal-ice-creams-mumbai/"
+    }
+  ]
+}

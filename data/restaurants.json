@@ -504,7 +504,7 @@
     "id": "mumbai-delhi-darbar",
     "name": "Jaffer Bhai's Delhi Darbar",
     "cityId": "mumbai",
-    "mapsQuery": "Jaffer Bhai's Delhi Darbar, Mumbai",
+    "mapsQuery": "Jaffer Bhai's Delhi Darbar, Grant Road, Mumbai",
     "kind": "restaurant",
     "costForTwo": {
       "min": 700,
@@ -522,7 +522,8 @@
       "mughlai"
     ],
     "researchStatus": "needs-research",
-    "updatedOn": "2026-12-05"
+    "updatedOn": "2026-12-05",
+    "area": "Grant Road (and other branches)"
   },
   {
     "id": "mumbai-britannia",
@@ -658,7 +659,7 @@
     "id": "mumbai-mahesh",
     "name": "Mahesh Lunch Home",
     "cityId": "mumbai",
-    "area": "Fort",
+    "area": "Fort; Juhu; Saki Naka (and Thane, Vashi)",
     "mapsQuery": "Mahesh Lunch Home, Fort, Mumbai",
     "kind": "restaurant",
     "costForTwo": {
@@ -684,7 +685,7 @@
     "id": "mumbai-gajalee",
     "name": "Gajalee",
     "cityId": "mumbai",
-    "area": "Vile Parle",
+    "area": "Vile Parle (and Andheri W, Lower Parel)",
     "mapsQuery": "Gajalee, Vile Parle, Mumbai",
     "kind": "restaurant",
     "costForTwo": {
@@ -780,6 +781,1868 @@
       "note": "From reviews (unverified): one weekend visitor waited about an hour for a seat; another suggests coming for dinner around 7pm to beat the rush.",
       "checkedOn": "2026-12-05"
     }
+  },
+  {
+    "id": "mumbai-oh-calcutta",
+    "name": "Oh! Calcutta",
+    "cityId": "mumbai",
+    "mapsQuery": "Oh! Calcutta, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "bengali",
+      "seafood"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-calcutta-club",
+    "name": "Calcutta Club",
+    "cityId": "mumbai",
+    "area": "Bandra East; Jogeshwari",
+    "mapsQuery": "Calcutta Club, Bandra East, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "bengali"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-bijoli-grill",
+    "name": "Bijoli Grill",
+    "cityId": "mumbai",
+    "area": "Powai (and Thane)",
+    "mapsQuery": "Bijoli Grill, Powai, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "bengali"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-hanglas",
+    "name": "Hangla's",
+    "cityId": "mumbai",
+    "mapsQuery": "Hangla's, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "bengali"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-mustard",
+    "name": "Mustard",
+    "cityId": "mumbai",
+    "area": "Worli",
+    "mapsQuery": "Mustard, Worli, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "bengali",
+      "french"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-persian-darbar",
+    "name": "Persian Darbar",
+    "cityId": "mumbai",
+    "area": "Several branches",
+    "mapsQuery": "Persian Darbar, Several branches, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "mughlai",
+      "biryani"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-lucky",
+    "name": "Lucky Restaurant",
+    "cityId": "mumbai",
+    "area": "Bandra West",
+    "mapsQuery": "Lucky Restaurant, Bandra West, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "biryani",
+      "legend"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-noor-mohammadi",
+    "name": "Noor Mohammadi",
+    "cityId": "mumbai",
+    "area": "Bhendi Bazaar",
+    "mapsQuery": "Noor Mohammadi, Bhendi Bazaar, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "mughlai",
+      "legend"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-cafe-noorani",
+    "name": "Cafe Noorani",
+    "cityId": "mumbai",
+    "area": "Haji Ali",
+    "mapsQuery": "Cafe Noorani, Haji Ali, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "mughlai"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-veronicas",
+    "name": "Veronica's",
+    "cityId": "mumbai",
+    "area": "Bandra West",
+    "mapsQuery": "Veronica's, Bandra West, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "burgers"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-jimis",
+    "name": "Jimis Burger",
+    "cityId": "mumbai",
+    "mapsQuery": "Jimis Burger, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "burgers",
+      "smash"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-woodside-inn",
+    "name": "Woodside Inn",
+    "cityId": "mumbai",
+    "mapsQuery": "Woodside Inn, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "american",
+      "bar"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-hearsh-bakery",
+    "name": "Hearsh Bakery",
+    "cityId": "mumbai",
+    "mapsQuery": "Hearsh Bakery, Mumbai",
+    "kind": "bakery",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "burgers",
+      "budget"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-mad-about-burgers",
+    "name": "Mad About Burgers",
+    "cityId": "mumbai",
+    "mapsQuery": "Mad About Burgers, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "burgers"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-khyber",
+    "name": "Khyber",
+    "cityId": "mumbai",
+    "area": "Fort (Kala Ghoda)",
+    "mapsQuery": "Khyber, Fort, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "north-indian",
+      "legend"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-goila",
+    "name": "Goila Butter Chicken",
+    "cityId": "mumbai",
+    "area": "Several outlets (incl. Bandra West, Govandi)",
+    "mapsQuery": "Goila Butter Chicken, Several outlets, Mumbai",
+    "kind": "restaurant",
+    "socials": [
+      {
+        "platform": "other",
+        "url": "https://magicpin.in/Mumbai/Bandra-West/Restaurant/Goila-Butter-Chicken/store/5c0366",
+        "official": false,
+        "label": "magicpin: Bandra West outlet"
+      }
+    ],
+    "photos": [],
+    "tags": [
+      "north-indian"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-shalimar",
+    "name": "Shalimar",
+    "cityId": "mumbai",
+    "area": "Bhendi Bazaar (Mohammed Ali Road)",
+    "mapsQuery": "Shalimar, Bhendi Bazaar, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "mughlai"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-mini-punjab",
+    "name": "Mini Punjab",
+    "cityId": "mumbai",
+    "area": "Powai (and other branches)",
+    "mapsQuery": "Mini Punjab, Powai, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "north-indian"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-gopals",
+    "name": "Gopal's",
+    "cityId": "mumbai",
+    "area": "Chembur",
+    "mapsQuery": "Gopal's, Chembur, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "north-indian"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-pritam-da-dhaba",
+    "name": "Pritam Da Dhaba",
+    "cityId": "mumbai",
+    "area": "Dadar East",
+    "mapsQuery": "Pritam Da Dhaba, Dadar East, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "north-indian",
+      "dhaba"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-yazdani",
+    "name": "Yazdani Bakery",
+    "cityId": "mumbai",
+    "area": "Fort",
+    "mapsQuery": "Yazdani Bakery, Fort, Mumbai",
+    "kind": "bakery",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "irani",
+      "legend"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-sassanian",
+    "name": "Sassanian Boulangerie",
+    "cityId": "mumbai",
+    "area": "Marine Lines",
+    "mapsQuery": "Sassanian Boulangerie, Marine Lines, Mumbai",
+    "kind": "bakery",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "irani",
+      "legend"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-kyani",
+    "name": "Kyani & Co.",
+    "cityId": "mumbai",
+    "area": "Dhobi Talao",
+    "mapsQuery": "Kyani & Co., Dhobi Talao, Mumbai",
+    "kind": "cafe",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "irani",
+      "legend"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-theobroma",
+    "name": "Theobroma",
+    "cityId": "mumbai",
+    "area": "Several outlets (first in Colaba)",
+    "mapsQuery": "Theobroma, Several outlets, Mumbai",
+    "kind": "bakery",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "patisserie"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-cafe-andora",
+    "name": "Café Andora",
+    "cityId": "mumbai",
+    "area": "Bandra West",
+    "mapsQuery": "Café Andora, Bandra West, Mumbai",
+    "kind": "bakery",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "old-school"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-goriawallas",
+    "name": "Goriawalla's Cake Shop",
+    "cityId": "mumbai",
+    "mapsQuery": "Goriawalla's Cake Shop, Mumbai",
+    "kind": "bakery",
+    "socials": [
+      {
+        "platform": "other",
+        "url": "https://wanderlog.com/place/details/9576601/goriawallas-cake-shop",
+        "official": false,
+        "label": "Wanderlog reviews"
+      }
+    ],
+    "photos": [],
+    "tags": [
+      "old-school"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-purepur-kolhapur",
+    "name": "Purepur Kolhapur",
+    "cityId": "mumbai",
+    "area": "Dadar",
+    "mapsQuery": "Purepur Kolhapur, Dadar, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "kolhapuri"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-chaitanya",
+    "name": "Chaitanya",
+    "cityId": "mumbai",
+    "area": "Dadar",
+    "mapsQuery": "Chaitanya, Dadar, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "malvani"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-satkar-goregaon",
+    "name": "Satkar Rice Plate House",
+    "cityId": "mumbai",
+    "area": "Goregaon East",
+    "mapsQuery": "Satkar Rice Plate House, Goregaon East, Mumbai",
+    "kind": "restaurant",
+    "socials": [
+      {
+        "platform": "other",
+        "url": "https://www.district.in/dining/mumbai/satkar-rice-plate-house-goregaon-east",
+        "official": false,
+        "label": "District listing"
+      }
+    ],
+    "photos": [],
+    "tags": [
+      "malvani",
+      "thali"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-maasoli",
+    "name": "Maasoli",
+    "cityId": "mumbai",
+    "area": "Byculla",
+    "mapsQuery": "Maasoli, Byculla, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "malvani"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-jps-lunch-home",
+    "name": "JP's Lunch Home",
+    "cityId": "mumbai",
+    "mapsQuery": "JP's Lunch Home, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "malvani"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-chawlas",
+    "name": "Chawla's",
+    "cityId": "mumbai",
+    "area": "Sion Koliwada",
+    "mapsQuery": "Chawla's, Sion Koliwada, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "north-indian",
+      "dhaba"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-manjeet-puri-chole",
+    "name": "Manjeet Puri Chole",
+    "cityId": "mumbai",
+    "area": "Sion Koliwada",
+    "mapsQuery": "Manjeet Puri Chole, Sion Koliwada, Mumbai",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "north-indian",
+      "breakfast"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-gulatis",
+    "name": "Gulati's",
+    "cityId": "mumbai",
+    "area": "Andheri East",
+    "mapsQuery": "Gulati's, Andheri East, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "north-indian"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-dilli-se",
+    "name": "Dilli Se",
+    "cityId": "mumbai",
+    "area": "Chembur",
+    "mapsQuery": "Dilli Se, Chembur, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "north-indian"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-punjab-da-chulha",
+    "name": "Punjab Da Chulha",
+    "cityId": "mumbai",
+    "area": "Sion West",
+    "mapsQuery": "Punjab Da Chulha, Sion West, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "north-indian"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-cream-centre",
+    "name": "Cream Centre",
+    "cityId": "mumbai",
+    "area": "Chowpatty",
+    "mapsQuery": "Cream Centre, Chowpatty, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "veg"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-malvani-fat-fish",
+    "name": "Malvani Fat Fish",
+    "cityId": "mumbai",
+    "area": "Prabhadevi",
+    "mapsQuery": "Malvani Fat Fish, Prabhadevi, Mumbai",
+    "kind": "restaurant",
+    "socials": [
+      {
+        "platform": "other",
+        "url": "https://www.district.in/dining/mumbai/malvani-fat-fish-prabhadevi",
+        "official": false,
+        "label": "District listing"
+      }
+    ],
+    "photos": [],
+    "tags": [
+      "malvani",
+      "seafood"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-malvan-kutta",
+    "name": "Acharekar's Malvan Kutta",
+    "cityId": "mumbai",
+    "mapsQuery": "Acharekar's Malvan Kutta, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "malvani",
+      "seafood"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-jai-hind-lunch-home",
+    "name": "Jai Hind Lunch Home",
+    "cityId": "mumbai",
+    "area": "Bandra West",
+    "mapsQuery": "Jai Hind Lunch Home, Bandra West, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "seafood",
+      "budget"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-hotel-satkar-matunga",
+    "name": "Hotel Satkar",
+    "cityId": "mumbai",
+    "area": "Matunga West",
+    "mapsQuery": "Hotel Satkar, Matunga West, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "malvani",
+      "seafood"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-gomantak",
+    "name": "Gomantak",
+    "cityId": "mumbai",
+    "area": "Dadar West",
+    "mapsQuery": "Gomantak, Dadar West, Mumbai",
+    "kind": "restaurant",
+    "socials": [
+      {
+        "platform": "other",
+        "url": "https://www.district.in/dining/mumbai/gomantak-dadar-west",
+        "official": false,
+        "label": "District listing"
+      }
+    ],
+    "photos": [],
+    "tags": [
+      "malvani",
+      "seafood"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-coppetto",
+    "name": "Coppetto Artisan Gelato",
+    "cityId": "mumbai",
+    "area": "Juhu (and other outlets)",
+    "mapsQuery": "Coppetto Artisan Gelato, Juhu, Mumbai",
+    "kind": "cafe",
+    "socials": [
+      {
+        "platform": "other",
+        "url": "https://www.district.in/dining/mumbai/coppetto-artisan-gelato-1-juhu",
+        "official": false,
+        "label": "District listing: Juhu"
+      }
+    ],
+    "photos": [],
+    "tags": [
+      "gelato"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-felici",
+    "name": "Felici Gelato",
+    "cityId": "mumbai",
+    "area": "Bandra West",
+    "mapsQuery": "Felici Gelato, Bandra West, Mumbai",
+    "kind": "cafe",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "gelato"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-scoop",
+    "name": "Scoop Gelateria",
+    "cityId": "mumbai",
+    "mapsQuery": "Scoop Gelateria, Mumbai",
+    "kind": "cafe",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "gelato",
+      "veg"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-gelato-bar",
+    "name": "The Gelato Bar",
+    "cityId": "mumbai",
+    "area": "Pali Hill (Bandra West)",
+    "mapsQuery": "The Gelato Bar, Pali Hill, Mumbai",
+    "kind": "cafe",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "gelato"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-jain-sabkuchh",
+    "name": "Jain Sabkuchh Food Plaza",
+    "cityId": "mumbai",
+    "area": "Malad West (near Inorbit)",
+    "mapsQuery": "Jain Sabkuchh Food Plaza, Malad West, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "jain",
+      "veg"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-samrat",
+    "name": "Samrat",
+    "cityId": "mumbai",
+    "area": "Churchgate",
+    "mapsQuery": "Samrat, Churchgate, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "gujarati",
+      "veg",
+      "jain-options"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-big-binge-co",
+    "name": "Big Binge Co",
+    "cityId": "mumbai",
+    "mapsQuery": "Big Binge Co, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "jain",
+      "veg"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-agarwal-fast-food",
+    "name": "Agarwal Fast Food",
+    "cityId": "mumbai",
+    "area": "Kalbadevi",
+    "mapsQuery": "Agarwal Fast Food, Kalbadevi, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "jain",
+      "veg"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-relish",
+    "name": "Relish",
+    "cityId": "mumbai",
+    "area": "Churchgate",
+    "mapsQuery": "Relish, Churchgate, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "jain",
+      "south-indian"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-kepchaki",
+    "name": "Kepchaki",
+    "cityId": "mumbai",
+    "area": "Bandra West (Carter Road / Pali Hill)",
+    "mapsQuery": "Kepchaki, Bandra West, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "himalayan"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-bhukkha-sher",
+    "name": "Bhukkha Sher",
+    "cityId": "mumbai",
+    "area": "Versova",
+    "mapsQuery": "Bhukkha Sher, Versova, Mumbai",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-devs-momo-cart",
+    "name": "Dev's Momo Cart",
+    "cityId": "mumbai",
+    "area": "Worli",
+    "mapsQuery": "Dev's Momo Cart, Worli, Mumbai",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street",
+      "budget"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-dumpling-khang",
+    "name": "Dumpling Khang",
+    "cityId": "mumbai",
+    "area": "Sion; Santacruz East",
+    "mapsQuery": "Dumpling Khang, Sion, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "himalayan"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-suraj-lama",
+    "name": "Suraj Lama",
+    "cityId": "mumbai",
+    "mapsQuery": "Suraj Lama, Mumbai",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-surti-12-handi",
+    "name": "Surti 12 Handi",
+    "cityId": "mumbai",
+    "area": "Bhendi Bazaar",
+    "mapsQuery": "Surti 12 Handi, Bhendi Bazaar, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "mughlai",
+      "legend"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-flavor-cottage",
+    "name": "Flavor Cottage",
+    "cityId": "mumbai",
+    "area": "Mohammed Ali Road",
+    "mapsQuery": "Flavor Cottage, Mohammed Ali Road, Mumbai",
+    "kind": "restaurant",
+    "socials": [
+      {
+        "platform": "other",
+        "url": "https://www.district.in/dining/mumbai/flavor-cottage-mohammad-ali-road",
+        "official": false,
+        "label": "District listing"
+      }
+    ],
+    "photos": [],
+    "tags": [
+      "mughlai"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-benzys",
+    "name": "Benzy's",
+    "cityId": "mumbai",
+    "area": "Marol (Andheri East)",
+    "mapsQuery": "Benzy's, Marol, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "kerala"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-kshirsagar",
+    "name": "Hotel Kshirsagar",
+    "cityId": "mumbai",
+    "area": "Parel",
+    "mapsQuery": "Hotel Kshirsagar, Parel, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "malvani"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-sadichha",
+    "name": "Sadichha",
+    "cityId": "mumbai",
+    "area": "Bandra East",
+    "mapsQuery": "Sadichha, Bandra East, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "malvani"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-namaskar",
+    "name": "Namaskar",
+    "cityId": "mumbai",
+    "area": "Borivali",
+    "mapsQuery": "Namaskar, Borivali, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "maharashtrian"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-dum-pukht",
+    "name": "Dum Pukht (ITC Maratha)",
+    "cityId": "mumbai",
+    "area": "Sahar (Andheri East)",
+    "mapsQuery": "Dum Pukht (ITC Maratha), Sahar, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "fine-dine",
+      "awadhi"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-great-punjab",
+    "name": "The Great Punjab",
+    "cityId": "mumbai",
+    "area": "Bandra West",
+    "mapsQuery": "The Great Punjab, Bandra West, Mumbai",
+    "kind": "restaurant",
+    "socials": [
+      {
+        "platform": "other",
+        "url": "https://wanderlog.com/place/details/1550140/the-great-punjab-restaurant",
+        "official": false,
+        "label": "Wanderlog reviews"
+      }
+    ],
+    "photos": [],
+    "tags": [
+      "north-indian"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-lotus-cafe",
+    "name": "Lotus Cafe (JW Marriott Juhu)",
+    "cityId": "mumbai",
+    "area": "Juhu",
+    "mapsQuery": "Lotus Cafe (JW Marriott Juhu), Juhu, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "hotel"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-monsoon-chaat",
+    "name": "Monsoon Chaat Corner",
+    "cityId": "mumbai",
+    "area": "Lokhandwala (Andheri West)",
+    "mapsQuery": "Monsoon Chaat Corner, Lokhandwala, Mumbai",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street",
+      "chaat",
+      "spicy"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-soam",
+    "name": "Soam",
+    "cityId": "mumbai",
+    "area": "Babulnath",
+    "mapsQuery": "Soam, Babulnath, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "veg",
+      "gujarati"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-kailash-parbat",
+    "name": "Kailash Parbat",
+    "cityId": "mumbai",
+    "area": "Colaba",
+    "mapsQuery": "Kailash Parbat, Colaba, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "chaat",
+      "veg"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-jai-jhulelal-pani-puri",
+    "name": "Jai Jhulelal Pani Puri",
+    "cityId": "mumbai",
+    "area": "Mulund",
+    "mapsQuery": "Jai Jhulelal Pani Puri, Mulund, Mumbai",
+    "kind": "stall",
+    "socials": [
+      {
+        "platform": "other",
+        "url": "https://wanderlog.com/place/details/1469064/jai-jhulelal-pani-puri",
+        "official": false,
+        "label": "Wanderlog reviews"
+      }
+    ],
+    "photos": [],
+    "tags": [
+      "street",
+      "chaat"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-guru-kripa",
+    "name": "Guru Kripa",
+    "cityId": "mumbai",
+    "area": "Sion",
+    "mapsQuery": "Guru Kripa, Sion, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street",
+      "chaat"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-romanos",
+    "name": "Romano's (JW Marriott Sahar)",
+    "cityId": "mumbai",
+    "area": "Sahar (Andheri East)",
+    "mapsQuery": "Romano's (JW Marriott Sahar), Sahar, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "italian",
+      "hotel"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-gustoso",
+    "name": "Gustoso",
+    "cityId": "mumbai",
+    "area": "Kemps Corner; Khar",
+    "mapsQuery": "Gustoso, Kemps Corner, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "italian",
+      "pizza",
+      "pasta"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-botticino",
+    "name": "Botticino (Trident BKC)",
+    "cityId": "mumbai",
+    "area": "BKC (Bandra East)",
+    "mapsQuery": "Botticino (Trident BKC), BKC, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "italian",
+      "hotel"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-mia-cucina",
+    "name": "Mia Cucina",
+    "cityId": "mumbai",
+    "area": "Powai",
+    "mapsQuery": "Mia Cucina, Powai, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "italian"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-celini",
+    "name": "Celini (Grand Hyatt)",
+    "cityId": "mumbai",
+    "area": "Santacruz East",
+    "mapsQuery": "Celini (Grand Hyatt), Santacruz East, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "italian",
+      "hotel"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-salt-water-cafe",
+    "name": "Salt Water Café",
+    "cityId": "mumbai",
+    "area": "Bandra West",
+    "mapsQuery": "Salt Water Café, Bandra West, Mumbai",
+    "kind": "cafe",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "european"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-amar-juice",
+    "name": "Amar Juice Centre",
+    "cityId": "mumbai",
+    "area": "Vile Parle West",
+    "mapsQuery": "Amar Juice Centre, Vile Parle West, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-sukh-sagar",
+    "name": "Sukh Sagar",
+    "cityId": "mumbai",
+    "area": "Chowpatty",
+    "mapsQuery": "Sukh Sagar, Chowpatty, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street",
+      "veg"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-sadguru-pav-bhaji",
+    "name": "Sadguru",
+    "cityId": "mumbai",
+    "area": "Chembur (opposite the station)",
+    "mapsQuery": "Sadguru, Chembur, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-gypsy-corner",
+    "name": "Gypsy Corner",
+    "cityId": "mumbai",
+    "area": "Shivaji Park (Dadar)",
+    "mapsQuery": "Gypsy Corner, Shivaji Park, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-vincenzo-capuano",
+    "name": "Vincenzo Capuano",
+    "cityId": "mumbai",
+    "mapsQuery": "Vincenzo Capuano, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "pizza",
+      "neapolitan"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-cincin",
+    "name": "CinCin",
+    "cityId": "mumbai",
+    "area": "BKC (Bandra East)",
+    "mapsQuery": "CinCin, BKC, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "italian",
+      "pizza"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-pizzaneo",
+    "name": "PizzaNeo",
+    "cityId": "mumbai",
+    "area": "Kandivali East",
+    "mapsQuery": "PizzaNeo, Kandivali East, Mumbai",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "pizza",
+      "neapolitan"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-pizza-by-the-bay",
+    "name": "Pizza By The Bay",
+    "cityId": "mumbai",
+    "area": "Marine Drive",
+    "mapsQuery": "Pizza By The Bay, Marine Drive, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "pizza"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-highway-gomantak",
+    "name": "Highway Gomantak",
+    "cityId": "mumbai",
+    "area": "Gandhi Nagar (Bandra East)",
+    "mapsQuery": "Highway Gomantak, Gandhi Nagar, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "goan",
+      "seafood"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-bastian",
+    "name": "Bastian",
+    "cityId": "mumbai",
+    "area": "Bandra West (Linking Road)",
+    "mapsQuery": "Bastian, Bandra West, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "seafood",
+      "fine-dine"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-kings-shawarma",
+    "name": "King's Shawarma",
+    "cityId": "mumbai",
+    "area": "Mohammed Ali Road area",
+    "mapsQuery": "King's Shawarma, Mohammed Ali Road area, Mumbai",
+    "kind": "stall",
+    "socials": [
+      {
+        "platform": "other",
+        "url": "https://wanderlog.com/place/details/4075711/kings-shawarma",
+        "official": false,
+        "label": "Wanderlog reviews"
+      }
+    ],
+    "photos": [],
+    "tags": [
+      "street",
+      "lebanese"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-carters-blue",
+    "name": "Carter's Blue",
+    "cityId": "mumbai",
+    "area": "Bandra West (Carter Road)",
+    "mapsQuery": "Carter's Blue, Bandra West, Mumbai",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street",
+      "lebanese"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-yalla-yalla",
+    "name": "Yalla Yalla",
+    "cityId": "mumbai",
+    "area": "Andheri West (and other outlets)",
+    "mapsQuery": "Yalla Yalla, Andheri West, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "lebanese"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-shawarma-factory",
+    "name": "Shawarma Factory",
+    "cityId": "mumbai",
+    "area": "Andheri",
+    "mapsQuery": "Shawarma Factory, Andheri, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "lebanese"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-arbab",
+    "name": "Arbab",
+    "cityId": "mumbai",
+    "area": "Linking Road (Bandra West)",
+    "mapsQuery": "Arbab, Linking Road, Mumbai",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street",
+      "lebanese"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-ayyappan-idli",
+    "name": "Ayyappan Idli Stall",
+    "cityId": "mumbai",
+    "area": "Matunga",
+    "mapsQuery": "Ayyappan Idli Stall, Matunga, Mumbai",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "south-indian",
+      "street"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-arya-bhavan",
+    "name": "Arya Bhavan",
+    "cityId": "mumbai",
+    "area": "Matunga",
+    "mapsQuery": "Arya Bhavan, Matunga, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "south-indian",
+      "udupi"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-manis-lunch-home",
+    "name": "Mani's Lunch Home",
+    "cityId": "mumbai",
+    "area": "Matunga East",
+    "mapsQuery": "Mani's Lunch Home, Matunga East, Mumbai",
+    "kind": "restaurant",
+    "socials": [
+      {
+        "platform": "other",
+        "url": "https://www.district.in/dining/mumbai/manis-lunch-home-since-1937-matunga-east",
+        "official": false,
+        "label": "District listing"
+      }
+    ],
+    "photos": [],
+    "tags": [
+      "south-indian",
+      "legend"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-thambbi",
+    "name": "Thambbi",
+    "cityId": "mumbai",
+    "area": "Matunga East",
+    "mapsQuery": "Thambbi, Matunga East, Mumbai",
+    "kind": "restaurant",
+    "socials": [
+      {
+        "platform": "other",
+        "url": "https://www.district.in/dining/mumbai/thambbi-matunga-east",
+        "official": false,
+        "label": "District listing"
+      }
+    ],
+    "photos": [],
+    "tags": [
+      "south-indian"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-chaap-ki-chhap",
+    "name": "Chaap Ki Chhap",
+    "cityId": "mumbai",
+    "mapsQuery": "Chaap Ki Chhap, Mumbai",
+    "kind": "restaurant",
+    "socials": [
+      {
+        "platform": "other",
+        "url": "https://happycow.net/reviews/chaap-ki-chhap-mumbai-102549",
+        "official": false,
+        "label": "HappyCow reviews"
+      }
+    ],
+    "photos": [],
+    "tags": [
+      "veg",
+      "chaap"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-seven-spices",
+    "name": "Seven Spices",
+    "cityId": "mumbai",
+    "area": "Ghatkopar East",
+    "mapsQuery": "Seven Spices, Ghatkopar East, Mumbai",
+    "kind": "stall",
+    "socials": [
+      {
+        "platform": "other",
+        "url": "https://www.district.in/dining/mumbai/seven-spices-ghatkopar-east",
+        "official": false,
+        "label": "District listing"
+      }
+    ],
+    "photos": [],
+    "tags": [
+      "veg",
+      "chaap"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-sadak-chaap",
+    "name": "Sadak Chaap",
+    "cityId": "mumbai",
+    "area": "Chowpatty; Malad West; Powai (chain)",
+    "mapsQuery": "Sadak Chaap, Chowpatty, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "veg",
+      "chaap"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-singh-grill-chaap",
+    "name": "Singh Grill Chaap",
+    "cityId": "mumbai",
+    "area": "Chembur",
+    "mapsQuery": "Singh Grill Chaap, Chembur, Mumbai",
+    "kind": "stall",
+    "socials": [
+      {
+        "platform": "other",
+        "url": "https://www.district.in/dining/mumbai/singh-grill-chaap-1-chembur",
+        "official": false,
+        "label": "District listing"
+      }
+    ],
+    "photos": [],
+    "tags": [
+      "veg",
+      "chaap"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-ulta-tawa",
+    "name": "Ulta Tawa",
+    "cityId": "mumbai",
+    "area": "Versova",
+    "mapsQuery": "Ulta Tawa, Versova, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "north-indian"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-sarvi",
+    "name": "Sarvi",
+    "cityId": "mumbai",
+    "area": "Mohammed Ali Road area",
+    "mapsQuery": "Sarvi, Mohammed Ali Road area, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "kebabs",
+      "legend"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-jai-jawan",
+    "name": "Jai Jawan",
+    "cityId": "mumbai",
+    "area": "Bandra",
+    "mapsQuery": "Jai Jawan, Bandra, Mumbai",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "kebabs",
+      "street"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-singh-saab",
+    "name": "Singh Saab",
+    "cityId": "mumbai",
+    "area": "Chembur",
+    "mapsQuery": "Singh Saab, Chembur, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "kebabs"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-farid-seekh",
+    "name": "Farid Seekh Kebab",
+    "cityId": "mumbai",
+    "area": "Jogeshwari",
+    "mapsQuery": "Farid Seekh Kebab, Jogeshwari, Mumbai",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "kebabs",
+      "street"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-aaram-vada-pav",
+    "name": "Aaram Vada Pav",
+    "cityId": "mumbai",
+    "area": "Opposite CSMT (Fort)",
+    "mapsQuery": "Aaram Vada Pav, Opposite CSMT, Mumbai",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street",
+      "legend"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-anand-vada-pav",
+    "name": "Anand Vada Pav",
+    "cityId": "mumbai",
+    "area": "Vile Parle West (near Mithibai College)",
+    "mapsQuery": "Anand Vada Pav, Vile Parle West, Mumbai",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-graduate-vada-pav",
+    "name": "Graduate Vada Pav",
+    "cityId": "mumbai",
+    "area": "Byculla",
+    "mapsQuery": "Graduate Vada Pav, Byculla, Mumbai",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-gajanan-vada-pav",
+    "name": "Gajanan Vada Pav",
+    "cityId": "mumbai",
+    "area": "Malad",
+    "mapsQuery": "Gajanan Vada Pav, Malad, Mumbai",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-parleshwar-vada-pav",
+    "name": "Parleshwar Vada Pav",
+    "cityId": "mumbai",
+    "area": "Vile Parle East",
+    "mapsQuery": "Parleshwar Vada Pav, Vile Parle East, Mumbai",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street",
+      "jain-options"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-golden-star-thali",
+    "name": "Golden Star Thali",
+    "cityId": "mumbai",
+    "area": "Charni Road (Opera House)",
+    "mapsQuery": "Golden Star Thali, Charni Road, Mumbai",
+    "kind": "restaurant",
+    "socials": [
+      {
+        "platform": "other",
+        "url": "https://wanderlog.com/place/details/1531200/golden-star-thali",
+        "official": false,
+        "label": "Wanderlog reviews"
+      }
+    ],
+    "photos": [],
+    "tags": [
+      "gujarati",
+      "rajasthani",
+      "unlimited"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-chetana",
+    "name": "Chetana",
+    "cityId": "mumbai",
+    "area": "Fort (Kala Ghoda)",
+    "mapsQuery": "Chetana, Fort, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "rajasthani",
+      "gujarati"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-maharaja-bhog",
+    "name": "Maharaja Bhog",
+    "cityId": "mumbai",
+    "area": "Several outlets",
+    "mapsQuery": "Maharaja Bhog, Several outlets, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "rajasthani",
+      "gujarati",
+      "unlimited"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-khandani-rajdhani",
+    "name": "Khandani Rajdhani",
+    "cityId": "mumbai",
+    "area": "Several outlets",
+    "mapsQuery": "Khandani Rajdhani, Several outlets, Mumbai",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "gujarati",
+      "unlimited"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
   },
   {
     "id": "pune-chilimili",

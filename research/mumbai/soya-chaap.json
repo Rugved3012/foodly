@@ -1,0 +1,251 @@
+{
+  "board": {
+    "cityId": "mumbai",
+    "dishId": "soya-chaap"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page, places outside Mumbai proper (Thane, Navi Mumbai) and places that may have closed are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "mumbai-chaap-ki-chhap",
+      "name": "Chaap Ki Chhap",
+      "cityId": "mumbai",
+      "mapsQuery": "Chaap Ki Chhap, Mumbai",
+      "kind": "restaurant",
+      "socials": [
+        {
+          "platform": "other",
+          "url": "https://happycow.net/reviews/chaap-ki-chhap-mumbai-102549",
+          "official": false,
+          "label": "HappyCow reviews"
+        }
+      ],
+      "photos": [],
+      "tags": [
+        "veg",
+        "chaap"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-seven-spices",
+      "name": "Seven Spices",
+      "cityId": "mumbai",
+      "area": "Ghatkopar East",
+      "mapsQuery": "Seven Spices, Ghatkopar East, Mumbai",
+      "kind": "stall",
+      "socials": [
+        {
+          "platform": "other",
+          "url": "https://www.district.in/dining/mumbai/seven-spices-ghatkopar-east",
+          "official": false,
+          "label": "District listing"
+        }
+      ],
+      "photos": [],
+      "tags": [
+        "veg",
+        "chaap"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-sadak-chaap",
+      "name": "Sadak Chaap",
+      "cityId": "mumbai",
+      "area": "Chowpatty; Malad West; Powai (chain)",
+      "mapsQuery": "Sadak Chaap, Chowpatty, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "veg",
+        "chaap"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-singh-grill-chaap",
+      "name": "Singh Grill Chaap",
+      "cityId": "mumbai",
+      "area": "Chembur",
+      "mapsQuery": "Singh Grill Chaap, Chembur, Mumbai",
+      "kind": "stall",
+      "socials": [
+        {
+          "platform": "other",
+          "url": "https://www.district.in/dining/mumbai/singh-grill-chaap-1-chembur",
+          "official": false,
+          "label": "District listing"
+        }
+      ],
+      "photos": [],
+      "tags": [
+        "veg",
+        "chaap"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-ulta-tawa",
+      "name": "Ulta Tawa",
+      "cityId": "mumbai",
+      "area": "Versova",
+      "mapsQuery": "Ulta Tawa, Versova, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "north-indian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "mumbai-chaap-ki-chhap__soya-chaap",
+      "restaurantId": "mumbai-chaap-ki-chhap",
+      "dishId": "soya-chaap",
+      "cityId": "mumbai",
+      "signatureItem": "Afghani & mango achaari chaap",
+      "why": "Called the best mock-meat spot; yoghurt marinades.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-74",
+          "type": "blog",
+          "url": "https://happycow.net/reviews/chaap-ki-chhap-mumbai-102549",
+          "title": "HappyCow: Chaap Ki Chhap (reviews)",
+          "summary": "Per search summary: Reviewers call it the best mock-meat spot; Afghani and mango achaari chaap with yoghurt marinade.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-seven-spices__soya-chaap",
+      "restaurantId": "mumbai-seven-spices",
+      "dishId": "soya-chaap",
+      "cityId": "mumbai",
+      "signatureItem": "Tandoori chaap",
+      "why": "Ghatkopar East counter; no seating.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-75",
+          "type": "blog",
+          "url": "https://www.district.in/dining/mumbai/seven-spices-ghatkopar-east",
+          "title": "District: Seven Spices, Ghatkopar East",
+          "summary": "Per search summary: Tandoori chaap called one of the best; no seating.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-sadak-chaap__soya-chaap",
+      "restaurantId": "mumbai-sadak-chaap",
+      "dishId": "soya-chaap",
+      "cityId": "mumbai",
+      "signatureItem": "Tandoori chaap",
+      "why": "Chaap chain with ~10 outlets.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-76",
+          "type": "blog",
+          "url": "https://spinach.guide/venues/sadak-chaap-chowpatty-179593/",
+          "title": "Spinach Guide: Sadak Chaap, Chowpatty",
+          "summary": "Per search summary: Chowpatty outlet listed on a vegetarian guide.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-mum-20261205-77",
+          "type": "blog",
+          "url": "https://www.eazydiner.com/mumbai/sadak-chaap-powai-central-mumbai-687438/reviews",
+          "title": "EazyDiner: Sadak Chaap Powai (reviews)",
+          "summary": "Per search summary: Powai outlet reviews.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-singh-grill-chaap__soya-chaap",
+      "restaurantId": "mumbai-singh-grill-chaap",
+      "dishId": "soya-chaap",
+      "cityId": "mumbai",
+      "signatureItem": "Chaap",
+      "why": "Chembur; 'best for chaap lovers' per one reviewer.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-78",
+          "type": "blog",
+          "url": "https://www.district.in/dining/mumbai/singh-grill-chaap-1-chembur",
+          "title": "District: Singh Grill Chaap, Chembur",
+          "summary": "Per search summary: A reviewer calls it the best for chaap lovers.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-ulta-tawa__soya-chaap",
+      "restaurantId": "mumbai-ulta-tawa",
+      "dishId": "soya-chaap",
+      "cityId": "mumbai",
+      "signatureItem": "Soya chaap masala",
+      "why": "Versova.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-79",
+          "type": "blog",
+          "url": "https://travenix.com/?p=8742",
+          "title": "Travenix: soya chaap in Mumbai",
+          "summary": "Per search summary: Ulta Tawa in Versova recommended for soya chaap masala. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Chaaps & More",
+      "area": "Chembur",
+      "note": "Listing page only.",
+      "source": "https://magicpin.in/Mumbai/Chembur/Restaurant/Chaaps-and-More/store/614000/"
+    }
+  ]
+}

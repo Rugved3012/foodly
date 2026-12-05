@@ -1,0 +1,273 @@
+{
+  "board": {
+    "cityId": "mumbai",
+    "dishId": "pani-puri"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page, places outside Mumbai proper (Thane, Navi Mumbai) and places that may have closed are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "mumbai-monsoon-chaat",
+      "name": "Monsoon Chaat Corner",
+      "cityId": "mumbai",
+      "area": "Lokhandwala (Andheri West)",
+      "mapsQuery": "Monsoon Chaat Corner, Lokhandwala, Mumbai",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street",
+        "chaat",
+        "spicy"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-soam",
+      "name": "Soam",
+      "cityId": "mumbai",
+      "area": "Babulnath",
+      "mapsQuery": "Soam, Babulnath, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "veg",
+        "gujarati"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-kailash-parbat",
+      "name": "Kailash Parbat",
+      "cityId": "mumbai",
+      "area": "Colaba",
+      "mapsQuery": "Kailash Parbat, Colaba, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "chaat",
+        "veg"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-jai-jhulelal-pani-puri",
+      "name": "Jai Jhulelal Pani Puri",
+      "cityId": "mumbai",
+      "area": "Mulund",
+      "mapsQuery": "Jai Jhulelal Pani Puri, Mulund, Mumbai",
+      "kind": "stall",
+      "socials": [
+        {
+          "platform": "other",
+          "url": "https://wanderlog.com/place/details/1469064/jai-jhulelal-pani-puri",
+          "official": false,
+          "label": "Wanderlog reviews"
+        }
+      ],
+      "photos": [],
+      "tags": [
+        "street",
+        "chaat"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-guru-kripa",
+      "name": "Guru Kripa",
+      "cityId": "mumbai",
+      "area": "Sion",
+      "mapsQuery": "Guru Kripa, Sion, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street",
+        "chaat"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "mumbai-elco__pani-puri",
+      "restaurantId": "mumbai-elco",
+      "dishId": "pani-puri",
+      "cityId": "mumbai",
+      "signatureItem": "Pani puri",
+      "why": "The Bandra name every list starts with.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-9",
+          "type": "blog",
+          "url": "https://curlytales.com/iconic-pani-puri-joints-in-mumbai-you-have-to-try-at-least-once",
+          "title": "Curly Tales: Iconic Pani Puri Joints in Mumbai",
+          "summary": "Per search summary: Elco in Bandra named among Mumbai's iconic pani puri joints. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-mum-20261205-10",
+          "type": "blog",
+          "url": "https://www.slurrp.com/article/10-best-places-for-pani-puri-in-mumbai-1678672900401",
+          "title": "Slurrp: 10 Best Places for Pani Puri in Mumbai",
+          "summary": "Per search summary: Elco Pani Puri Centre listed among the best in the city. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2023-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-monsoon-chaat__pani-puri",
+      "restaurantId": "mumbai-monsoon-chaat",
+      "dishId": "pani-puri",
+      "cityId": "mumbai",
+      "signatureItem": "Spicy pani puri",
+      "why": "Lokhandwala stall known for its spicy pani; draws crowds.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-11",
+          "type": "blog",
+          "url": "https://lbb.in/mumbai/where-to-go-for-a-plate-of-best-panipuri-in-mumbai/",
+          "title": "LBB Mumbai: Where to Go for the Best Panipuri",
+          "summary": "Per search summary: Monsoon Chaat Corner in Lokhandwala known for its spicy water and crowds. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-soam__pani-puri",
+      "restaurantId": "mumbai-soam",
+      "dishId": "pani-puri",
+      "cityId": "mumbai",
+      "signatureItem": "Pani puri",
+      "why": "Babulnath veg restaurant; the pani is described as spicy, herby and tangy.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-12",
+          "type": "blog",
+          "url": "https://www.slurrp.com/article/10-best-places-for-pani-puri-in-mumbai-1678672900401",
+          "title": "Slurrp: 10 Best Places for Pani Puri in Mumbai",
+          "summary": "Per search summary: Soam's pani puri water described as spicy, herbaceous and tangy. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2023-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-kailash-parbat__pani-puri",
+      "restaurantId": "mumbai-kailash-parbat",
+      "dishId": "pani-puri",
+      "cityId": "mumbai",
+      "signatureItem": "Pani puri",
+      "why": "Colaba chaat house; pricier, but quality is the pitch.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-13",
+          "type": "blog",
+          "url": "https://www.missmalini.com/2018/04/14/9-places-in-mumbai-whose-pani-puri-will-make-you-keep-coming-back-for-more",
+          "title": "MissMalini: 9 Places in Mumbai Whose Pani Puri Will Keep You Coming Back",
+          "summary": "Per search summary: Kailash Parbat in Colaba: pricier than a street stall, but praised for quality. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2018-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-jai-jhulelal-pani-puri__pani-puri",
+      "restaurantId": "mumbai-jai-jhulelal-pani-puri",
+      "dishId": "pani-puri",
+      "cityId": "mumbai",
+      "signatureItem": "Pani puri",
+      "why": "Mulund stall with its own reviews page.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-14",
+          "type": "blog",
+          "url": "https://wanderlog.com/place/details/1469064/jai-jhulelal-pani-puri",
+          "title": "Wanderlog: Jai Jhulelal Pani Puri (reviews)",
+          "summary": "Per search summary: Jai Jhulelal in Mulund appears in pani puri recommendations; has a reviews page.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-guru-kripa__pani-puri",
+      "restaurantId": "mumbai-guru-kripa",
+      "dishId": "pani-puri",
+      "cityId": "mumbai",
+      "signatureItem": "Pani puri & chaat",
+      "why": "Sion chaat name.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-15",
+          "type": "blog",
+          "url": "https://curlytales.com/iconic-pani-puri-joints-in-mumbai-you-have-to-try-at-least-once",
+          "title": "Curly Tales: Iconic Pani Puri Joints in Mumbai",
+          "summary": "Per search summary: Guru Kripa in Sion named for pani puri. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Bhagat Tarachand",
+      "area": "",
+      "note": "Named in pani puri lists; mainly known for thalis.",
+      "source": "https://www.slurrp.com/article/10-best-places-for-pani-puri-in-mumbai-1678672900401"
+    },
+    {
+      "name": "Jhama Sweets",
+      "area": "",
+      "note": "Named in pani puri lists.",
+      "source": "https://lbb.in/mumbai/where-to-go-for-a-plate-of-best-panipuri-in-mumbai/"
+    }
+  ]
+}

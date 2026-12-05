@@ -1,0 +1,278 @@
+{
+  "board": {
+    "cityId": "mumbai",
+    "dishId": "vada-pav"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page, places outside Mumbai proper (Thane, Navi Mumbai) and places that may have closed are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "mumbai-aaram-vada-pav",
+      "name": "Aaram Vada Pav",
+      "cityId": "mumbai",
+      "area": "Opposite CSMT (Fort)",
+      "mapsQuery": "Aaram Vada Pav, Opposite CSMT, Mumbai",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street",
+        "legend"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-anand-vada-pav",
+      "name": "Anand Vada Pav",
+      "cityId": "mumbai",
+      "area": "Vile Parle West (near Mithibai College)",
+      "mapsQuery": "Anand Vada Pav, Vile Parle West, Mumbai",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-graduate-vada-pav",
+      "name": "Graduate Vada Pav",
+      "cityId": "mumbai",
+      "area": "Byculla",
+      "mapsQuery": "Graduate Vada Pav, Byculla, Mumbai",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-gajanan-vada-pav",
+      "name": "Gajanan Vada Pav",
+      "cityId": "mumbai",
+      "area": "Malad",
+      "mapsQuery": "Gajanan Vada Pav, Malad, Mumbai",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-parleshwar-vada-pav",
+      "name": "Parleshwar Vada Pav",
+      "cityId": "mumbai",
+      "area": "Vile Parle East",
+      "mapsQuery": "Parleshwar Vada Pav, Vile Parle East, Mumbai",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street",
+        "jain-options"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "mumbai-ashok-vada-pav__vada-pav",
+      "restaurantId": "mumbai-ashok-vada-pav",
+      "dishId": "vada-pav",
+      "cityId": "mumbai",
+      "signatureItem": "Vada pav with chura (fried batter bits)",
+      "why": "The Kirti College stall in Dadar; known for chura pav.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-1",
+          "type": "blog",
+          "url": "https://theculturetrip.com/asia/india/articles/the-8-most-popular-vada-pav-stalls-in-mumbai",
+          "title": "Culture Trip: The 8 Most Popular Vada Pav Stalls in Mumbai",
+          "summary": "Per search summary: Ashok Vada Pav near Kirti College, Dadar, named among Mumbai's most popular stalls; known for chura pav. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-mum-20261205-2",
+          "type": "blog",
+          "url": "https://www.slurrp.com/article/an-impossible-showdown-the-10-best-vada-pav-joints-in-mumbai-1673083930024",
+          "title": "Slurrp: An Impossible Showdown, the 10 Best Vada Pav Joints in Mumbai",
+          "summary": "Per search summary: Ashok Vada Pav listed among the city's best vada pav joints. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2023-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-aaram-vada-pav__vada-pav",
+      "restaurantId": "mumbai-aaram-vada-pav",
+      "dishId": "vada-pav",
+      "cityId": "mumbai",
+      "signatureItem": "Vada pav",
+      "why": "Opposite CSMT, serving for 70+ years.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-3",
+          "type": "blog",
+          "url": "https://www.freepressjournal.in/food/famous-vada-pav-places-in-mumbai",
+          "title": "Free Press Journal: Famous Vada Pav Places in Mumbai",
+          "summary": "Per search summary: Aaram Vada Pav, opposite CSMT, has been serving for more than 70 years. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-mum-20261205-4",
+          "type": "blog",
+          "url": "https://homegrown.co.in/homegrown-explore/monsoon-eats-10-mumbai-vada-pav-stalls-you-should-put-on-your-bucket-list",
+          "title": "Homegrown: 10 Mumbai Vada Pav Stalls for Your Bucket List",
+          "summary": "Per search summary: Aaram named on a bucket list of Mumbai vada pav stalls. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-anand-vada-pav__vada-pav",
+      "restaurantId": "mumbai-anand-vada-pav",
+      "dishId": "vada-pav",
+      "cityId": "mumbai",
+      "signatureItem": "Butter-grilled vada pav",
+      "why": "Vile Parle stall near Mithibai College, known for a butter-grilled vada pav.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-5",
+          "type": "blog",
+          "url": "https://www.eazydiner.com/food-trends/a-foodies-guide-to-the-best-vada-pav-serving-places-in-mumbai",
+          "title": "EazyDiner: A Foodie's Guide to the Best Vada Pav in Mumbai",
+          "summary": "Per search summary: Anand Vada Pav in Vile Parle called a legend for its butter-grilled vada pav. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-graduate-vada-pav__vada-pav",
+      "restaurantId": "mumbai-graduate-vada-pav",
+      "dishId": "vada-pav",
+      "cityId": "mumbai",
+      "signatureItem": "Vada pav",
+      "why": "Byculla stall that draws crowds.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-6",
+          "type": "blog",
+          "url": "https://zeezest.com/food/11-top-vada-pav-stalls-in-mumbai-that-are-a-haven-for-street-food-lovers-2264",
+          "title": "Zee Zest: 11 Top Vada Pav Stalls in Mumbai",
+          "summary": "Per search summary: Graduate Vada Pav in Byculla draws crowds. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-gajanan-vada-pav__vada-pav",
+      "restaurantId": "mumbai-gajanan-vada-pav",
+      "dishId": "vada-pav",
+      "cityId": "mumbai",
+      "signatureItem": "Vada pav + lassi",
+      "why": "Malad stall; the lassi gets a mention too.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-7",
+          "type": "blog",
+          "url": "https://homegrown.co.in/homegrown-explore/monsoon-eats-10-mumbai-vada-pav-stalls-you-should-put-on-your-bucket-list",
+          "title": "Homegrown: 10 Mumbai Vada Pav Stalls for Your Bucket List",
+          "summary": "Per search summary: Gajanan Vada Pav in Malad listed; lassi also recommended. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-parleshwar-vada-pav__vada-pav",
+      "restaurantId": "mumbai-parleshwar-vada-pav",
+      "dishId": "vada-pav",
+      "cityId": "mumbai",
+      "signatureItem": "15+ vada pav variants (Jain available)",
+      "why": "Vile Parle East stall with more than 15 recipes, including Jain.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-8",
+          "type": "blog",
+          "url": "https://zeezest.com/food/11-top-vada-pav-stalls-in-mumbai-that-are-a-haven-for-street-food-lovers-2264",
+          "title": "Zee Zest: 11 Top Vada Pav Stalls in Mumbai",
+          "summary": "Per search summary: Parleshwar Vada Pav in Vile Parle East offers 15+ vada pav recipes, Jain included. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Shivaji Vada Pav",
+      "area": "",
+      "note": "Named in one list as running for ~35 years; location not pinned down.",
+      "source": "https://www.freepressjournal.in/food/famous-vada-pav-places-in-mumbai"
+    },
+    {
+      "name": "Samrat Vada Pav",
+      "area": "",
+      "note": "Known for a cheese-burst vada pav; no location pinned.",
+      "source": "https://zeezest.com/food/11-top-vada-pav-stalls-in-mumbai-that-are-a-haven-for-street-food-lovers-2264"
+    },
+    {
+      "name": "Bhau Vada Pav",
+      "area": "",
+      "note": "Named once; no detail.",
+      "source": "https://www.slurrp.com/article/an-impossible-showdown-the-10-best-vada-pav-joints-in-mumbai-1673083930024"
+    }
+  ]
+}

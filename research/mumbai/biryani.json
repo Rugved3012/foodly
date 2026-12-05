@@ -1,0 +1,238 @@
+{
+  "board": {
+    "cityId": "mumbai",
+    "dishId": "biryani"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page, places outside Mumbai proper (Thane, Navi Mumbai) and places that may have closed are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "mumbai-delhi-darbar",
+      "area": "Grant Road (and other branches)",
+      "mapsQuery": "Jaffer Bhai's Delhi Darbar, Grant Road, Mumbai"
+    },
+    {
+      "id": "mumbai-persian-darbar",
+      "name": "Persian Darbar",
+      "cityId": "mumbai",
+      "area": "Several branches",
+      "mapsQuery": "Persian Darbar, Several branches, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "mughlai",
+        "biryani"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-lucky",
+      "name": "Lucky Restaurant",
+      "cityId": "mumbai",
+      "area": "Bandra West",
+      "mapsQuery": "Lucky Restaurant, Bandra West, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "biryani",
+        "legend"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-noor-mohammadi",
+      "name": "Noor Mohammadi",
+      "cityId": "mumbai",
+      "area": "Bhendi Bazaar",
+      "mapsQuery": "Noor Mohammadi, Bhendi Bazaar, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "mughlai",
+        "legend"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-cafe-noorani",
+      "name": "Cafe Noorani",
+      "cityId": "mumbai",
+      "area": "Haji Ali",
+      "mapsQuery": "Cafe Noorani, Haji Ali, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "mughlai"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "mumbai-delhi-darbar__biryani",
+      "restaurantId": "mumbai-delhi-darbar",
+      "dishId": "biryani",
+      "cityId": "mumbai",
+      "signatureItem": "Mutton biryani",
+      "why": "Grant Road institution since 1973.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-68",
+          "type": "blog",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-guide-10-famous-biryani-places-that-you-must-explore-this-ramadan",
+          "title": "Free Press Journal: 10 Famous Biryani Places to Explore This Ramadan",
+          "summary": "Per search summary: Jaffer Bhai's Delhi Darbar (est. 1973) named among Mumbai's famous biryani places. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-persian-darbar__biryani",
+      "restaurantId": "mumbai-persian-darbar",
+      "dishId": "biryani",
+      "cityId": "mumbai",
+      "signatureItem": "Mutton biryani",
+      "why": "Running since 1976.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-69",
+          "type": "blog",
+          "url": "https://curlytales.com/must-try-biryani-places-mumbai",
+          "title": "Curly Tales: Must-Try Biryani Places in Mumbai",
+          "summary": "Per search summary: Persian Darbar, since 1976, listed for biryani. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-lucky__biryani",
+      "restaurantId": "mumbai-lucky",
+      "dishId": "biryani",
+      "cityId": "mumbai",
+      "signatureItem": "Arabi mutton biryani",
+      "why": "Bandra's old biryani house.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-70",
+          "type": "blog",
+          "url": "https://www.eazydiner.com/food-trends/best-biryani-places-in-mumbai",
+          "title": "EazyDiner: Best Biryani Places in Mumbai",
+          "summary": "Per search summary: Lucky Restaurant in Bandra listed, with an Arabi mutton biryani. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-noor-mohammadi__biryani",
+      "restaurantId": "mumbai-noor-mohammadi",
+      "dishId": "biryani",
+      "cityId": "mumbai",
+      "signatureItem": "White chicken biryani",
+      "why": "The nihari place also does a white chicken biryani.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-71",
+          "type": "blog",
+          "url": "https://zeezest.com/food/6-restaurants-that-serve-the-best-biryani-in-mumbai-2566",
+          "title": "Zee Zest: 6 Restaurants That Serve the Best Biryani in Mumbai",
+          "summary": "Per search summary: Noor Mohammadi's white chicken biryani recommended. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-britannia__biryani",
+      "restaurantId": "mumbai-britannia",
+      "dishId": "biryani",
+      "cityId": "mumbai",
+      "signatureItem": "Berry pulao",
+      "why": "Ballard Estate Parsi café.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-72",
+          "type": "blog",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-guide-10-famous-biryani-places-that-you-must-explore-this-ramadan",
+          "title": "Free Press Journal: 10 Famous Biryani Places to Explore This Ramadan",
+          "summary": "Per search summary: Britannia & Co. named in Mumbai biryani round-ups. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-cafe-noorani__biryani",
+      "restaurantId": "mumbai-cafe-noorani",
+      "dishId": "biryani",
+      "cityId": "mumbai",
+      "signatureItem": "Biryani",
+      "why": "Haji Ali.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-73",
+          "type": "blog",
+          "url": "https://curlytales.com/must-try-biryani-places-mumbai",
+          "title": "Curly Tales: Must-Try Biryani Places in Mumbai",
+          "summary": "Per search summary: Cafe Noorani listed for biryani. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Shalimar",
+      "area": "Bhendi Bazaar",
+      "note": "Named in biryani lists too.",
+      "source": "https://www.freepressjournal.in/mumbai/mumbai-guide-10-famous-biryani-places-that-you-must-explore-this-ramadan"
+    },
+    {
+      "name": "Zaffran / Dum Pukht",
+      "area": "",
+      "note": "Named in lists.",
+      "source": "https://www.eazydiner.com/food-trends/best-biryani-places-in-mumbai"
+    }
+  ]
+}

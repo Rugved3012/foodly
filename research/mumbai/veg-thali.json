@@ -1,0 +1,267 @@
+{
+  "board": {
+    "cityId": "mumbai",
+    "dishId": "veg-thali"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page, places outside Mumbai proper (Thane, Navi Mumbai) and places that may have closed are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "mumbai-golden-star-thali",
+      "name": "Golden Star Thali",
+      "cityId": "mumbai",
+      "area": "Charni Road (Opera House)",
+      "mapsQuery": "Golden Star Thali, Charni Road, Mumbai",
+      "kind": "restaurant",
+      "socials": [
+        {
+          "platform": "other",
+          "url": "https://wanderlog.com/place/details/1531200/golden-star-thali",
+          "official": false,
+          "label": "Wanderlog reviews"
+        }
+      ],
+      "photos": [],
+      "tags": [
+        "gujarati",
+        "rajasthani",
+        "unlimited"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-chetana",
+      "name": "Chetana",
+      "cityId": "mumbai",
+      "area": "Fort (Kala Ghoda)",
+      "mapsQuery": "Chetana, Fort, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "rajasthani",
+        "gujarati"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-maharaja-bhog",
+      "name": "Maharaja Bhog",
+      "cityId": "mumbai",
+      "area": "Several outlets",
+      "mapsQuery": "Maharaja Bhog, Several outlets, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "rajasthani",
+        "gujarati",
+        "unlimited"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-khandani-rajdhani",
+      "name": "Khandani Rajdhani",
+      "cityId": "mumbai",
+      "area": "Several outlets",
+      "mapsQuery": "Khandani Rajdhani, Several outlets, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "gujarati",
+        "unlimited"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-samrat",
+      "name": "Samrat",
+      "cityId": "mumbai",
+      "area": "Churchgate",
+      "mapsQuery": "Samrat, Churchgate, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "gujarati",
+        "veg",
+        "jain-options"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "mumbai-golden-star-thali__veg-thali",
+      "restaurantId": "mumbai-golden-star-thali",
+      "dishId": "veg-thali",
+      "cityId": "mumbai",
+      "signatureItem": "Unlimited Gujarati/Rajasthani thali",
+      "why": "Opera House; 25–30 items a day.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-107",
+          "type": "blog",
+          "url": "https://homegrown.co.in/homegrown-explore/17-of-mumbais-best-thalis-for-every-kind-of-palate",
+          "title": "Homegrown: 17 of Mumbai's Best Thalis",
+          "summary": "Per search summary: Golden Star Thali serves an unlimited Gujarati-Rajasthani thali of 25–30 items; ₹570 in 2021. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2021-01-01",
+          "verified": false
+        },
+        {
+          "id": "ev-mum-20261205-108",
+          "type": "blog",
+          "url": "https://wanderlog.com/place/details/1531200/golden-star-thali",
+          "title": "Wanderlog: Golden Star Thali (reviews)",
+          "summary": "Per search summary: Reviews page.",
+          "sentiment": "positive",
+          "dishSpecific": false,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-thaker__veg-thali",
+      "restaurantId": "mumbai-thaker",
+      "dishId": "veg-thali",
+      "cityId": "mumbai",
+      "signatureItem": "Gujarati thali",
+      "why": "Kalbadevi dining hall with a long history.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-109",
+          "type": "blog",
+          "url": "https://homegrown.co.in/homegrown-explore/mumbais-16-most-delicious-gujarati-thalis-and-dishes",
+          "title": "Homegrown: Mumbai's 16 Most Delicious Gujarati Thalis",
+          "summary": "Per search summary: Shree Thaker Bhojanalay in Kalbadevi named for its historic Gujarati thali. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-chetana__veg-thali",
+      "restaurantId": "mumbai-chetana",
+      "dishId": "veg-thali",
+      "cityId": "mumbai",
+      "signatureItem": "Rajasthani-Gujarati thali",
+      "why": "Kala Ghoda; serving for decades.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-110",
+          "type": "blog",
+          "url": "https://homegrown.co.in/homegrown-explore/17-of-mumbais-best-thalis-for-every-kind-of-palate",
+          "title": "Homegrown: 17 of Mumbai's Best Thalis",
+          "summary": "Per search summary: Chetana in Fort, serving for decades, listed for its thali. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-maharaja-bhog__veg-thali",
+      "restaurantId": "mumbai-maharaja-bhog",
+      "dishId": "veg-thali",
+      "cityId": "mumbai",
+      "signatureItem": "Unlimited Rajasthani/Gujarati thali",
+      "why": "Several outlets.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-111",
+          "type": "blog",
+          "url": "https://curlytales.com/india/food/best-places-to-savour-gujarati-thali-in-mumbai-where-sweet-dal-farsan-rule-your-plate-and-palate/",
+          "title": "Curly Tales: Best Places to Savour Gujarati Thali in Mumbai",
+          "summary": "Per search summary: Maharaja Bhog listed for an unlimited Rajasthani-Gujarati thali. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-khandani-rajdhani__veg-thali",
+      "restaurantId": "mumbai-khandani-rajdhani",
+      "dishId": "veg-thali",
+      "cityId": "mumbai",
+      "signatureItem": "Unlimited Gujarati thali",
+      "why": "Chain.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-112",
+          "type": "blog",
+          "url": "https://curlytales.com/india/food/best-places-to-savour-gujarati-thali-in-mumbai-where-sweet-dal-farsan-rule-your-plate-and-palate/",
+          "title": "Curly Tales: Best Places to Savour Gujarati Thali in Mumbai",
+          "summary": "Per search summary: Khandani Rajdhani listed for an unlimited Gujarati thali. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-samrat__veg-thali",
+      "restaurantId": "mumbai-samrat",
+      "dishId": "veg-thali",
+      "cityId": "mumbai",
+      "signatureItem": "Gujarati thali",
+      "why": "Churchgate.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-113",
+          "type": "blog",
+          "url": "https://homegrown.co.in/homegrown-explore/mumbais-16-most-delicious-gujarati-thalis-and-dishes",
+          "title": "Homegrown: Mumbai's 16 Most Delicious Gujarati Thalis",
+          "summary": "Per search summary: Samrat listed for Gujarati thali. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Grand Thali",
+      "area": "Thane",
+      "note": "Outside Mumbai proper.",
+      "source": "https://eazydiner.com/food-trends/thali-delights-in-mumbai"
+    }
+  ]
+}

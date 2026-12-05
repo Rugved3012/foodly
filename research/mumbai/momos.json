@@ -1,0 +1,233 @@
+{
+  "board": {
+    "cityId": "mumbai",
+    "dishId": "momos"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page, places outside Mumbai proper (Thane, Navi Mumbai) and places that may have closed are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "mumbai-kepchaki",
+      "name": "Kepchaki",
+      "cityId": "mumbai",
+      "area": "Bandra West (Carter Road / Pali Hill)",
+      "mapsQuery": "Kepchaki, Bandra West, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "himalayan"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-bhukkha-sher",
+      "name": "Bhukkha Sher",
+      "cityId": "mumbai",
+      "area": "Versova",
+      "mapsQuery": "Bhukkha Sher, Versova, Mumbai",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-devs-momo-cart",
+      "name": "Dev's Momo Cart",
+      "cityId": "mumbai",
+      "area": "Worli",
+      "mapsQuery": "Dev's Momo Cart, Worli, Mumbai",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street",
+        "budget"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-dumpling-khang",
+      "name": "Dumpling Khang",
+      "cityId": "mumbai",
+      "area": "Sion; Santacruz East",
+      "mapsQuery": "Dumpling Khang, Sion, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "himalayan"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-suraj-lama",
+      "name": "Suraj Lama",
+      "cityId": "mumbai",
+      "mapsQuery": "Suraj Lama, Mumbai",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "mumbai-kepchaki__momos",
+      "restaurantId": "mumbai-kepchaki",
+      "dishId": "momos",
+      "cityId": "mumbai",
+      "signatureItem": "Pork, mushroom-cheese and prawn momos",
+      "why": "Bandra Himalayan kitchen; pork momos keep coming up.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-34",
+          "type": "blog",
+          "url": "https://homegrown.co.in/homegrown-explore/dig-into-mumbais-5-best-momos-for-the-perfect-monsoon-snack",
+          "title": "Homegrown: Mumbai's 5 Best Momos",
+          "summary": "Per search summary: Kepchaki recommended for pork, mushroom-cheese and prawn momos. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-mum-20261205-35",
+          "type": "blog",
+          "url": "https://lbb.in/mumbai/best-momos-mumbai",
+          "title": "LBB Mumbai: Best Momos in Mumbai",
+          "summary": "Per search summary: Kepchaki named among Mumbai's best momo spots. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-bhukkha-sher__momos",
+      "restaurantId": "mumbai-bhukkha-sher",
+      "dishId": "momos",
+      "cityId": "mumbai",
+      "signatureItem": "Tandoori momos",
+      "why": "Versova stall known for tandoori momos.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-36",
+          "type": "blog",
+          "url": "https://curlytales.com/best-momo-places-in-mumbai-to-satisfy-your-momo-cravings",
+          "title": "Curly Tales: Best Momo Places in Mumbai",
+          "summary": "Per search summary: Bhukkha Sher in Versova known for tandoori momos. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-devs-momo-cart__momos",
+      "restaurantId": "mumbai-devs-momo-cart",
+      "dishId": "momos",
+      "cityId": "mumbai",
+      "signatureItem": "Steamed momos (8 for ₹80)",
+      "why": "Worli cart; cheap and quick.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-37",
+          "type": "blog",
+          "url": "https://www.district.in/blog/momo-spots-mumbai",
+          "title": "District: Momo Spots in Mumbai",
+          "summary": "Per search summary: Dev's Momo Cart in Worli: 8 momos for ₹80. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-dumpling-khang__momos",
+      "restaurantId": "mumbai-dumpling-khang",
+      "dishId": "momos",
+      "cityId": "mumbai",
+      "signatureItem": "Momos",
+      "why": "Sion and Santacruz East.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-38",
+          "type": "blog",
+          "url": "https://eazydiner.com/food-trends/momo-madness-the-best-momos-in-mumbai",
+          "title": "EazyDiner: Momo Madness, the Best Momos in Mumbai",
+          "summary": "Per search summary: Dumpling Khang listed among Mumbai's best momos. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-suraj-lama__momos",
+      "restaurantId": "mumbai-suraj-lama",
+      "dishId": "momos",
+      "cityId": "mumbai",
+      "signatureItem": "Momos",
+      "why": "Momo vendor named in round-ups.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-39",
+          "type": "blog",
+          "url": "https://lbb.in/mumbai/best-momos-mumbai",
+          "title": "LBB Mumbai: Best Momos in Mumbai",
+          "summary": "Per search summary: Suraj Lama named for momos. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Messy Adda",
+      "area": "",
+      "note": "Jain momos.",
+      "source": "https://curlytales.com/best-momo-places-in-mumbai-to-satisfy-your-momo-cravings"
+    },
+    {
+      "name": "Darjeeling Momos",
+      "area": "",
+      "note": "Named once.",
+      "source": "https://www.district.in/blog/momo-spots-mumbai"
+    }
+  ]
+}

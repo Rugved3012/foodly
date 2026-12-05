@@ -1,0 +1,276 @@
+{
+  "board": {
+    "cityId": "mumbai",
+    "dishId": "mutton-thali"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page, places outside Mumbai proper (Thane, Navi Mumbai) and places that may have closed are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "mumbai-purepur-kolhapur",
+      "name": "Purepur Kolhapur",
+      "cityId": "mumbai",
+      "area": "Dadar",
+      "mapsQuery": "Purepur Kolhapur, Dadar, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "kolhapuri"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-benzys",
+      "name": "Benzy's",
+      "cityId": "mumbai",
+      "area": "Marol (Andheri East)",
+      "mapsQuery": "Benzy's, Marol, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "kerala"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-kshirsagar",
+      "name": "Hotel Kshirsagar",
+      "cityId": "mumbai",
+      "area": "Parel",
+      "mapsQuery": "Hotel Kshirsagar, Parel, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "malvani"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-sadichha",
+      "name": "Sadichha",
+      "cityId": "mumbai",
+      "area": "Bandra East",
+      "mapsQuery": "Sadichha, Bandra East, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "malvani"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-satkar-goregaon",
+      "name": "Satkar Rice Plate House",
+      "cityId": "mumbai",
+      "area": "Goregaon East",
+      "mapsQuery": "Satkar Rice Plate House, Goregaon East, Mumbai",
+      "kind": "restaurant",
+      "socials": [
+        {
+          "platform": "other",
+          "url": "https://www.district.in/dining/mumbai/satkar-rice-plate-house-goregaon-east",
+          "official": false,
+          "label": "District listing"
+        }
+      ],
+      "photos": [],
+      "tags": [
+        "malvani",
+        "thali"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-namaskar",
+      "name": "Namaskar",
+      "cityId": "mumbai",
+      "area": "Borivali",
+      "mapsQuery": "Namaskar, Borivali, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "maharashtrian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "mumbai-purepur-kolhapur__mutton-thali",
+      "restaurantId": "mumbai-purepur-kolhapur",
+      "dishId": "mutton-thali",
+      "cityId": "mumbai",
+      "signatureItem": "Mutton thali (masala, kheema, pulav)",
+      "why": "Kolhapuri mutton thali with masala, kheema and pulav.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-57",
+          "type": "blog",
+          "url": "https://homegrown.co.in/homegrown-explore/where-to-get-8-of-mumbais-most-satisfying-chicken-mutton-thalis",
+          "title": "Homegrown: 8 of Mumbai's Most Satisfying Chicken & Mutton Thalis",
+          "summary": "Per search summary: Purepur Kolhapur's mutton thali comes with mutton masala, kheema and pulav. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-benzys__mutton-thali",
+      "restaurantId": "mumbai-benzys",
+      "dishId": "mutton-thali",
+      "cityId": "mumbai",
+      "signatureItem": "Kerala mutton thali",
+      "why": "Marol; one list quotes about ₹380.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-58",
+          "type": "blog",
+          "url": "https://homegrown.co.in/homegrown-explore/where-to-get-8-of-mumbais-most-satisfying-chicken-mutton-thalis",
+          "title": "Homegrown: 8 of Mumbai's Most Satisfying Chicken & Mutton Thalis",
+          "summary": "Per search summary: Benzy's in Marol serves a Kerala-style mutton thali at about ₹380. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-kshirsagar__mutton-thali",
+      "restaurantId": "mumbai-kshirsagar",
+      "dishId": "mutton-thali",
+      "cityId": "mumbai",
+      "signatureItem": "Malvani mutton thali",
+      "why": "Parel.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-59",
+          "type": "blog",
+          "url": "https://homegrown.co.in/homegrown-explore/where-to-get-8-of-mumbais-most-satisfying-chicken-mutton-thalis",
+          "title": "Homegrown: 8 of Mumbai's Most Satisfying Chicken & Mutton Thalis",
+          "summary": "Per search summary: Hotel Kshirsagar in Parel recommended for Malvani mutton. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-sadichha__mutton-thali",
+      "restaurantId": "mumbai-sadichha",
+      "dishId": "mutton-thali",
+      "cityId": "mumbai",
+      "signatureItem": "Malvani mutton thali",
+      "why": "Bandra East.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-60",
+          "type": "blog",
+          "url": "https://homegrown.co.in/homegrown-explore/where-to-get-8-of-mumbais-most-satisfying-chicken-mutton-thalis",
+          "title": "Homegrown: 8 of Mumbai's Most Satisfying Chicken & Mutton Thalis",
+          "summary": "Per search summary: Sadichha in Bandra East recommended for Malvani mutton. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-satkar-goregaon__mutton-thali",
+      "restaurantId": "mumbai-satkar-goregaon",
+      "dishId": "mutton-thali",
+      "cityId": "mumbai",
+      "signatureItem": "Malvani mutton thali",
+      "why": "Goregaon East; about 50 years of Malvani cooking.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-61",
+          "type": "blog",
+          "url": "https://www.republicworld.com/lifestyle/food5-best-restaurants-in-mumbai-for-chicken-and-mutton-thali",
+          "title": "Republic World: 5 Best Restaurants in Mumbai for Chicken and Mutton Thali (2020)",
+          "summary": "Per search summary: Satkar in Goregaon East, around 50 years old, listed for Malvani thalis. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2020-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-namaskar__mutton-thali",
+      "restaurantId": "mumbai-namaskar",
+      "dishId": "mutton-thali",
+      "cityId": "mumbai",
+      "signatureItem": "Mutton thali",
+      "why": "Borivali.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-62",
+          "type": "blog",
+          "url": "https://www.republicworld.com/lifestyle/food5-best-restaurants-in-mumbai-for-chicken-and-mutton-thali",
+          "title": "Republic World: 5 Best Restaurants in Mumbai for Chicken and Mutton Thali (2020)",
+          "summary": "Per search summary: Namaskar in Borivali listed for mutton thali. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2020-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Modern Lunch Home",
+      "area": "Sion",
+      "note": "Named for mutton; thin.",
+      "source": "https://www.republicworld.com/lifestyle/food5-best-restaurants-in-mumbai-for-chicken-and-mutton-thali"
+    },
+    {
+      "name": "Curry Tales",
+      "area": "Khar",
+      "note": "Named once.",
+      "source": "https://homegrown.co.in/homegrown-explore/where-to-get-8-of-mumbais-most-satisfying-chicken-mutton-thalis"
+    },
+    {
+      "name": "(Caution)",
+      "area": "",
+      "note": "A 2015 EazyDiner piece warns some 'Kolhapuri' mutton in Mumbai is not the real deal.",
+      "source": "https://eazydiner.com/food-trends/mumbais-mutton-trail"
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "board": {
+    "cityId": "mumbai",
+    "dishId": "pasta"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page, places outside Mumbai proper (Thane, Navi Mumbai) and places that may have closed are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "mumbai-romanos",
+      "name": "Romano's (JW Marriott Sahar)",
+      "cityId": "mumbai",
+      "area": "Sahar (Andheri East)",
+      "mapsQuery": "Romano's (JW Marriott Sahar), Sahar, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "italian",
+        "hotel"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-gustoso",
+      "name": "Gustoso",
+      "cityId": "mumbai",
+      "area": "Kemps Corner; Khar",
+      "mapsQuery": "Gustoso, Kemps Corner, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "italian",
+        "pizza",
+        "pasta"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-botticino",
+      "name": "Botticino (Trident BKC)",
+      "cityId": "mumbai",
+      "area": "BKC (Bandra East)",
+      "mapsQuery": "Botticino (Trident BKC), BKC, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "italian",
+        "hotel"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-mia-cucina",
+      "name": "Mia Cucina",
+      "cityId": "mumbai",
+      "area": "Powai",
+      "mapsQuery": "Mia Cucina, Powai, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "italian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-celini",
+      "name": "Celini (Grand Hyatt)",
+      "cityId": "mumbai",
+      "area": "Santacruz East",
+      "mapsQuery": "Celini (Grand Hyatt), Santacruz East, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "italian",
+        "hotel"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-salt-water-cafe",
+      "name": "Salt Water Café",
+      "cityId": "mumbai",
+      "area": "Bandra West",
+      "mapsQuery": "Salt Water Café, Bandra West, Mumbai",
+      "kind": "cafe",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "european"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "mumbai-romanos__pasta",
+      "restaurantId": "mumbai-romanos",
+      "dishId": "pasta",
+      "cityId": "mumbai",
+      "signatureItem": "Penne paprika, spaghetti Bolognese",
+      "why": "JW Marriott Sahar; in a 2026 guide.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-140",
+          "type": "blog",
+          "url": "https://www.eazydiner.com/food-trends/best-italian-restaurants-in-mumbai-where-to-eat-pasta-pizza-and-more-2026-guide",
+          "title": "EazyDiner: Best Italian Restaurants in Mumbai (2026 guide)",
+          "summary": "Per search summary: Romano's named in the 2026 guide. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2026-01-01",
+          "verified": false
+        },
+        {
+          "id": "ev-mum-20261205-141",
+          "type": "blog",
+          "url": "https://www.eazydiner.com/food-trends/the-best-pasta-in-mumbai-and-where-to-eat-it",
+          "title": "EazyDiner: The Best Pasta in Mumbai",
+          "summary": "Per search summary: Penne Paprika and Spaghetti Bolognese among the best pasta in Mumbai. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-gustoso__pasta",
+      "restaurantId": "mumbai-gustoso",
+      "dishId": "pasta",
+      "cityId": "mumbai",
+      "signatureItem": "Scialatielli pescatora",
+      "why": "Prawns, clams and calamari in white wine and cherry tomato.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-142",
+          "type": "blog",
+          "url": "https://www.eazydiner.com/food-trends/best-italian-restaurants-in-mumbai-where-to-eat-pasta-pizza-and-more-2026-guide",
+          "title": "EazyDiner: Best Italian Restaurants in Mumbai (2026 guide)",
+          "summary": "Per search summary: Gustoso's signature scialatielli with king prawns, clams and calamari. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2026-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-botticino__pasta",
+      "restaurantId": "mumbai-botticino",
+      "dishId": "pasta",
+      "cityId": "mumbai",
+      "signatureItem": "Pasta",
+      "why": "Trident BKC; called one of the most pasta-focused rooms.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-143",
+          "type": "blog",
+          "url": "https://www.eazydiner.com/food-trends/best-italian-restaurants-in-mumbai-where-to-eat-pasta-pizza-and-more-2026-guide",
+          "title": "EazyDiner: Best Italian Restaurants in Mumbai (2026 guide)",
+          "summary": "Per search summary: Botticino named among the most pasta-focused restaurants on the list.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2026-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-mia-cucina__pasta",
+      "restaurantId": "mumbai-mia-cucina",
+      "dishId": "pasta",
+      "cityId": "mumbai",
+      "signatureItem": "Pasta",
+      "why": "Powai stand-alone that has kept quality and regulars.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-144",
+          "type": "blog",
+          "url": "https://www.tripoto.com/maharashtra/trips/8-insanely-great-pasta-places-in-mumbai-that-will-make-you-forget-other-cuisines-5c403e1c343c4",
+          "title": "Tripoto: 8 Insanely Great Pasta Places in Mumbai",
+          "summary": "Per search summary: Mia Cucina has kept its quality and loyal customers. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-celini__pasta",
+      "restaurantId": "mumbai-celini",
+      "dishId": "pasta",
+      "cityId": "mumbai",
+      "signatureItem": "Pasta",
+      "why": "Grand Hyatt; 'hands down one of the best Italian restaurants'.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-145",
+          "type": "blog",
+          "url": "https://www.tripoto.com/maharashtra/trips/8-insanely-great-pasta-places-in-mumbai-that-will-make-you-forget-other-cuisines-5c403e1c343c4",
+          "title": "Tripoto: 8 Insanely Great Pasta Places in Mumbai",
+          "summary": "Per search summary: Celini called hands down one of the best Italian restaurants in the city. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-salt-water-cafe__pasta",
+      "restaurantId": "mumbai-salt-water-cafe",
+      "dishId": "pasta",
+      "cityId": "mumbai",
+      "signatureItem": "Spaghetti",
+      "why": "Bandra; spaghetti reported as a local best-seller.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-146",
+          "type": "blog",
+          "url": "https://www.tripoto.com/maharashtra/trips/8-insanely-great-pasta-places-in-mumbai-that-will-make-you-forget-other-cuisines-5c403e1c343c4",
+          "title": "Tripoto: 8 Insanely Great Pasta Places in Mumbai",
+          "summary": "Per search summary: Salt Water Café's spaghetti called its best-selling pasta in Bandra West. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Si Nonna's / Toscano / Little Italy",
+      "area": "Lower Parel / Nariman Point / Juhu",
+      "note": "All in the 2026 EazyDiner guide.",
+      "source": "https://www.eazydiner.com/food-trends/best-italian-restaurants-in-mumbai-where-to-eat-pasta-pizza-and-more-2026-guide"
+    }
+  ]
+}

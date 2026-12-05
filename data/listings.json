@@ -475,19 +475,32 @@
     "restaurantId": "mumbai-ashok-vada-pav",
     "dishId": "vada-pav",
     "cityId": "mumbai",
-    "signatureItem": "Vada pav & chura pav",
-    "why": "Widely credited as one of Mumbai's definitive vada pavs, near Kirti College.",
+    "signatureItem": "Vada pav with chura (fried batter bits)",
+    "why": "The Kirti College stall in Dadar; known for chura pav.",
     "evidence": [
       {
-        "id": "mumbai-ashok-vada-pav__vada-pav__editorial",
-        "type": "editorial",
-        "title": "FoOdLY editorial seed",
-        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "id": "ev-mum-20261205-1",
+        "type": "blog",
+        "url": "https://theculturetrip.com/asia/india/articles/the-8-most-popular-vada-pav-stalls-in-mumbai",
+        "title": "Culture Trip: The 8 Most Popular Vada Pav Stalls in Mumbai",
+        "summary": "Per search summary: Ashok Vada Pav near Kirti College, Dadar, named among Mumbai's most popular stalls; known for chura pav. (Page-level attribution unconfirmed: the summary drew on several pages.)",
         "sentiment": "positive",
         "dishSpecific": true,
-        "local": true,
-        "editorialStrength": 5,
+        "local": false,
         "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-mum-20261205-2",
+        "type": "blog",
+        "url": "https://www.slurrp.com/article/an-impossible-showdown-the-10-best-vada-pav-joints-in-mumbai-1673083930024",
+        "title": "Slurrp: An Impossible Showdown, the 10 Best Vada Pav Joints in Mumbai",
+        "summary": "Per search summary: Ashok Vada Pav listed among the city's best vada pav joints. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2023-01-01",
         "verified": false
       }
     ],
@@ -500,17 +513,30 @@
     "dishId": "pav-bhaji",
     "cityId": "mumbai",
     "signatureItem": "Butter pav bhaji",
-    "why": "Mumbai's famous butter-loaded pav bhaji in Tardeo.",
+    "why": "Tardeo's butter-drenched pav bhaji.",
     "evidence": [
       {
-        "id": "mumbai-sardar-pav-bhaji__pav-bhaji__editorial",
-        "type": "editorial",
-        "title": "FoOdLY editorial seed",
-        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "id": "ev-mum-20261205-16",
+        "type": "blog",
+        "url": "https://www.slurrp.com/article/best-pav-bhaji-places-in-mumbai-1636378798985",
+        "title": "Slurrp: Best Pav Bhaji Places in Mumbai",
+        "summary": "Per search summary: Sardar in Tardeo known for its butter-heavy pav bhaji. (Page-level attribution unconfirmed: the summary drew on several pages.)",
         "sentiment": "positive",
         "dishSpecific": true,
-        "local": true,
-        "editorialStrength": 5,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2021-01-01",
+        "verified": false
+      },
+      {
+        "id": "ev-mum-20261205-17",
+        "type": "blog",
+        "url": "https://theculturetrip.com/asia/india/articles/mumbais-favorite-food-tastiest-pav-bhaji-spots-in-the-city",
+        "title": "Culture Trip: Tastiest Pav Bhaji Spots in the City",
+        "summary": "Per search summary: Sardar Pav Bhaji named among Mumbai's tastiest spots. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
         "capturedOn": "2026-12-05",
         "verified": false
       }
@@ -524,18 +550,31 @@
     "dishId": "pani-puri",
     "cityId": "mumbai",
     "signatureItem": "Pani puri",
-    "why": "Bandra's long-running chaat counter.",
+    "why": "The Bandra name every list starts with.",
     "evidence": [
       {
-        "id": "mumbai-elco__pani-puri__editorial",
-        "type": "editorial",
-        "title": "FoOdLY editorial seed",
-        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "id": "ev-mum-20261205-9",
+        "type": "blog",
+        "url": "https://curlytales.com/iconic-pani-puri-joints-in-mumbai-you-have-to-try-at-least-once",
+        "title": "Curly Tales: Iconic Pani Puri Joints in Mumbai",
+        "summary": "Per search summary: Elco in Bandra named among Mumbai's iconic pani puri joints. (Page-level attribution unconfirmed: the summary drew on several pages.)",
         "sentiment": "positive",
         "dishSpecific": true,
-        "local": true,
-        "editorialStrength": 4,
+        "local": false,
         "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-mum-20261205-10",
+        "type": "blog",
+        "url": "https://www.slurrp.com/article/10-best-places-for-pani-puri-in-mumbai-1678672900401",
+        "title": "Slurrp: 10 Best Places for Pani Puri in Mumbai",
+        "summary": "Per search summary: Elco Pani Puri Centre listed among the best in the city. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2023-01-01",
         "verified": false
       }
     ],
@@ -547,18 +586,18 @@
     "restaurantId": "mumbai-bademiya",
     "dishId": "tandoori-chicken",
     "cityId": "mumbai",
-    "signatureItem": "Seekh kebab & chicken tikka",
-    "why": "Colaba's late-night kebab institution.",
+    "signatureItem": "Chicken tikka & seekh",
+    "why": "Colaba late-night grill; char and juiciness praised.",
     "evidence": [
       {
-        "id": "mumbai-bademiya__tandoori-chicken__editorial",
-        "type": "editorial",
-        "title": "FoOdLY editorial seed",
-        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "id": "ev-mum-20261205-46",
+        "type": "blog",
+        "url": "https://curlytales.com/best-tandoori-chicken-in-mumbai",
+        "title": "Curly Tales: Best Tandoori Chicken in Mumbai",
+        "summary": "Per search summary: Bademiya in Colaba praised for charred, juicy grilled chicken. (Page-level attribution unconfirmed: the summary drew on several pages.)",
         "sentiment": "positive",
         "dishSpecific": true,
-        "local": true,
-        "editorialStrength": 4,
+        "local": false,
         "capturedOn": "2026-12-05",
         "verified": false
       }
@@ -572,17 +611,17 @@
     "dishId": "biryani",
     "cityId": "mumbai",
     "signatureItem": "Mutton biryani",
-    "why": "Mughlai restaurant long associated with Mumbai biryani.",
+    "why": "Grant Road institution since 1973.",
     "evidence": [
       {
-        "id": "mumbai-delhi-darbar__biryani__editorial",
-        "type": "editorial",
-        "title": "FoOdLY editorial seed",
-        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "id": "ev-mum-20261205-68",
+        "type": "blog",
+        "url": "https://www.freepressjournal.in/mumbai/mumbai-guide-10-famous-biryani-places-that-you-must-explore-this-ramadan",
+        "title": "Free Press Journal: 10 Famous Biryani Places to Explore This Ramadan",
+        "summary": "Per search summary: Jaffer Bhai's Delhi Darbar (est. 1973) named among Mumbai's famous biryani places. (Page-level attribution unconfirmed: the summary drew on several pages.)",
         "sentiment": "positive",
         "dishSpecific": true,
-        "local": true,
-        "editorialStrength": 3,
+        "local": false,
         "capturedOn": "2026-12-05",
         "verified": false
       }
@@ -596,17 +635,17 @@
     "dishId": "biryani",
     "cityId": "mumbai",
     "signatureItem": "Berry pulao",
-    "why": "Parsi berry pulao at a heritage Irani café. Not biryani, but the debate is half the fun.",
+    "why": "Ballard Estate Parsi café.",
     "evidence": [
       {
-        "id": "mumbai-britannia__biryani__editorial",
-        "type": "editorial",
-        "title": "FoOdLY editorial seed",
-        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "id": "ev-mum-20261205-72",
+        "type": "blog",
+        "url": "https://www.freepressjournal.in/mumbai/mumbai-guide-10-famous-biryani-places-that-you-must-explore-this-ramadan",
+        "title": "Free Press Journal: 10 Famous Biryani Places to Explore This Ramadan",
+        "summary": "Per search summary: Britannia & Co. named in Mumbai biryani round-ups. (Page-level attribution unconfirmed: the summary drew on several pages.)",
         "sentiment": "positive",
         "dishSpecific": true,
-        "local": true,
-        "editorialStrength": 4,
+        "local": false,
         "capturedOn": "2026-12-05",
         "verified": false
       }
@@ -619,18 +658,30 @@
     "restaurantId": "mumbai-cafe-madras",
     "dishId": "south-indian",
     "cityId": "mumbai",
-    "signatureItem": "Dosa & filter coffee",
-    "why": "Matunga's classic South Indian café.",
+    "signatureItem": "Filter kaapi & dosas",
+    "why": "76-year-old Matunga café; reviews are mixed.",
     "evidence": [
       {
-        "id": "mumbai-cafe-madras__south-indian__editorial",
-        "type": "editorial",
-        "title": "FoOdLY editorial seed",
-        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "id": "ev-mum-20261205-90",
+        "type": "news",
+        "url": "https://theinfatuation.com/mumbai/reviews/cafe-madras",
+        "title": "The Infatuation: Café Madras review",
+        "summary": "Per search summary: International review of the Matunga café.",
         "sentiment": "positive",
         "dishSpecific": true,
-        "local": true,
-        "editorialStrength": 5,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-mum-20261205-91",
+        "type": "blog",
+        "url": "https://www.district.in/dining/mumbai/cafe-madras-matunga-east",
+        "title": "District: Café Madras, Matunga East",
+        "summary": "Per search summary: One reviewer calls the ghee podi idli awful.",
+        "sentiment": "negative",
+        "dishSpecific": true,
+        "local": false,
         "capturedOn": "2026-12-05",
         "verified": false
       }
@@ -643,18 +694,18 @@
     "restaurantId": "mumbai-ram-ashraya",
     "dishId": "south-indian",
     "cityId": "mumbai",
-    "signatureItem": "Idli & dosa",
-    "why": "Early-morning Matunga breakfast staple.",
+    "signatureItem": "Mysore sada dosa, medu vada, sheera",
+    "why": "Matunga breakfast institution; opens around 5am.",
     "evidence": [
       {
-        "id": "mumbai-ram-ashraya__south-indian__editorial",
-        "type": "editorial",
-        "title": "FoOdLY editorial seed",
-        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "id": "ev-mum-20261205-88",
+        "type": "blog",
+        "url": "https://homegrown.co.in/homegrown-explore/the-ultimate-matunga-food-guide-11-best-south-indian-restaurants-what-to-eat-at-each",
+        "title": "Homegrown: The Ultimate Matunga Food Guide",
+        "summary": "Per search summary: Ram Ashraya opens at 5am; known for sheera, medu vada and Mysore sada dosa. (Page-level attribution unconfirmed: the summary drew on several pages.)",
         "sentiment": "positive",
         "dishSpecific": true,
-        "local": true,
-        "editorialStrength": 4,
+        "local": false,
         "capturedOn": "2026-12-05",
         "verified": false
       }
@@ -668,17 +719,17 @@
     "dishId": "veg-thali",
     "cityId": "mumbai",
     "signatureItem": "Gujarati thali",
-    "why": "Kalbadevi's well-known Gujarati thali house.",
+    "why": "Kalbadevi dining hall with a long history.",
     "evidence": [
       {
-        "id": "mumbai-thaker__veg-thali__editorial",
-        "type": "editorial",
-        "title": "FoOdLY editorial seed",
-        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "id": "ev-mum-20261205-109",
+        "type": "blog",
+        "url": "https://homegrown.co.in/homegrown-explore/mumbais-16-most-delicious-gujarati-thalis-and-dishes",
+        "title": "Homegrown: Mumbai's 16 Most Delicious Gujarati Thalis",
+        "summary": "Per search summary: Shree Thaker Bhojanalay in Kalbadevi named for its historic Gujarati thali. (Page-level attribution unconfirmed: the summary drew on several pages.)",
         "sentiment": "positive",
         "dishSpecific": true,
-        "local": true,
-        "editorialStrength": 4,
+        "local": false,
         "capturedOn": "2026-12-05",
         "verified": false
       }
@@ -692,17 +743,29 @@
     "dishId": "seafood",
     "cityId": "mumbai",
     "signatureItem": "Butter garlic crab",
-    "why": "Kala Ghoda seafood name known for its crab.",
+    "why": "Kala Ghoda; the butter garlic crab is why it's in every guidebook.",
     "evidence": [
       {
-        "id": "mumbai-trishna__seafood__editorial",
-        "type": "editorial",
-        "title": "FoOdLY editorial seed",
-        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "id": "ev-mum-20261205-121",
+        "type": "news",
+        "url": "https://theworlds50best.com/discovery/Establishments/India/Mumbai/Trishna.html",
+        "title": "World's 50 Best Discovery: Trishna",
+        "summary": "Per search summary: Listed on 50 Best Discovery.",
         "sentiment": "positive",
         "dishSpecific": true,
-        "local": true,
-        "editorialStrength": 5,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-mum-20261205-122",
+        "type": "blog",
+        "url": "https://lbb.in/mumbai/seafood-restaurants-in-mumbai",
+        "title": "LBB Mumbai: Best Seafood Restaurants",
+        "summary": "Per search summary: Trishna's butter garlic crab is the reason it's in every guidebook; prawns koliwada and king crab also noted. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
         "capturedOn": "2026-12-05",
         "verified": false
       }
@@ -715,18 +778,18 @@
     "restaurantId": "mumbai-mahesh",
     "dishId": "seafood",
     "cityId": "mumbai",
-    "signatureItem": "Mangalorean seafood",
-    "why": "Fort's Mangalorean seafood classic.",
+    "signatureItem": "Crab ghee roast, fish tawa fry",
+    "why": "Mangalorean seafood; locals split between it and Gajalee.",
     "evidence": [
       {
-        "id": "mumbai-mahesh__seafood__editorial",
-        "type": "editorial",
-        "title": "FoOdLY editorial seed",
-        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "id": "ev-mum-20261205-125",
+        "type": "blog",
+        "url": "https://homegrown.co.in/homegrown-explore/bombays-14-best-seafood-meals-for-every-budget",
+        "title": "Homegrown: Mumbai's 14 Best Seafood Meals",
+        "summary": "Per search summary: Locals are split fairly evenly between Mahesh Lunch Home and Gajalee; crab ghee roast and fish tawa fry recommended. (Page-level attribution unconfirmed: the summary drew on several pages.)",
         "sentiment": "positive",
         "dishSpecific": true,
-        "local": true,
-        "editorialStrength": 4,
+        "local": false,
         "capturedOn": "2026-12-05",
         "verified": false
       }
@@ -739,18 +802,30 @@
     "restaurantId": "mumbai-gajalee",
     "dishId": "seafood",
     "cityId": "mumbai",
-    "signatureItem": "Malvani seafood",
-    "why": "Malvani seafood restaurant in Vile Parle.",
+    "signatureItem": "Tandoori crab",
+    "why": "Vile Parle flagship; tandoori crab is the signature.",
     "evidence": [
       {
-        "id": "mumbai-gajalee__seafood__editorial",
-        "type": "editorial",
-        "title": "FoOdLY editorial seed",
-        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "id": "ev-mum-20261205-123",
+        "type": "news",
+        "url": "https://www.theworlds50best.com/discovery/Establishments/India/Mumbai/Gajalee.html",
+        "title": "World's 50 Best Discovery: Gajalee",
+        "summary": "Per search summary: Listed on 50 Best Discovery.",
         "sentiment": "positive",
         "dishSpecific": true,
-        "local": true,
-        "editorialStrength": 4,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-mum-20261205-124",
+        "type": "blog",
+        "url": "https://www.district.in/blog/mumbai-seafood-restaurants",
+        "title": "District: Where to Eat Seafood in Mumbai",
+        "summary": "Per search summary: Gajalee known for tandoori crab, fried bombil, crab and prawn masala. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
         "capturedOn": "2026-12-05",
         "verified": false
       }
@@ -787,18 +862,18 @@
     "restaurantId": "mumbai-k-rustom",
     "dishId": "gelato",
     "cityId": "mumbai",
-    "signatureItem": "Ice-cream sandwich",
-    "why": "Churchgate's old ice-cream sandwich counter.",
+    "signatureItem": "Ice cream sandwich",
+    "why": "Churchgate institution; shaved ice cream, not gelato.",
     "evidence": [
       {
-        "id": "mumbai-k-rustom__gelato__editorial",
-        "type": "editorial",
-        "title": "FoOdLY editorial seed",
-        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "id": "ev-mum-20261205-156",
+        "type": "blog",
+        "url": "https://lbb.in/mumbai/best-iconic-ice-cream-parlours-in-mumbai",
+        "title": "LBB Mumbai: 11 Best Ice Cream Parlours Mumbaikars Swear By",
+        "summary": "Per search summary: K. Rustom's called a Mumbai institution; cream is set and shaved off an ice-cold roller. (Page-level attribution unconfirmed: the summary drew on several pages.)",
         "sentiment": "positive",
         "dishSpecific": true,
-        "local": true,
-        "editorialStrength": 4,
+        "local": false,
         "capturedOn": "2026-12-05",
         "verified": false
       }
@@ -893,6 +968,3183 @@
         "title": "Tripadvisor: Rane Bandhu Kanawal (all reviews)",
         "summary": "Per search summary: One reviewer reports a poor meal: the pomfret was not fresh and the dishes lacked salt. (Page-level attribution unconfirmed: the summary drew on several pages.)",
         "sentiment": "negative",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-oh-calcutta__bengali",
+    "restaurantId": "mumbai-oh-calcutta",
+    "dishId": "bengali",
+    "cityId": "mumbai",
+    "signatureItem": "Bhetki & prawn malaikari",
+    "why": "Mumbai's first dedicated Bengali restaurant (ex-Only Fish).",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-95",
+        "type": "blog",
+        "url": "https://www.timeout.com/mumbai/restaurants/best-bengali-food",
+        "title": "Time Out Mumbai: Best Bengali Food",
+        "summary": "Per search summary: Oh! Calcutta described as the first dedicated Bengali restaurant in Mumbai. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-mum-20261205-96",
+        "type": "blog",
+        "url": "https://www.freepressjournal.in/food/best-bengali-restaurants-to-visit-in-mumbai",
+        "title": "Free Press Journal: Best Bengali Restaurants in Mumbai",
+        "summary": "Per search summary: Oh! Calcutta won a Times Food Award in 2015. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-calcutta-club__bengali",
+    "restaurantId": "mumbai-calcutta-club",
+    "dishId": "bengali",
+    "cityId": "mumbai",
+    "signatureItem": "Bengali home-style meal",
+    "why": "Called the oldest of the lot.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-97",
+        "type": "blog",
+        "url": "https://curlytales.com/best-bengali-restaurants-in-mumbai",
+        "title": "Curly Tales: Best Bengali Restaurants in Mumbai",
+        "summary": "Per search summary: Calcutta Club (Bandra East / Jogeshwari) described as one of the oldest Bengali places. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-bijoli-grill__bengali",
+    "restaurantId": "mumbai-bijoli-grill",
+    "dishId": "bengali",
+    "cityId": "mumbai",
+    "signatureItem": "Bengali thali",
+    "why": "Powai; in a 2026 Durga Puja guide.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-98",
+        "type": "blog",
+        "url": "https://www.eazydiner.com/food-trends/durga-puja-2026-5-must-visit-bengali-restaurants-in-mumbai-for-family-meals",
+        "title": "EazyDiner: Durga Puja 2026, 5 Must-Visit Bengali Restaurants",
+        "summary": "Per search summary: Bijoli Grill named for Pujo meals. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2026-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-hanglas__bengali",
+    "restaurantId": "mumbai-hanglas",
+    "dishId": "bengali",
+    "cityId": "mumbai",
+    "signatureItem": "Daab chingri, smoked hilsa",
+    "why": "Bengali chain.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-99",
+        "type": "blog",
+        "url": "https://curlytales.com/best-bengali-restaurants-in-mumbai",
+        "title": "Curly Tales: Best Bengali Restaurants in Mumbai",
+        "summary": "Per search summary: Hangla's recommended for daab chingri and smoked hilsa. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-mustard__bengali",
+    "restaurantId": "mumbai-mustard",
+    "dishId": "bengali",
+    "cityId": "mumbai",
+    "signatureItem": "Bengali plates",
+    "why": "Worli; Bengali alongside French.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-100",
+        "type": "blog",
+        "url": "https://www.timeout.com/mumbai/restaurants/best-bengali-food",
+        "title": "Time Out Mumbai: Best Bengali Food",
+        "summary": "Per search summary: Mustard in Worli listed for Bengali food. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-persian-darbar__biryani",
+    "restaurantId": "mumbai-persian-darbar",
+    "dishId": "biryani",
+    "cityId": "mumbai",
+    "signatureItem": "Mutton biryani",
+    "why": "Running since 1976.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-69",
+        "type": "blog",
+        "url": "https://curlytales.com/must-try-biryani-places-mumbai",
+        "title": "Curly Tales: Must-Try Biryani Places in Mumbai",
+        "summary": "Per search summary: Persian Darbar, since 1976, listed for biryani. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-lucky__biryani",
+    "restaurantId": "mumbai-lucky",
+    "dishId": "biryani",
+    "cityId": "mumbai",
+    "signatureItem": "Arabi mutton biryani",
+    "why": "Bandra's old biryani house.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-70",
+        "type": "blog",
+        "url": "https://www.eazydiner.com/food-trends/best-biryani-places-in-mumbai",
+        "title": "EazyDiner: Best Biryani Places in Mumbai",
+        "summary": "Per search summary: Lucky Restaurant in Bandra listed, with an Arabi mutton biryani. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-noor-mohammadi__biryani",
+    "restaurantId": "mumbai-noor-mohammadi",
+    "dishId": "biryani",
+    "cityId": "mumbai",
+    "signatureItem": "White chicken biryani",
+    "why": "The nihari place also does a white chicken biryani.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-71",
+        "type": "blog",
+        "url": "https://zeezest.com/food/6-restaurants-that-serve-the-best-biryani-in-mumbai-2566",
+        "title": "Zee Zest: 6 Restaurants That Serve the Best Biryani in Mumbai",
+        "summary": "Per search summary: Noor Mohammadi's white chicken biryani recommended. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-cafe-noorani__biryani",
+    "restaurantId": "mumbai-cafe-noorani",
+    "dishId": "biryani",
+    "cityId": "mumbai",
+    "signatureItem": "Biryani",
+    "why": "Haji Ali.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-73",
+        "type": "blog",
+        "url": "https://curlytales.com/must-try-biryani-places-mumbai",
+        "title": "Curly Tales: Must-Try Biryani Places in Mumbai",
+        "summary": "Per search summary: Cafe Noorani listed for biryani. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-veronicas__burgers",
+    "restaurantId": "mumbai-veronicas",
+    "dishId": "burgers",
+    "cityId": "mumbai",
+    "signatureItem": "Smash burger",
+    "why": "The name that 'consistently comes up' for best burger in Mumbai.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-129",
+        "type": "blog",
+        "url": "https://oteats.outlooktraveller.com/features/craving-a-burger-these-are-the-best-ones-to-devour-in-mumbai",
+        "title": "Outlook Traveller: Craving a Burger? The Best Ones in Mumbai (Dec 2025)",
+        "summary": "Per search summary: If one place consistently comes up for the best burger in Mumbai, it's Veronica's.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2025-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-jimis__burgers",
+    "restaurantId": "mumbai-jimis",
+    "dishId": "burgers",
+    "cityId": "mumbai",
+    "signatureItem": "Smash burger",
+    "why": "Praised for smash patties and soft buns.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-130",
+        "type": "blog",
+        "url": "https://oteats.outlooktraveller.com/features/craving-a-burger-these-are-the-best-ones-to-devour-in-mumbai",
+        "title": "Outlook Traveller: Craving a Burger? The Best Ones in Mumbai (Dec 2025)",
+        "summary": "Per search summary: Jimis praised for smash-style patties and soft buns.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2025-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-woodside-inn__burgers",
+    "restaurantId": "mumbai-woodside-inn",
+    "dishId": "burgers",
+    "cityId": "mumbai",
+    "signatureItem": "Classic burger",
+    "why": "American comfort-food bar.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-131",
+        "type": "blog",
+        "url": "https://oteats.outlooktraveller.com/features/craving-a-burger-these-are-the-best-ones-to-devour-in-mumbai",
+        "title": "Outlook Traveller: Craving a Burger? The Best Ones in Mumbai (Dec 2025)",
+        "summary": "Per search summary: Woodside Inn recognised for American comfort food.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2025-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-hearsh-bakery__burgers",
+    "restaurantId": "mumbai-hearsh-bakery",
+    "dishId": "burgers",
+    "cityId": "mumbai",
+    "signatureItem": "Budget burgers",
+    "why": "Short, cheap menu; long-time cult favourite.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-132",
+        "type": "blog",
+        "url": "https://theculturetrip.com/asia/india/articles/the-best-burger-joints-in-mumbai",
+        "title": "Culture Trip: The Best Burger Joints in Mumbai",
+        "summary": "Per search summary: Hearsh Bakery called one of the most sought-after burger joints, with a short inexpensive menu.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-mad-about-burgers__burgers",
+    "restaurantId": "mumbai-mad-about-burgers",
+    "dishId": "burgers",
+    "cityId": "mumbai",
+    "signatureItem": "Build-your-own burger",
+    "why": "You pick the bun.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-133",
+        "type": "blog",
+        "url": "https://popxo.com/2019/08/best-restaurants-for-burgers-in-mumbai",
+        "title": "POPxo: Best Restaurants for Burgers in Mumbai (2019)",
+        "summary": "Per search summary: Mad About Burgers lets you choose your bun.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2019-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-khyber__butter-chicken",
+    "restaurantId": "mumbai-khyber",
+    "dishId": "butter-chicken",
+    "cityId": "mumbai",
+    "signatureItem": "Butter chicken",
+    "why": "A chef's pick for the city's best Punjabi comfort food.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-40",
+        "type": "blog",
+        "url": "https://www.timeout.com/mumbai/restaurants/chef-rijul-gulati-guide-to-punjabi-comfort-food-in-mumbai",
+        "title": "Time Out Mumbai: Chef Rijul Gulati's Guide to Punjabi Comfort Food",
+        "summary": "Per search summary: Chef Rijul Gulati names Khyber in Fort among the best for Punjabi comfort food, butter chicken included.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-goila__butter-chicken",
+    "restaurantId": "mumbai-goila",
+    "dishId": "butter-chicken",
+    "cityId": "mumbai",
+    "signatureItem": "Butter chicken",
+    "why": "Delivery-first brand built around one dish.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-41",
+        "type": "blog",
+        "url": "https://lbb.in/mumbai/butter-chicken-guide/",
+        "title": "LBB Mumbai: Butter Chicken Guide",
+        "summary": "Per search summary: Goila Butter Chicken recommended; several outlets across the city. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-shalimar__butter-chicken",
+    "restaurantId": "mumbai-shalimar",
+    "dishId": "butter-chicken",
+    "cityId": "mumbai",
+    "signatureItem": "Creamy butter chicken",
+    "why": "Bhendi Bazaar old-timer; rich and creamy.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-42",
+        "type": "blog",
+        "url": "https://curlytales.com/places-that-serve-best-butter-chicken-in-mumbai/",
+        "title": "Curly Tales: Places That Serve the Best Butter Chicken in Mumbai",
+        "summary": "Per search summary: Shalimar's butter chicken described as rich with cream. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-mini-punjab__butter-chicken",
+    "restaurantId": "mumbai-mini-punjab",
+    "dishId": "butter-chicken",
+    "cityId": "mumbai",
+    "signatureItem": "Butter chicken",
+    "why": "Powai Punjabi chain.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-43",
+        "type": "blog",
+        "url": "https://slurrp.com/article/north-indian-s-guide-to-the-best-butter-chicken-in-mumbai-5-places-to-try-1638791939720",
+        "title": "Slurrp: A North Indian's Guide to the Best Butter Chicken in Mumbai",
+        "summary": "Per search summary: Mini Punjab in Powai listed for butter chicken. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2021-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-gopals__butter-chicken",
+    "restaurantId": "mumbai-gopals",
+    "dishId": "butter-chicken",
+    "cityId": "mumbai",
+    "signatureItem": "Butter chicken",
+    "why": "Chembur since 1978; pitched as a hidden find.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-44",
+        "type": "blog",
+        "url": "https://theunstumbled.com/?p=36734",
+        "title": "The Unstumbled: butter chicken in Mumbai",
+        "summary": "Per search summary: Gopal's in Chembur, running since 1978, called a hidden gem for butter chicken. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-pritam-da-dhaba__butter-chicken",
+    "restaurantId": "mumbai-pritam-da-dhaba",
+    "dishId": "butter-chicken",
+    "cityId": "mumbai",
+    "signatureItem": "Butter chicken",
+    "why": "Dadar East dhaba.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-45",
+        "type": "blog",
+        "url": "https://curlytales.com/places-that-serve-best-butter-chicken-in-mumbai/",
+        "title": "Curly Tales: Places That Serve the Best Butter Chicken in Mumbai",
+        "summary": "Per search summary: Pritam Da Dhaba in Dadar East listed for butter chicken. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-yazdani__cakes-desserts",
+    "restaurantId": "mumbai-yazdani",
+    "dishId": "cakes-desserts",
+    "cityId": "mumbai",
+    "signatureItem": "Mawa cake",
+    "why": "Fort Irani bakery; the mawa cake is the icon.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-147",
+        "type": "blog",
+        "url": "https://www.eazydiner.com/food-trends/mumbais-sweet-spots-6-famous-bakeries-in-mumbai-you-cant-miss",
+        "title": "EazyDiner: 6 Famous Bakeries in Mumbai",
+        "summary": "Per search summary: Yazdani's mawa cake is the most iconic thing on its menu. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-sassanian__cakes-desserts",
+    "restaurantId": "mumbai-sassanian",
+    "dishId": "cakes-desserts",
+    "cityId": "mumbai",
+    "signatureItem": "Mawa cake, brun pav",
+    "why": "Established 1913; one of Mumbai's oldest.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-148",
+        "type": "blog",
+        "url": "https://magicpin.in/blog/unveiling-delightful-journey-exploring-mumbais-top-5-iconic-bakeries-irresistible-treats",
+        "title": "magicpin: Mumbai's Top 5 Iconic Bakeries",
+        "summary": "Per search summary: Sassanian Boulangerie, est. 1913, famous for mawa cake and brun pav. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-kyani__cakes-desserts",
+    "restaurantId": "mumbai-kyani",
+    "dishId": "cakes-desserts",
+    "cityId": "mumbai",
+    "signatureItem": "Bakes & biscuits",
+    "why": "Irani café from 1904.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-149",
+        "type": "blog",
+        "url": "https://magicpin.in/blog/unveiling-delightful-journey-exploring-mumbais-top-5-iconic-bakeries-irresistible-treats",
+        "title": "magicpin: Mumbai's Top 5 Iconic Bakeries",
+        "summary": "Per search summary: Kyani & Co., from 1904, one of the oldest Irani cafés; baked biscuits, cakes and snacks. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-theobroma__cakes-desserts",
+    "restaurantId": "mumbai-theobroma",
+    "dishId": "cakes-desserts",
+    "cityId": "mumbai",
+    "signatureItem": "Brownies & cakes",
+    "why": "Opened 2004; now a Mumbai icon.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-150",
+        "type": "blog",
+        "url": "https://magicpin.in/blog/unveiling-delightful-journey-exploring-mumbais-top-5-iconic-bakeries-irresistible-treats",
+        "title": "magicpin: Mumbai's Top 5 Iconic Bakeries",
+        "summary": "Per search summary: Theobroma, opened 2004, has become an iconic Mumbai bakery. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-cafe-andora__cakes-desserts",
+    "restaurantId": "mumbai-cafe-andora",
+    "dishId": "cakes-desserts",
+    "cityId": "mumbai",
+    "signatureItem": "Lemon tart, walnut brownie",
+    "why": "Old-school Bandra bakery.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-151",
+        "type": "blog",
+        "url": "https://lbb.in/mumbai/best-bakeries-bandra",
+        "title": "LBB Mumbai: 16 Bakeries in Bandra",
+        "summary": "Per search summary: Café Andora, an old-school Bandra bakery, known for lemon tarts and walnut brownies. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-goriawallas__cakes-desserts",
+    "restaurantId": "mumbai-goriawallas",
+    "dishId": "cakes-desserts",
+    "cityId": "mumbai",
+    "signatureItem": "Celebration cakes",
+    "why": "30-year regulars, but recent reviewers see a decline.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-152",
+        "type": "blog",
+        "url": "https://wanderlog.com/place/details/9576601/goriawallas-cake-shop",
+        "title": "Wanderlog: Goriawalla's Cake Shop (reviews)",
+        "summary": "Per search summary: Customers returning for 30+ years; some reviewers say quality has dropped.",
+        "sentiment": "mixed",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-purepur-kolhapur__chicken-thali",
+    "restaurantId": "mumbai-purepur-kolhapur",
+    "dishId": "chicken-thali",
+    "cityId": "mumbai",
+    "signatureItem": "Chicken Dhangari thali",
+    "why": "Dadar Kolhapuri thali specialist.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-51",
+        "type": "news",
+        "url": "https://www.lonelyplanet.com/pois/1553919",
+        "title": "Lonely Planet: Purepur Kolhapur",
+        "summary": "Per search summary: Described as a Kolhapuri thali specialist in Dadar.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-mum-20261205-52",
+        "type": "blog",
+        "url": "https://homegrown.co.in/homegrown-explore/where-to-get-8-of-mumbais-most-satisfying-chicken-mutton-thalis",
+        "title": "Homegrown: 8 of Mumbai's Most Satisfying Chicken & Mutton Thalis",
+        "summary": "Per search summary: Purepur Kolhapur's Chicken Dhangari thali recommended. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-chaitanya__chicken-thali",
+    "restaurantId": "mumbai-chaitanya",
+    "dishId": "chicken-thali",
+    "cityId": "mumbai",
+    "signatureItem": "Malvani chicken thali",
+    "why": "Dadar Malvani house with an international review.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-53",
+        "type": "news",
+        "url": "https://theinfatuation.com/mumbai/reviews/chaitanya",
+        "title": "The Infatuation: Chaitanya review",
+        "summary": "Per search summary: The Infatuation reviews Chaitanya in Dadar for Malvani food.",
+        "sentiment": "positive",
+        "dishSpecific": false,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-satkar-goregaon__chicken-thali",
+    "restaurantId": "mumbai-satkar-goregaon",
+    "dishId": "chicken-thali",
+    "cityId": "mumbai",
+    "signatureItem": "Kombdi vade / chicken thali",
+    "why": "Goregaon East Malvani thali house, called the 'gold standard'.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-54",
+        "type": "blog",
+        "url": "https://www.district.in/dining/mumbai/satkar-rice-plate-house-goregaon-east",
+        "title": "District: Satkar Rice Plate House, Goregaon East",
+        "summary": "Per search summary: Called the gold standard for Malvani thali, with kombdi vada and fish, prawn and egg thalis.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-maasoli__chicken-thali",
+    "restaurantId": "mumbai-maasoli",
+    "dishId": "chicken-thali",
+    "cityId": "mumbai",
+    "signatureItem": "Malvani chicken thali",
+    "why": "Byculla Malvani restaurant.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-55",
+        "type": "blog",
+        "url": "https://lbb.in/mumbai/maharashtrian-thali-mumbai",
+        "title": "LBB Mumbai: Maharashtrian Thali in Mumbai",
+        "summary": "Per search summary: Maasoli in Byculla listed for Malvani thalis. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-jps-lunch-home__chicken-thali",
+    "restaurantId": "mumbai-jps-lunch-home",
+    "dishId": "chicken-thali",
+    "cityId": "mumbai",
+    "signatureItem": "Chicken fry thali",
+    "why": "Known for chicken fry.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-56",
+        "type": "blog",
+        "url": "https://www.district.in/blog/maharashtrian-thalis-in-mumbai",
+        "title": "District: Maharashtrian Thalis in Mumbai",
+        "summary": "Per search summary: JP's Lunch Home recommended for its chicken fry. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-chawlas__chole-bhature",
+    "restaurantId": "mumbai-chawlas",
+    "dishId": "chole-bhature",
+    "cityId": "mumbai",
+    "signatureItem": "Chole bhature",
+    "why": "Sion Koliwada dhaba; ranked first in one round-up.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-22",
+        "type": "blog",
+        "url": "https://curlytales.com/best-chole-bhature-in-mumbai",
+        "title": "Curly Tales: Best Chole Bhature in Mumbai",
+        "summary": "Per search summary: Chawla's in Sion Koliwada ranked first for chole bhature. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-manjeet-puri-chole__chole-bhature",
+    "restaurantId": "mumbai-manjeet-puri-chole",
+    "dishId": "chole-bhature",
+    "cityId": "mumbai",
+    "signatureItem": "Puri chole (Sunday breakfast)",
+    "why": "Sion Koliwada stall with a whole article to itself.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-23",
+        "type": "blog",
+        "url": "https://curlytales.com/manjeet-puri-chole-in-sion-koliwada-is-the-best-joint-for-sunday-breakfast/",
+        "title": "Curly Tales: Manjeet Puri Chole in Sion Koliwada Is the Best Joint for Sunday Breakfast",
+        "summary": "Per search summary: A dedicated piece calls Manjeet Puri Chole the best joint for a Sunday breakfast.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-gulatis__chole-bhature",
+    "restaurantId": "mumbai-gulatis",
+    "dishId": "chole-bhature",
+    "cityId": "mumbai",
+    "signatureItem": "Chole bhature",
+    "why": "Andheri East; has its own LBB page.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-24",
+        "type": "blog",
+        "url": "https://lbb.in/mumbai/gulatis-andheri-east",
+        "title": "LBB Mumbai: Gulati's, Andheri East",
+        "summary": "Per search summary: Dedicated LBB page on Gulati's for Delhi-style chole bhature.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-dilli-se__chole-bhature",
+    "restaurantId": "mumbai-dilli-se",
+    "dishId": "chole-bhature",
+    "cityId": "mumbai",
+    "signatureItem": "Chole bhature",
+    "why": "Chembur; tagged as a celebrity favourite.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-25",
+        "type": "blog",
+        "url": "https://www.freepressjournal.in/ampstories/photo-gallery/7-best-dilli-jaise-chole-bhature-joints-in-mumbai",
+        "title": "Free Press Journal: 7 Best Dilli-Jaise Chole Bhature Joints in Mumbai",
+        "summary": "Per search summary: Dilli Se in Chembur listed among Delhi-style chole bhature spots. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-punjab-da-chulha__chole-bhature",
+    "restaurantId": "mumbai-punjab-da-chulha",
+    "dishId": "chole-bhature",
+    "cityId": "mumbai",
+    "signatureItem": "Chole bhature",
+    "why": "Sion West Punjabi spot in a 2025 round-up.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-26",
+        "type": "blog",
+        "url": "https://theunstumbled.com/?p=25303",
+        "title": "The Unstumbled: chole bhature in Mumbai (2025)",
+        "summary": "Per search summary: Punjab Da Chulha in Sion West recommended for chole bhature. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2025-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-cream-centre__chole-bhature",
+    "restaurantId": "mumbai-cream-centre",
+    "dishId": "chole-bhature",
+    "cityId": "mumbai",
+    "signatureItem": "Chhole bhature",
+    "why": "Chowpatty classic; one list quotes about ₹70 a bhatura.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-27",
+        "type": "blog",
+        "url": "https://curlytales.com/best-chole-bhature-in-mumbai",
+        "title": "Curly Tales: Best Chole Bhature in Mumbai",
+        "summary": "Per search summary: Cream Centre at Chowpatty listed for chole bhature, about ₹70 per bhatura. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-malvani-fat-fish__fish-thali",
+    "restaurantId": "mumbai-malvani-fat-fish",
+    "dishId": "fish-thali",
+    "cityId": "mumbai",
+    "signatureItem": "Surmai thali",
+    "why": "Prabhadevi; reviewers praise the kingfish.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-114",
+        "type": "blog",
+        "url": "https://www.district.in/dining/mumbai/malvani-fat-fish-prabhadevi",
+        "title": "District: Malvani Fat Fish, Prabhadevi",
+        "summary": "Per search summary: A reviewer calls the surmai perfectly cooked, tender and full of Malvani spice.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-satkar-goregaon__fish-thali",
+    "restaurantId": "mumbai-satkar-goregaon",
+    "dishId": "fish-thali",
+    "cityId": "mumbai",
+    "signatureItem": "Fish & prawn thali",
+    "why": "Goregaon East; the 'gold standard' for Malvani thali.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-115",
+        "type": "blog",
+        "url": "https://www.district.in/dining/mumbai/satkar-rice-plate-house-goregaon-east",
+        "title": "District: Satkar Rice Plate House, Goregaon East",
+        "summary": "Per search summary: Called the gold standard for Malvani thali; one reviewer says nowhere in Mumbai, or even Malvan, matches it.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-malvan-kutta__fish-thali",
+    "restaurantId": "mumbai-malvan-kutta",
+    "dishId": "fish-thali",
+    "cityId": "mumbai",
+    "signatureItem": "Bombil thali",
+    "why": "A food writer's favourite; rava-coated bombil with coconut gravy.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-116",
+        "type": "blog",
+        "url": "https://www.pastemagazine.com/food/seafood/9-seafood-dishes-to-try-in-mumbai/",
+        "title": "Paste: Seafood Dishes to Savor in Mumbai",
+        "summary": "Per search summary: A writer's favourite seafood spot; recommends the bombil thali with semolina-coated fish and coconut gravy. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-jai-hind-lunch-home__fish-thali",
+    "restaurantId": "mumbai-jai-hind-lunch-home",
+    "dishId": "fish-thali",
+    "cityId": "mumbai",
+    "signatureItem": "Fish thali / prawn thali",
+    "why": "Bandra; eat with neer dosa.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-117",
+        "type": "blog",
+        "url": "https://homegrown.co.in/homegrown-explore/18-delicious-fish-thalis-in-mumbai-for-every-seafood-lover",
+        "title": "Homegrown: 17 Delicious Fish Thalis in Mumbai",
+        "summary": "Per search summary: Jai Hind Lunch Home's fish and prawn thalis are favourites; get neer dosa. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-hotel-satkar-matunga__fish-thali",
+    "restaurantId": "mumbai-hotel-satkar-matunga",
+    "dishId": "fish-thali",
+    "cityId": "mumbai",
+    "signatureItem": "Surmai thali & bombil fry",
+    "why": "Matunga West.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-118",
+        "type": "blog",
+        "url": "https://homegrown.co.in/homegrown-explore/18-delicious-fish-thalis-in-mumbai-for-every-seafood-lover",
+        "title": "Homegrown: 17 Delicious Fish Thalis in Mumbai",
+        "summary": "Per search summary: Hotel Satkar, Matunga West: bombil fry and surmai thali are crowd pleasers. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-gomantak__fish-thali",
+    "restaurantId": "mumbai-gomantak",
+    "dishId": "fish-thali",
+    "cityId": "mumbai",
+    "signatureItem": "Bombil fry thali",
+    "why": "Dadar; famed for bombil, but one diner was disappointed.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-119",
+        "type": "blog",
+        "url": "https://migrationology.com/bombay-duck-gomantak-restaurant-mumbai/",
+        "title": "Migrationology: Bombay Duck at Gomantak",
+        "summary": "Per search summary: Food blog on eating bombil (Bombay duck) at Gomantak.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-mum-20261205-120",
+        "type": "blog",
+        "url": "https://www.district.in/dining/mumbai/gomantak-dadar-west",
+        "title": "District: Gomantak, Dadar West",
+        "summary": "Per search summary: One diner found the fish fry poor and preferred Jai Hind at a similar price.",
+        "sentiment": "negative",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-coppetto__gelato",
+    "restaurantId": "mumbai-coppetto",
+    "dishId": "gelato",
+    "cityId": "mumbai",
+    "signatureItem": "Sicilian pistachio, dark chocolate",
+    "why": "Hailed as the city's best gelato.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-153",
+        "type": "blog",
+        "url": "https://lbb.in/mumbai/best-gelato-mumbai",
+        "title": "LBB Mumbai: 10 Gelato Spots in Mumbai",
+        "summary": "Per search summary: Coppetto hailed as the best gelato place in the city. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-mum-20261205-154",
+        "type": "blog",
+        "url": "https://www.district.in/dining/mumbai/coppetto-artisan-gelato-1-juhu",
+        "title": "District: Coppetto Artisan Gelato, Juhu",
+        "summary": "Per search summary: Standout flavours: dark chocolate, Sicilian pistachio, tiramisu, Ferrero Rocher.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-felici__gelato",
+    "restaurantId": "mumbai-felici",
+    "dishId": "gelato",
+    "cityId": "mumbai",
+    "signatureItem": "Gelato",
+    "why": "Bandra West; 'best gelato I've had in Mumbai'.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-155",
+        "type": "blog",
+        "url": "https://www.eazydiner.com/mumbai/felici-gelato-bandra-west-western-suburbs-709770/reviews",
+        "title": "EazyDiner: Felici Gelato (reviews)",
+        "summary": "Per search summary: A visitor calls it the best gelato they've had in Mumbai.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-scoop__gelato",
+    "restaurantId": "mumbai-scoop",
+    "dishId": "gelato",
+    "cityId": "mumbai",
+    "signatureItem": "Gelato (eggless, gelatin-free)",
+    "why": "Called one of the best; 100% vegetarian.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-157",
+        "type": "blog",
+        "url": "https://lbb.in/mumbai/best-gelato-mumbai",
+        "title": "LBB Mumbai: 10 Gelato Spots in Mumbai",
+        "summary": "Per search summary: Scoop Gelateria called one of the best; 100% vegetarian and gelatin-free. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-gelato-bar__gelato",
+    "restaurantId": "mumbai-gelato-bar",
+    "dishId": "gelato",
+    "cityId": "mumbai",
+    "signatureItem": "Gelato, sundaes, ice-cream sandwiches",
+    "why": "New Pali Hill gelateria.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-158",
+        "type": "blog",
+        "url": "https://elle.in/new-gelato-bar-mumbai-rachi-gupta/",
+        "title": "Elle India: New Gelato Bar in Mumbai",
+        "summary": "Per search summary: The Gelato Bar in Pali Hill offers exclusive flavours, sundaes and ice-cream sandwiches.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-jain-sabkuchh__jain-food",
+    "restaurantId": "mumbai-jain-sabkuchh",
+    "dishId": "jain-food",
+    "cityId": "mumbai",
+    "signatureItem": "All-Jain menu",
+    "why": "Malad West food plaza; about ₹600 for two.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-101",
+        "type": "blog",
+        "url": "https://curlytales.com/hit-up-these-restaurants-in-mumbai-for-amazing-jain-food-list",
+        "title": "Curly Tales: Restaurants in Mumbai for Amazing Jain Food",
+        "summary": "Per search summary: Jain Sabkuchh Food Plaza near Inorbit, Malad; about ₹600 for two. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-mum-20261205-102",
+        "type": "blog",
+        "url": "https://www.localsamosa.com/food-and-drinks/jain-restaurants-across-major-cities-in-india-8943162",
+        "title": "Local Samosa: Jain Restaurants Across Major Cities in India",
+        "summary": "Per search summary: Jain Sabkuchh named among Jain restaurants in Indian cities. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-samrat__jain-food",
+    "restaurantId": "mumbai-samrat",
+    "dishId": "jain-food",
+    "cityId": "mumbai",
+    "signatureItem": "Gujarati thali (Jain on request)",
+    "why": "Churchgate Gujarati thali house.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-103",
+        "type": "blog",
+        "url": "https://curlytales.com/5-restaurants-mumbai-serve-excellent-jain-cuisine",
+        "title": "Curly Tales: 5 Restaurants in Mumbai That Serve Excellent Jain Cuisine",
+        "summary": "Per search summary: Samrat in Churchgate listed for Jain-friendly Gujarati thali. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-big-binge-co__jain-food",
+    "restaurantId": "mumbai-big-binge-co",
+    "dishId": "jain-food",
+    "cityId": "mumbai",
+    "signatureItem": "Jain fast food",
+    "why": "Has a dedicated write-up for its Jain food.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-104",
+        "type": "blog",
+        "url": "https://curlytales.com/big-binge-co-is-the-place-for-amazing-jain-food-in-mumbai",
+        "title": "Curly Tales: Big Binge Co Is the Place for Amazing Jain Food",
+        "summary": "Per search summary: Dedicated piece on Big Binge Co's Jain menu.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-agarwal-fast-food__jain-food",
+    "restaurantId": "mumbai-agarwal-fast-food",
+    "dishId": "jain-food",
+    "cityId": "mumbai",
+    "signatureItem": "Jain snacks",
+    "why": "Kalbadevi.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-105",
+        "type": "blog",
+        "url": "https://www.freepressjournal.in/ampstories/mumbai/mumbai-guide-check-out-7-authentic-jain-eateries-city-has-to-offer",
+        "title": "Free Press Journal: 7 Authentic Jain Eateries in Mumbai",
+        "summary": "Per search summary: Agarwal Fast Food in Kalbadevi listed for Jain food. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-relish__jain-food",
+    "restaurantId": "mumbai-relish",
+    "dishId": "jain-food",
+    "cityId": "mumbai",
+    "signatureItem": "Jain idli & dosa",
+    "why": "Churchgate.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-106",
+        "type": "blog",
+        "url": "https://curlytales.com/5-restaurants-mumbai-serve-excellent-jain-cuisine",
+        "title": "Curly Tales: 5 Restaurants in Mumbai That Serve Excellent Jain Cuisine",
+        "summary": "Per search summary: Relish in Churchgate does Jain idli and dosa. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-kepchaki__momos",
+    "restaurantId": "mumbai-kepchaki",
+    "dishId": "momos",
+    "cityId": "mumbai",
+    "signatureItem": "Pork, mushroom-cheese and prawn momos",
+    "why": "Bandra Himalayan kitchen; pork momos keep coming up.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-34",
+        "type": "blog",
+        "url": "https://homegrown.co.in/homegrown-explore/dig-into-mumbais-5-best-momos-for-the-perfect-monsoon-snack",
+        "title": "Homegrown: Mumbai's 5 Best Momos",
+        "summary": "Per search summary: Kepchaki recommended for pork, mushroom-cheese and prawn momos. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-mum-20261205-35",
+        "type": "blog",
+        "url": "https://lbb.in/mumbai/best-momos-mumbai",
+        "title": "LBB Mumbai: Best Momos in Mumbai",
+        "summary": "Per search summary: Kepchaki named among Mumbai's best momo spots. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-bhukkha-sher__momos",
+    "restaurantId": "mumbai-bhukkha-sher",
+    "dishId": "momos",
+    "cityId": "mumbai",
+    "signatureItem": "Tandoori momos",
+    "why": "Versova stall known for tandoori momos.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-36",
+        "type": "blog",
+        "url": "https://curlytales.com/best-momo-places-in-mumbai-to-satisfy-your-momo-cravings",
+        "title": "Curly Tales: Best Momo Places in Mumbai",
+        "summary": "Per search summary: Bhukkha Sher in Versova known for tandoori momos. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-devs-momo-cart__momos",
+    "restaurantId": "mumbai-devs-momo-cart",
+    "dishId": "momos",
+    "cityId": "mumbai",
+    "signatureItem": "Steamed momos (8 for ₹80)",
+    "why": "Worli cart; cheap and quick.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-37",
+        "type": "blog",
+        "url": "https://www.district.in/blog/momo-spots-mumbai",
+        "title": "District: Momo Spots in Mumbai",
+        "summary": "Per search summary: Dev's Momo Cart in Worli: 8 momos for ₹80. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-dumpling-khang__momos",
+    "restaurantId": "mumbai-dumpling-khang",
+    "dishId": "momos",
+    "cityId": "mumbai",
+    "signatureItem": "Momos",
+    "why": "Sion and Santacruz East.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-38",
+        "type": "blog",
+        "url": "https://eazydiner.com/food-trends/momo-madness-the-best-momos-in-mumbai",
+        "title": "EazyDiner: Momo Madness, the Best Momos in Mumbai",
+        "summary": "Per search summary: Dumpling Khang listed among Mumbai's best momos. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-suraj-lama__momos",
+    "restaurantId": "mumbai-suraj-lama",
+    "dishId": "momos",
+    "cityId": "mumbai",
+    "signatureItem": "Momos",
+    "why": "Momo vendor named in round-ups.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-39",
+        "type": "blog",
+        "url": "https://lbb.in/mumbai/best-momos-mumbai",
+        "title": "LBB Mumbai: Best Momos in Mumbai",
+        "summary": "Per search summary: Suraj Lama named for momos. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-noor-mohammadi__mutton-specialties",
+    "restaurantId": "mumbai-noor-mohammadi",
+    "dishId": "mutton-specialties",
+    "cityId": "mumbai",
+    "signatureItem": "Nalli nihari",
+    "why": "Bhendi Bazaar, serving nalli nihari since the 1920s.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-63",
+        "type": "news",
+        "url": "https://www.freepressjournal.in/lifestyle/noor-mohammadi-a-meaty-paradise-where-sanju-baba-meets-nihari",
+        "title": "Free Press Journal: Noor Mohammadi, a Meaty Paradise",
+        "summary": "Per search summary: Dedicated piece on Noor Mohammadi and its nihari; dates the restaurant to the 1920s.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-mum-20261205-64",
+        "type": "blog",
+        "url": "https://curlytales.com/best-nihari-places-in-mumbai-for-the-ultimate-meat-lovers",
+        "title": "Curly Tales: Best Nihari Places in Mumbai",
+        "summary": "Per search summary: Noor Mohammadi listed for nalli nihari. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-surti-12-handi__mutton-specialties",
+    "restaurantId": "mumbai-surti-12-handi",
+    "dishId": "mutton-specialties",
+    "cityId": "mumbai",
+    "signatureItem": "12 Handi (slow-cooked mutton pots)",
+    "why": "Bhendi Bazaar since 1938.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-65",
+        "type": "blog",
+        "url": "https://www.localsamosa.com/2022/04/28/bhendi-bazaar-food-trail-relish-on-lip-smacking-non-veg-and-heavenly-desserts-at-mumbais-iconic-bhendi-bazaar",
+        "title": "Local Samosa: Bhendi Bazaar Food Trail (2022)",
+        "summary": "Per search summary: Surti 12 Handi, running since 1938, on a Bhendi Bazaar food trail. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2022-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-shalimar__mutton-specialties",
+    "restaurantId": "mumbai-shalimar",
+    "dishId": "mutton-specialties",
+    "cityId": "mumbai",
+    "signatureItem": "Nalli nihari",
+    "why": "A 2016 food blog rated its nalli nihari 4.5/5.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-66",
+        "type": "blog",
+        "url": "https://yummraj.com/2016/11/04/shalimar-vazir-building-shalimar-corner-bhendi-bazaar-sandhurst-road-mohammad-ali-road-mumbai",
+        "title": "Yummraj: Shalimar, Bhendi Bazaar (2016)",
+        "summary": "Per search summary: Food blog rates Shalimar's nalli nihari 4.5 out of 5.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2016-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-flavor-cottage__mutton-specialties",
+    "restaurantId": "mumbai-flavor-cottage",
+    "dishId": "mutton-specialties",
+    "cityId": "mumbai",
+    "signatureItem": "Nihari",
+    "why": "Mohammed Ali Road.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-67",
+        "type": "blog",
+        "url": "https://www.district.in/dining/mumbai/flavor-cottage-mohammad-ali-road",
+        "title": "District: Flavor Cottage, Mohammad Ali Road",
+        "summary": "Per search summary: Flavor Cottage recommended for nihari.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-purepur-kolhapur__mutton-thali",
+    "restaurantId": "mumbai-purepur-kolhapur",
+    "dishId": "mutton-thali",
+    "cityId": "mumbai",
+    "signatureItem": "Mutton thali (masala, kheema, pulav)",
+    "why": "Kolhapuri mutton thali with masala, kheema and pulav.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-57",
+        "type": "blog",
+        "url": "https://homegrown.co.in/homegrown-explore/where-to-get-8-of-mumbais-most-satisfying-chicken-mutton-thalis",
+        "title": "Homegrown: 8 of Mumbai's Most Satisfying Chicken & Mutton Thalis",
+        "summary": "Per search summary: Purepur Kolhapur's mutton thali comes with mutton masala, kheema and pulav. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-benzys__mutton-thali",
+    "restaurantId": "mumbai-benzys",
+    "dishId": "mutton-thali",
+    "cityId": "mumbai",
+    "signatureItem": "Kerala mutton thali",
+    "why": "Marol; one list quotes about ₹380.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-58",
+        "type": "blog",
+        "url": "https://homegrown.co.in/homegrown-explore/where-to-get-8-of-mumbais-most-satisfying-chicken-mutton-thalis",
+        "title": "Homegrown: 8 of Mumbai's Most Satisfying Chicken & Mutton Thalis",
+        "summary": "Per search summary: Benzy's in Marol serves a Kerala-style mutton thali at about ₹380. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-kshirsagar__mutton-thali",
+    "restaurantId": "mumbai-kshirsagar",
+    "dishId": "mutton-thali",
+    "cityId": "mumbai",
+    "signatureItem": "Malvani mutton thali",
+    "why": "Parel.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-59",
+        "type": "blog",
+        "url": "https://homegrown.co.in/homegrown-explore/where-to-get-8-of-mumbais-most-satisfying-chicken-mutton-thalis",
+        "title": "Homegrown: 8 of Mumbai's Most Satisfying Chicken & Mutton Thalis",
+        "summary": "Per search summary: Hotel Kshirsagar in Parel recommended for Malvani mutton. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-sadichha__mutton-thali",
+    "restaurantId": "mumbai-sadichha",
+    "dishId": "mutton-thali",
+    "cityId": "mumbai",
+    "signatureItem": "Malvani mutton thali",
+    "why": "Bandra East.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-60",
+        "type": "blog",
+        "url": "https://homegrown.co.in/homegrown-explore/where-to-get-8-of-mumbais-most-satisfying-chicken-mutton-thalis",
+        "title": "Homegrown: 8 of Mumbai's Most Satisfying Chicken & Mutton Thalis",
+        "summary": "Per search summary: Sadichha in Bandra East recommended for Malvani mutton. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-satkar-goregaon__mutton-thali",
+    "restaurantId": "mumbai-satkar-goregaon",
+    "dishId": "mutton-thali",
+    "cityId": "mumbai",
+    "signatureItem": "Malvani mutton thali",
+    "why": "Goregaon East; about 50 years of Malvani cooking.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-61",
+        "type": "blog",
+        "url": "https://www.republicworld.com/lifestyle/food5-best-restaurants-in-mumbai-for-chicken-and-mutton-thali",
+        "title": "Republic World: 5 Best Restaurants in Mumbai for Chicken and Mutton Thali (2020)",
+        "summary": "Per search summary: Satkar in Goregaon East, around 50 years old, listed for Malvani thalis. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2020-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-namaskar__mutton-thali",
+    "restaurantId": "mumbai-namaskar",
+    "dishId": "mutton-thali",
+    "cityId": "mumbai",
+    "signatureItem": "Mutton thali",
+    "why": "Borivali.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-62",
+        "type": "blog",
+        "url": "https://www.republicworld.com/lifestyle/food5-best-restaurants-in-mumbai-for-chicken-and-mutton-thali",
+        "title": "Republic World: 5 Best Restaurants in Mumbai for Chicken and Mutton Thali (2020)",
+        "summary": "Per search summary: Namaskar in Borivali listed for mutton thali. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2020-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-khyber__north-indian-meal",
+    "restaurantId": "mumbai-khyber",
+    "dishId": "north-indian-meal",
+    "cityId": "mumbai",
+    "signatureItem": "Dal, kebabs & curries",
+    "why": "Named the city's best North Indian restaurant by a chef.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-80",
+        "type": "blog",
+        "url": "https://www.timeout.com/mumbai/restaurants/chef-rijul-gulati-guide-to-punjabi-comfort-food-in-mumbai",
+        "title": "Time Out Mumbai: Chef Rijul Gulati's Guide to Punjabi Comfort Food",
+        "summary": "Per search summary: Khyber called the best North Indian restaurant in the city.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-dum-pukht__north-indian-meal",
+    "restaurantId": "mumbai-dum-pukht",
+    "dishId": "north-indian-meal",
+    "cityId": "mumbai",
+    "signatureItem": "Dal makhani",
+    "why": "ITC Maratha's Awadhi room; a 'killer' dal at about ₹720.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-81",
+        "type": "blog",
+        "url": "https://www.timeout.com/mumbai/restaurants/chef-rijul-gulati-guide-to-punjabi-comfort-food-in-mumbai",
+        "title": "Time Out Mumbai: Chef Rijul Gulati's Guide to Punjabi Comfort Food",
+        "summary": "Per search summary: Dum Pukht's dal makhani (about ₹720) called a killer dal.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-great-punjab__north-indian-meal",
+    "restaurantId": "mumbai-great-punjab",
+    "dishId": "north-indian-meal",
+    "cityId": "mumbai",
+    "signatureItem": "Dal makhani",
+    "why": "Bandra; serving Punjabi food for 30+ years.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-82",
+        "type": "news",
+        "url": "https://www.freepressjournal.in/amp/lifestyle/the-great-punjab-bandra-mumbai-has-been-serving-authentic-punjabi-food-for-more-than-three-decades",
+        "title": "Free Press Journal: The Great Punjab, Bandra",
+        "summary": "Per search summary: Dedicated piece: serving Punjabi food for more than three decades.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-mum-20261205-83",
+        "type": "blog",
+        "url": "https://wanderlog.com/place/details/1550140/the-great-punjab-restaurant",
+        "title": "Wanderlog: The Great Punjab (reviews)",
+        "summary": "Per search summary: Reviewers praise the dal makhani.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-lotus-cafe__north-indian-meal",
+    "restaurantId": "mumbai-lotus-cafe",
+    "dishId": "north-indian-meal",
+    "cityId": "mumbai",
+    "signatureItem": "24-hour dal makhani",
+    "why": "JW Marriott Juhu's coffee shop, known for slow-cooked dal.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-84",
+        "type": "blog",
+        "url": "https://curlytales.com/best-dal-makhani-places-in-mumbai",
+        "title": "Curly Tales: Best Dal Makhani Places in Mumbai",
+        "summary": "Per search summary: Lotus Cafe at JW Marriott Juhu listed for its 24-hour dal makhani. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-pritam-da-dhaba__north-indian-meal",
+    "restaurantId": "mumbai-pritam-da-dhaba",
+    "dishId": "north-indian-meal",
+    "cityId": "mumbai",
+    "signatureItem": "Dal makhani & Punjabi spread",
+    "why": "Dadar East dhaba, on two dal lists.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-85",
+        "type": "blog",
+        "url": "https://curlytales.com/best-dal-makhani-places-in-mumbai",
+        "title": "Curly Tales: Best Dal Makhani Places in Mumbai",
+        "summary": "Per search summary: Pritam's Dhaba listed for dal makhani. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-mum-20261205-86",
+        "type": "blog",
+        "url": "https://www.eazydiner.com/food-trends/punjabi-restaurants-in-mumbai-where-the-city-goes-for-dal-makhani-butter-chicken-sarson-da-saag-and-dhaba-style-feasts",
+        "title": "EazyDiner: Punjabi Restaurants in Mumbai (2026)",
+        "summary": "Per search summary: Pritam's named in a 2026 guide to Punjabi restaurants. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2026-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-mini-punjab__north-indian-meal",
+    "restaurantId": "mumbai-mini-punjab",
+    "dishId": "north-indian-meal",
+    "cityId": "mumbai",
+    "signatureItem": "Punjabi thali & dal",
+    "why": "In a 2026 Punjabi guide.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-87",
+        "type": "blog",
+        "url": "https://www.eazydiner.com/food-trends/punjabi-restaurants-in-mumbai-where-the-city-goes-for-dal-makhani-butter-chicken-sarson-da-saag-and-dhaba-style-feasts",
+        "title": "EazyDiner: Punjabi Restaurants in Mumbai (2026)",
+        "summary": "Per search summary: Mini Punjab named in a 2026 guide to Punjabi restaurants. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2026-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-monsoon-chaat__pani-puri",
+    "restaurantId": "mumbai-monsoon-chaat",
+    "dishId": "pani-puri",
+    "cityId": "mumbai",
+    "signatureItem": "Spicy pani puri",
+    "why": "Lokhandwala stall known for its spicy pani; draws crowds.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-11",
+        "type": "blog",
+        "url": "https://lbb.in/mumbai/where-to-go-for-a-plate-of-best-panipuri-in-mumbai/",
+        "title": "LBB Mumbai: Where to Go for the Best Panipuri",
+        "summary": "Per search summary: Monsoon Chaat Corner in Lokhandwala known for its spicy water and crowds. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-soam__pani-puri",
+    "restaurantId": "mumbai-soam",
+    "dishId": "pani-puri",
+    "cityId": "mumbai",
+    "signatureItem": "Pani puri",
+    "why": "Babulnath veg restaurant; the pani is described as spicy, herby and tangy.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-12",
+        "type": "blog",
+        "url": "https://www.slurrp.com/article/10-best-places-for-pani-puri-in-mumbai-1678672900401",
+        "title": "Slurrp: 10 Best Places for Pani Puri in Mumbai",
+        "summary": "Per search summary: Soam's pani puri water described as spicy, herbaceous and tangy. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2023-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-kailash-parbat__pani-puri",
+    "restaurantId": "mumbai-kailash-parbat",
+    "dishId": "pani-puri",
+    "cityId": "mumbai",
+    "signatureItem": "Pani puri",
+    "why": "Colaba chaat house; pricier, but quality is the pitch.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-13",
+        "type": "blog",
+        "url": "https://www.missmalini.com/2018/04/14/9-places-in-mumbai-whose-pani-puri-will-make-you-keep-coming-back-for-more",
+        "title": "MissMalini: 9 Places in Mumbai Whose Pani Puri Will Keep You Coming Back",
+        "summary": "Per search summary: Kailash Parbat in Colaba: pricier than a street stall, but praised for quality. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2018-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-jai-jhulelal-pani-puri__pani-puri",
+    "restaurantId": "mumbai-jai-jhulelal-pani-puri",
+    "dishId": "pani-puri",
+    "cityId": "mumbai",
+    "signatureItem": "Pani puri",
+    "why": "Mulund stall with its own reviews page.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-14",
+        "type": "blog",
+        "url": "https://wanderlog.com/place/details/1469064/jai-jhulelal-pani-puri",
+        "title": "Wanderlog: Jai Jhulelal Pani Puri (reviews)",
+        "summary": "Per search summary: Jai Jhulelal in Mulund appears in pani puri recommendations; has a reviews page.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-guru-kripa__pani-puri",
+    "restaurantId": "mumbai-guru-kripa",
+    "dishId": "pani-puri",
+    "cityId": "mumbai",
+    "signatureItem": "Pani puri & chaat",
+    "why": "Sion chaat name.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-15",
+        "type": "blog",
+        "url": "https://curlytales.com/iconic-pani-puri-joints-in-mumbai-you-have-to-try-at-least-once",
+        "title": "Curly Tales: Iconic Pani Puri Joints in Mumbai",
+        "summary": "Per search summary: Guru Kripa in Sion named for pani puri. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-romanos__pasta",
+    "restaurantId": "mumbai-romanos",
+    "dishId": "pasta",
+    "cityId": "mumbai",
+    "signatureItem": "Penne paprika, spaghetti Bolognese",
+    "why": "JW Marriott Sahar; in a 2026 guide.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-140",
+        "type": "blog",
+        "url": "https://www.eazydiner.com/food-trends/best-italian-restaurants-in-mumbai-where-to-eat-pasta-pizza-and-more-2026-guide",
+        "title": "EazyDiner: Best Italian Restaurants in Mumbai (2026 guide)",
+        "summary": "Per search summary: Romano's named in the 2026 guide. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2026-01-01",
+        "verified": false
+      },
+      {
+        "id": "ev-mum-20261205-141",
+        "type": "blog",
+        "url": "https://www.eazydiner.com/food-trends/the-best-pasta-in-mumbai-and-where-to-eat-it",
+        "title": "EazyDiner: The Best Pasta in Mumbai",
+        "summary": "Per search summary: Penne Paprika and Spaghetti Bolognese among the best pasta in Mumbai. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-gustoso__pasta",
+    "restaurantId": "mumbai-gustoso",
+    "dishId": "pasta",
+    "cityId": "mumbai",
+    "signatureItem": "Scialatielli pescatora",
+    "why": "Prawns, clams and calamari in white wine and cherry tomato.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-142",
+        "type": "blog",
+        "url": "https://www.eazydiner.com/food-trends/best-italian-restaurants-in-mumbai-where-to-eat-pasta-pizza-and-more-2026-guide",
+        "title": "EazyDiner: Best Italian Restaurants in Mumbai (2026 guide)",
+        "summary": "Per search summary: Gustoso's signature scialatielli with king prawns, clams and calamari. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2026-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-botticino__pasta",
+    "restaurantId": "mumbai-botticino",
+    "dishId": "pasta",
+    "cityId": "mumbai",
+    "signatureItem": "Pasta",
+    "why": "Trident BKC; called one of the most pasta-focused rooms.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-143",
+        "type": "blog",
+        "url": "https://www.eazydiner.com/food-trends/best-italian-restaurants-in-mumbai-where-to-eat-pasta-pizza-and-more-2026-guide",
+        "title": "EazyDiner: Best Italian Restaurants in Mumbai (2026 guide)",
+        "summary": "Per search summary: Botticino named among the most pasta-focused restaurants on the list.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2026-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-mia-cucina__pasta",
+    "restaurantId": "mumbai-mia-cucina",
+    "dishId": "pasta",
+    "cityId": "mumbai",
+    "signatureItem": "Pasta",
+    "why": "Powai stand-alone that has kept quality and regulars.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-144",
+        "type": "blog",
+        "url": "https://www.tripoto.com/maharashtra/trips/8-insanely-great-pasta-places-in-mumbai-that-will-make-you-forget-other-cuisines-5c403e1c343c4",
+        "title": "Tripoto: 8 Insanely Great Pasta Places in Mumbai",
+        "summary": "Per search summary: Mia Cucina has kept its quality and loyal customers. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-celini__pasta",
+    "restaurantId": "mumbai-celini",
+    "dishId": "pasta",
+    "cityId": "mumbai",
+    "signatureItem": "Pasta",
+    "why": "Grand Hyatt; 'hands down one of the best Italian restaurants'.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-145",
+        "type": "blog",
+        "url": "https://www.tripoto.com/maharashtra/trips/8-insanely-great-pasta-places-in-mumbai-that-will-make-you-forget-other-cuisines-5c403e1c343c4",
+        "title": "Tripoto: 8 Insanely Great Pasta Places in Mumbai",
+        "summary": "Per search summary: Celini called hands down one of the best Italian restaurants in the city. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-salt-water-cafe__pasta",
+    "restaurantId": "mumbai-salt-water-cafe",
+    "dishId": "pasta",
+    "cityId": "mumbai",
+    "signatureItem": "Spaghetti",
+    "why": "Bandra; spaghetti reported as a local best-seller.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-146",
+        "type": "blog",
+        "url": "https://www.tripoto.com/maharashtra/trips/8-insanely-great-pasta-places-in-mumbai-that-will-make-you-forget-other-cuisines-5c403e1c343c4",
+        "title": "Tripoto: 8 Insanely Great Pasta Places in Mumbai",
+        "summary": "Per search summary: Salt Water Café's spaghetti called its best-selling pasta in Bandra West. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-amar-juice__pav-bhaji",
+    "restaurantId": "mumbai-amar-juice",
+    "dishId": "pav-bhaji",
+    "cityId": "mumbai",
+    "signatureItem": "Black masala pav bhaji",
+    "why": "Vile Parle juice centre famous for pav bhaji, including a black masala version.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-18",
+        "type": "blog",
+        "url": "https://www.thebetterindia.com/339929/mumbai-best-pav-bhaji-places-to-eat-restaurants-amar-juice-centre-sukh-sagar-sadguru-achija/",
+        "title": "The Better India: 8 Legendary Pav Bhaji Places in Mumbai",
+        "summary": "Per search summary: Amar Juice Centre named among Mumbai's legendary pav bhaji spots.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-sukh-sagar__pav-bhaji",
+    "restaurantId": "mumbai-sukh-sagar",
+    "dishId": "pav-bhaji",
+    "cityId": "mumbai",
+    "signatureItem": "Pav bhaji",
+    "why": "Chowpatty name on the 'legendary' list.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-19",
+        "type": "blog",
+        "url": "https://www.thebetterindia.com/339929/mumbai-best-pav-bhaji-places-to-eat-restaurants-amar-juice-centre-sukh-sagar-sadguru-achija/",
+        "title": "The Better India: 8 Legendary Pav Bhaji Places in Mumbai",
+        "summary": "Per search summary: Sukh Sagar named among Mumbai's legendary pav bhaji spots.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-sadguru-pav-bhaji__pav-bhaji",
+    "restaurantId": "mumbai-sadguru-pav-bhaji",
+    "dishId": "pav-bhaji",
+    "cityId": "mumbai",
+    "signatureItem": "Pav bhaji",
+    "why": "Chembur, opposite the station.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-20",
+        "type": "blog",
+        "url": "https://www.thebetterindia.com/339929/mumbai-best-pav-bhaji-places-to-eat-restaurants-amar-juice-centre-sukh-sagar-sadguru-achija/",
+        "title": "The Better India: 8 Legendary Pav Bhaji Places in Mumbai",
+        "summary": "Per search summary: Sadguru in Chembur named among Mumbai's legendary pav bhaji spots.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-gypsy-corner__pav-bhaji",
+    "restaurantId": "mumbai-gypsy-corner",
+    "dishId": "pav-bhaji",
+    "cityId": "mumbai",
+    "signatureItem": "Pav bhaji",
+    "why": "Shivaji Park favourite.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-21",
+        "type": "blog",
+        "url": "https://lbb.in/mumbai/best-pav-bhajis-in-mumbai",
+        "title": "LBB Mumbai: Best Pav Bhajis in Mumbai",
+        "summary": "Per search summary: Gypsy Corner near Shivaji Park listed for pav bhaji. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-gustoso__pizza",
+    "restaurantId": "mumbai-gustoso",
+    "dishId": "pizza",
+    "cityId": "mumbai",
+    "signatureItem": "Diavola / pesto pizza",
+    "why": "24–36-hour dough, wood-fired; the most praised, though one diner hated the Margherita.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-134",
+        "type": "blog",
+        "url": "https://oteats.outlooktraveller.com/reviews/gustoso-impresses-with-wood-fire-oven-pizzas-that-nonnas-would-approve-of",
+        "title": "Outlook Traveller: Gustoso Impresses With Wood-Fire Oven Pizzas",
+        "summary": "Per search summary: Slow 24–36-hour fermentation gives a charred, pillowy crust.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-mum-20261205-135",
+        "type": "blog",
+        "url": "https://lbb.in/mumbai/the-best-neapolitan-pizza-baby-6db445",
+        "title": "LBB Mumbai: The Best Neapolitan Pizza",
+        "summary": "Per search summary: One diner called the popular Margherita a massive flop and the prices high; a pesto pizza did well. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "mixed",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-vincenzo-capuano__pizza",
+    "restaurantId": "mumbai-vincenzo-capuano",
+    "dishId": "pizza",
+    "cityId": "mumbai",
+    "signatureItem": "Neapolitan pizza",
+    "why": "Run by a third-generation Neapolitan pizzaiolo.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-136",
+        "type": "blog",
+        "url": "https://www.timeout.com/mumbai/restaurants/vincenzo-capuano",
+        "title": "Time Out Mumbai: Vincenzo Capuano",
+        "summary": "Per search summary: Third-generation pizzaiolo and contemporary-pizza world champion; expectations run high.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-cincin__pizza",
+    "restaurantId": "mumbai-cincin",
+    "dishId": "pizza",
+    "cityId": "mumbai",
+    "signatureItem": "Wood-fired pizza",
+    "why": "BKC; thin crust with a light char.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-137",
+        "type": "blog",
+        "url": "https://curlytales.com/web-stories/6-best-neapolitan-pizzas-in-mumbai-curly-tales",
+        "title": "Curly Tales: 6 Best Neapolitan Pizzas in Mumbai",
+        "summary": "Per search summary: CinCin's wood-fired pies have a thin crust with a slight char. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-pizzaneo__pizza",
+    "restaurantId": "mumbai-pizzaneo",
+    "dishId": "pizza",
+    "cityId": "mumbai",
+    "signatureItem": "Burrata pizza",
+    "why": "Kandivali East; Neapolitan on a street-food budget.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-138",
+        "type": "blog",
+        "url": "https://curlytales.com/india/food/neopolitan-pizza-on-mumbai-roads-pizzaneo-serves-burrata-bliss-with-street-food-vibes-in-kandivali/",
+        "title": "Curly Tales: PizzaNeo Serves Burrata Bliss in Kandivali",
+        "summary": "Per search summary: Neapolitan pizza from a wood-fired oven, street-food style.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-pizza-by-the-bay__pizza",
+    "restaurantId": "mumbai-pizza-by-the-bay",
+    "dishId": "pizza",
+    "cityId": "mumbai",
+    "signatureItem": "Pesto e Pollo, Margherita",
+    "why": "Marine Drive.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-139",
+        "type": "blog",
+        "url": "https://homegrown.co.in/homegrown-explore/the-8-best-places-to-get-artisanal-pizzas-in-mumbai",
+        "title": "Homegrown: The 8 Best Places for Artisanal Pizza in Mumbai",
+        "summary": "Per search summary: Pizza By The Bay's Pesto e Pollo and Margherita recommended as genuine Neapolitan.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-jai-hind-lunch-home__seafood",
+    "restaurantId": "mumbai-jai-hind-lunch-home",
+    "dishId": "seafood",
+    "cityId": "mumbai",
+    "signatureItem": "Fish thali & takeaway",
+    "why": "No-frills Bandra seafood since 1978.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-126",
+        "type": "blog",
+        "url": "https://lbb.in/mumbai/seafood-restaurants-in-mumbai",
+        "title": "LBB Mumbai: Best Seafood Restaurants",
+        "summary": "Per search summary: Jai Hind Lunch Home called a hole-in-the-wall and the best takeaway; affordable seafood since 1978. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-highway-gomantak__seafood",
+    "restaurantId": "mumbai-highway-gomantak",
+    "dishId": "seafood",
+    "cityId": "mumbai",
+    "signatureItem": "Stuffed pomfret",
+    "why": "Gandhi Nagar Goan spot, 20+ years running.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-127",
+        "type": "blog",
+        "url": "https://lbb.in/mumbai/seafood-restaurants-in-mumbai",
+        "title": "LBB Mumbai: Best Seafood Restaurants",
+        "summary": "Per search summary: Highway Gomantak praised for authentic Goan seafood; 'the nicest stuffed pomfret we've had in a long time'. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-bastian__seafood",
+    "restaurantId": "mumbai-bastian",
+    "dishId": "seafood",
+    "cityId": "mumbai",
+    "signatureItem": "Baby lobster tail",
+    "why": "Upscale Linking Road seafood; ~₹2,500 for two.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-128",
+        "type": "blog",
+        "url": "https://homegrown.co.in/homegrown-explore/bombays-14-best-seafood-meals-for-every-budget",
+        "title": "Homegrown: Mumbai's 14 Best Seafood Meals",
+        "summary": "Per search summary: Bastian on Linking Road popular with seafood fans; baby lobster tail; around ₹2,500 for two. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-kings-shawarma__shawarma",
+    "restaurantId": "mumbai-kings-shawarma",
+    "dishId": "shawarma",
+    "cityId": "mumbai",
+    "signatureItem": "Chicken shawarma",
+    "why": "Called the oldest shawarma name in the city.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-28",
+        "type": "blog",
+        "url": "https://www.slurrp.com/article/8-best-places-to-have-shawarma-in-mumbai-1673001993443",
+        "title": "Slurrp: 8 Best Places to Have Shawarma in Mumbai",
+        "summary": "Per search summary: King's Shawarma described as one of the oldest shawarma spots in Mumbai. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2023-01-01",
+        "verified": false
+      },
+      {
+        "id": "ev-mum-20261205-29",
+        "type": "blog",
+        "url": "https://wanderlog.com/place/details/4075711/kings-shawarma",
+        "title": "Wanderlog: King's Shawarma (reviews)",
+        "summary": "Per search summary: Reviews page for King's Shawarma.",
+        "sentiment": "positive",
+        "dishSpecific": false,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-carters-blue__shawarma",
+    "restaurantId": "mumbai-carters-blue",
+    "dishId": "shawarma",
+    "cityId": "mumbai",
+    "signatureItem": "Dajjaj shawarma",
+    "why": "Bandra stall known for the Dajjaj.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-30",
+        "type": "blog",
+        "url": "https://lbb.in/mumbai/best-shawarmas-mumbai",
+        "title": "LBB Mumbai: Best Shawarmas in Mumbai",
+        "summary": "Per search summary: Carter's Blue in Bandra recommended for its Dajjaj shawarma. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-yalla-yalla__shawarma",
+    "restaurantId": "mumbai-yalla-yalla",
+    "dishId": "shawarma",
+    "cityId": "mumbai",
+    "signatureItem": "Shawarma",
+    "why": "Andheri West; four outlets.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-31",
+        "type": "blog",
+        "url": "https://www.eazydiner.com/food-trends/top-7-shawarma-spots-in-mumbai-to-gorge-on-this-popular-middle-eastern-street-food",
+        "title": "EazyDiner: Top 7 Shawarma Spots in Mumbai",
+        "summary": "Per search summary: Yalla Yalla, Andheri West, with four outlets, listed for shawarma. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-shawarma-factory__shawarma",
+    "restaurantId": "mumbai-shawarma-factory",
+    "dishId": "shawarma",
+    "cityId": "mumbai",
+    "signatureItem": "Shawarma",
+    "why": "Andheri shawarma specialist.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-32",
+        "type": "blog",
+        "url": "https://curlytales.com/foodies-must-visit-these-5-best-shawarma-places-in-mumbai",
+        "title": "Curly Tales: 5 Best Shawarma Places in Mumbai",
+        "summary": "Per search summary: Shawarma Factory in Andheri listed among the best five. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-arbab__shawarma",
+    "restaurantId": "mumbai-arbab",
+    "dishId": "shawarma",
+    "cityId": "mumbai",
+    "signatureItem": "Shawarma",
+    "why": "Linking Road stall.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-33",
+        "type": "blog",
+        "url": "https://www.slurrp.com/article/8-best-places-to-have-shawarma-in-mumbai-1673001993443",
+        "title": "Slurrp: 8 Best Places to Have Shawarma in Mumbai",
+        "summary": "Per search summary: Arbab on Linking Road listed for shawarma. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2023-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-ayyappan-idli__south-indian",
+    "restaurantId": "mumbai-ayyappan-idli",
+    "dishId": "south-indian",
+    "cityId": "mumbai",
+    "signatureItem": "Butter podi idli, thatte idli",
+    "why": "Matunga stall; sambar called the best in the area.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-89",
+        "type": "blog",
+        "url": "https://homegrown.co.in/homegrown-explore/the-ultimate-matunga-food-guide-11-best-south-indian-restaurants-what-to-eat-at-each",
+        "title": "Homegrown: The Ultimate Matunga Food Guide",
+        "summary": "Per search summary: Ayyappan Idli Stall known for butter podi idli and thatte idli; sambar called Matunga's best. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-arya-bhavan__south-indian",
+    "restaurantId": "mumbai-arya-bhavan",
+    "dishId": "south-indian",
+    "cityId": "mumbai",
+    "signatureItem": "Molagapodi idli, rava garlic masala dosa",
+    "why": "Matunga Udupi.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-92",
+        "type": "blog",
+        "url": "https://theculturetrip.com/asia/india/articles/the-6-best-south-indian-eateries-of-matunga",
+        "title": "Culture Trip: The 6 Best South Indian Eateries of Matunga",
+        "summary": "Per search summary: Arya Bhavan recommended for molagapodi idli and rava garlic masala dosa. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-manis-lunch-home__south-indian",
+    "restaurantId": "mumbai-manis-lunch-home",
+    "dishId": "south-indian",
+    "cityId": "mumbai",
+    "signatureItem": "Onion rava masala dosa",
+    "why": "Matunga since 1937.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-93",
+        "type": "blog",
+        "url": "https://www.district.in/dining/mumbai/manis-lunch-home-since-1937-matunga-east",
+        "title": "District: Mani's Lunch Home (since 1937)",
+        "summary": "Per search summary: Onion rava masala dosa recommended.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-thambbi__south-indian",
+    "restaurantId": "mumbai-thambbi",
+    "dishId": "south-indian",
+    "cityId": "mumbai",
+    "signatureItem": "Dosas & idlis",
+    "why": "Matunga East.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-94",
+        "type": "blog",
+        "url": "https://www.district.in/dining/mumbai/thambbi-matunga-east",
+        "title": "District: Thambbi, Matunga East",
+        "summary": "Per search summary: A reviewer calls it the best place for South Indian.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-chaap-ki-chhap__soya-chaap",
+    "restaurantId": "mumbai-chaap-ki-chhap",
+    "dishId": "soya-chaap",
+    "cityId": "mumbai",
+    "signatureItem": "Afghani & mango achaari chaap",
+    "why": "Called the best mock-meat spot; yoghurt marinades.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-74",
+        "type": "blog",
+        "url": "https://happycow.net/reviews/chaap-ki-chhap-mumbai-102549",
+        "title": "HappyCow: Chaap Ki Chhap (reviews)",
+        "summary": "Per search summary: Reviewers call it the best mock-meat spot; Afghani and mango achaari chaap with yoghurt marinade.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-seven-spices__soya-chaap",
+    "restaurantId": "mumbai-seven-spices",
+    "dishId": "soya-chaap",
+    "cityId": "mumbai",
+    "signatureItem": "Tandoori chaap",
+    "why": "Ghatkopar East counter; no seating.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-75",
+        "type": "blog",
+        "url": "https://www.district.in/dining/mumbai/seven-spices-ghatkopar-east",
+        "title": "District: Seven Spices, Ghatkopar East",
+        "summary": "Per search summary: Tandoori chaap called one of the best; no seating.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-sadak-chaap__soya-chaap",
+    "restaurantId": "mumbai-sadak-chaap",
+    "dishId": "soya-chaap",
+    "cityId": "mumbai",
+    "signatureItem": "Tandoori chaap",
+    "why": "Chaap chain with ~10 outlets.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-76",
+        "type": "blog",
+        "url": "https://spinach.guide/venues/sadak-chaap-chowpatty-179593/",
+        "title": "Spinach Guide: Sadak Chaap, Chowpatty",
+        "summary": "Per search summary: Chowpatty outlet listed on a vegetarian guide.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-mum-20261205-77",
+        "type": "blog",
+        "url": "https://www.eazydiner.com/mumbai/sadak-chaap-powai-central-mumbai-687438/reviews",
+        "title": "EazyDiner: Sadak Chaap Powai (reviews)",
+        "summary": "Per search summary: Powai outlet reviews.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-singh-grill-chaap__soya-chaap",
+    "restaurantId": "mumbai-singh-grill-chaap",
+    "dishId": "soya-chaap",
+    "cityId": "mumbai",
+    "signatureItem": "Chaap",
+    "why": "Chembur; 'best for chaap lovers' per one reviewer.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-78",
+        "type": "blog",
+        "url": "https://www.district.in/dining/mumbai/singh-grill-chaap-1-chembur",
+        "title": "District: Singh Grill Chaap, Chembur",
+        "summary": "Per search summary: A reviewer calls it the best for chaap lovers.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-ulta-tawa__soya-chaap",
+    "restaurantId": "mumbai-ulta-tawa",
+    "dishId": "soya-chaap",
+    "cityId": "mumbai",
+    "signatureItem": "Soya chaap masala",
+    "why": "Versova.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-79",
+        "type": "blog",
+        "url": "https://travenix.com/?p=8742",
+        "title": "Travenix: soya chaap in Mumbai",
+        "summary": "Per search summary: Ulta Tawa in Versova recommended for soya chaap masala. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-sarvi__tandoori-chicken",
+    "restaurantId": "mumbai-sarvi",
+    "dishId": "tandoori-chicken",
+    "cityId": "mumbai",
+    "signatureItem": "Chicken seekh",
+    "why": "Old kebab house near Mohammed Ali Road.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-47",
+        "type": "blog",
+        "url": "https://homegrown.co.in/homegrown-explore/mumbais-18-yummiest-kebab-spots-what-to-get-at-each",
+        "title": "Homegrown: Mumbai's 18 Yummiest Kebab Spots",
+        "summary": "Per search summary: Sarvi recommended for its chicken seekh kebab. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-jai-jawan__tandoori-chicken",
+    "restaurantId": "mumbai-jai-jawan",
+    "dishId": "tandoori-chicken",
+    "cityId": "mumbai",
+    "signatureItem": "Tandoori chicken",
+    "why": "Bandra grill stall.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-48",
+        "type": "blog",
+        "url": "https://curlytales.com/best-tandoori-chicken-in-mumbai",
+        "title": "Curly Tales: Best Tandoori Chicken in Mumbai",
+        "summary": "Per search summary: Jai Jawan in Bandra listed for tandoori chicken. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-singh-saab__tandoori-chicken",
+    "restaurantId": "mumbai-singh-saab",
+    "dishId": "tandoori-chicken",
+    "cityId": "mumbai",
+    "signatureItem": "Tandoori chicken",
+    "why": "Chembur.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-49",
+        "type": "blog",
+        "url": "https://www.freepressjournal.in/food/tame-your-hunger-with-best-tandoori-food-in-mumbai",
+        "title": "Free Press Journal: Best Tandoori Food in Mumbai",
+        "summary": "Per search summary: Singh Saab in Chembur listed for tandoori dishes. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-farid-seekh__tandoori-chicken",
+    "restaurantId": "mumbai-farid-seekh",
+    "dishId": "tandoori-chicken",
+    "cityId": "mumbai",
+    "signatureItem": "Seekh kebab",
+    "why": "Jogeshwari kebab stall.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-50",
+        "type": "blog",
+        "url": "https://homegrown.co.in/homegrown-explore/mumbais-18-yummiest-kebab-spots-what-to-get-at-each",
+        "title": "Homegrown: Mumbai's 18 Yummiest Kebab Spots",
+        "summary": "Per search summary: Farid Seekh Kebab in Jogeshwari listed. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": false,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-aaram-vada-pav__vada-pav",
+    "restaurantId": "mumbai-aaram-vada-pav",
+    "dishId": "vada-pav",
+    "cityId": "mumbai",
+    "signatureItem": "Vada pav",
+    "why": "Opposite CSMT, serving for 70+ years.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-3",
+        "type": "blog",
+        "url": "https://www.freepressjournal.in/food/famous-vada-pav-places-in-mumbai",
+        "title": "Free Press Journal: Famous Vada Pav Places in Mumbai",
+        "summary": "Per search summary: Aaram Vada Pav, opposite CSMT, has been serving for more than 70 years. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-mum-20261205-4",
+        "type": "blog",
+        "url": "https://homegrown.co.in/homegrown-explore/monsoon-eats-10-mumbai-vada-pav-stalls-you-should-put-on-your-bucket-list",
+        "title": "Homegrown: 10 Mumbai Vada Pav Stalls for Your Bucket List",
+        "summary": "Per search summary: Aaram named on a bucket list of Mumbai vada pav stalls. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-anand-vada-pav__vada-pav",
+    "restaurantId": "mumbai-anand-vada-pav",
+    "dishId": "vada-pav",
+    "cityId": "mumbai",
+    "signatureItem": "Butter-grilled vada pav",
+    "why": "Vile Parle stall near Mithibai College, known for a butter-grilled vada pav.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-5",
+        "type": "blog",
+        "url": "https://www.eazydiner.com/food-trends/a-foodies-guide-to-the-best-vada-pav-serving-places-in-mumbai",
+        "title": "EazyDiner: A Foodie's Guide to the Best Vada Pav in Mumbai",
+        "summary": "Per search summary: Anand Vada Pav in Vile Parle called a legend for its butter-grilled vada pav. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-graduate-vada-pav__vada-pav",
+    "restaurantId": "mumbai-graduate-vada-pav",
+    "dishId": "vada-pav",
+    "cityId": "mumbai",
+    "signatureItem": "Vada pav",
+    "why": "Byculla stall that draws crowds.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-6",
+        "type": "blog",
+        "url": "https://zeezest.com/food/11-top-vada-pav-stalls-in-mumbai-that-are-a-haven-for-street-food-lovers-2264",
+        "title": "Zee Zest: 11 Top Vada Pav Stalls in Mumbai",
+        "summary": "Per search summary: Graduate Vada Pav in Byculla draws crowds. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-gajanan-vada-pav__vada-pav",
+    "restaurantId": "mumbai-gajanan-vada-pav",
+    "dishId": "vada-pav",
+    "cityId": "mumbai",
+    "signatureItem": "Vada pav + lassi",
+    "why": "Malad stall; the lassi gets a mention too.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-7",
+        "type": "blog",
+        "url": "https://homegrown.co.in/homegrown-explore/monsoon-eats-10-mumbai-vada-pav-stalls-you-should-put-on-your-bucket-list",
+        "title": "Homegrown: 10 Mumbai Vada Pav Stalls for Your Bucket List",
+        "summary": "Per search summary: Gajanan Vada Pav in Malad listed; lassi also recommended. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-parleshwar-vada-pav__vada-pav",
+    "restaurantId": "mumbai-parleshwar-vada-pav",
+    "dishId": "vada-pav",
+    "cityId": "mumbai",
+    "signatureItem": "15+ vada pav variants (Jain available)",
+    "why": "Vile Parle East stall with more than 15 recipes, including Jain.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-8",
+        "type": "blog",
+        "url": "https://zeezest.com/food/11-top-vada-pav-stalls-in-mumbai-that-are-a-haven-for-street-food-lovers-2264",
+        "title": "Zee Zest: 11 Top Vada Pav Stalls in Mumbai",
+        "summary": "Per search summary: Parleshwar Vada Pav in Vile Parle East offers 15+ vada pav recipes, Jain included. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-golden-star-thali__veg-thali",
+    "restaurantId": "mumbai-golden-star-thali",
+    "dishId": "veg-thali",
+    "cityId": "mumbai",
+    "signatureItem": "Unlimited Gujarati/Rajasthani thali",
+    "why": "Opera House; 25–30 items a day.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-107",
+        "type": "blog",
+        "url": "https://homegrown.co.in/homegrown-explore/17-of-mumbais-best-thalis-for-every-kind-of-palate",
+        "title": "Homegrown: 17 of Mumbai's Best Thalis",
+        "summary": "Per search summary: Golden Star Thali serves an unlimited Gujarati-Rajasthani thali of 25–30 items; ₹570 in 2021. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2021-01-01",
+        "verified": false
+      },
+      {
+        "id": "ev-mum-20261205-108",
+        "type": "blog",
+        "url": "https://wanderlog.com/place/details/1531200/golden-star-thali",
+        "title": "Wanderlog: Golden Star Thali (reviews)",
+        "summary": "Per search summary: Reviews page.",
+        "sentiment": "positive",
+        "dishSpecific": false,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-chetana__veg-thali",
+    "restaurantId": "mumbai-chetana",
+    "dishId": "veg-thali",
+    "cityId": "mumbai",
+    "signatureItem": "Rajasthani-Gujarati thali",
+    "why": "Kala Ghoda; serving for decades.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-110",
+        "type": "blog",
+        "url": "https://homegrown.co.in/homegrown-explore/17-of-mumbais-best-thalis-for-every-kind-of-palate",
+        "title": "Homegrown: 17 of Mumbai's Best Thalis",
+        "summary": "Per search summary: Chetana in Fort, serving for decades, listed for its thali. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-maharaja-bhog__veg-thali",
+    "restaurantId": "mumbai-maharaja-bhog",
+    "dishId": "veg-thali",
+    "cityId": "mumbai",
+    "signatureItem": "Unlimited Rajasthani/Gujarati thali",
+    "why": "Several outlets.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-111",
+        "type": "blog",
+        "url": "https://curlytales.com/india/food/best-places-to-savour-gujarati-thali-in-mumbai-where-sweet-dal-farsan-rule-your-plate-and-palate/",
+        "title": "Curly Tales: Best Places to Savour Gujarati Thali in Mumbai",
+        "summary": "Per search summary: Maharaja Bhog listed for an unlimited Rajasthani-Gujarati thali. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-khandani-rajdhani__veg-thali",
+    "restaurantId": "mumbai-khandani-rajdhani",
+    "dishId": "veg-thali",
+    "cityId": "mumbai",
+    "signatureItem": "Unlimited Gujarati thali",
+    "why": "Chain.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-112",
+        "type": "blog",
+        "url": "https://curlytales.com/india/food/best-places-to-savour-gujarati-thali-in-mumbai-where-sweet-dal-farsan-rule-your-plate-and-palate/",
+        "title": "Curly Tales: Best Places to Savour Gujarati Thali in Mumbai",
+        "summary": "Per search summary: Khandani Rajdhani listed for an unlimited Gujarati thali. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-samrat__veg-thali",
+    "restaurantId": "mumbai-samrat",
+    "dishId": "veg-thali",
+    "cityId": "mumbai",
+    "signatureItem": "Gujarati thali",
+    "why": "Churchgate.",
+    "evidence": [
+      {
+        "id": "ev-mum-20261205-113",
+        "type": "blog",
+        "url": "https://homegrown.co.in/homegrown-explore/mumbais-16-most-delicious-gujarati-thalis-and-dishes",
+        "title": "Homegrown: Mumbai's 16 Most Delicious Gujarati Thalis",
+        "summary": "Per search summary: Samrat listed for Gujarati thali. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
         "dishSpecific": true,
         "local": false,
         "capturedOn": "2026-12-05",

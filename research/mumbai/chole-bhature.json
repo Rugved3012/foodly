@@ -1,0 +1,263 @@
+{
+  "board": {
+    "cityId": "mumbai",
+    "dishId": "chole-bhature"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page, places outside Mumbai proper (Thane, Navi Mumbai) and places that may have closed are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "mumbai-chawlas",
+      "name": "Chawla's",
+      "cityId": "mumbai",
+      "area": "Sion Koliwada",
+      "mapsQuery": "Chawla's, Sion Koliwada, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "north-indian",
+        "dhaba"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-manjeet-puri-chole",
+      "name": "Manjeet Puri Chole",
+      "cityId": "mumbai",
+      "area": "Sion Koliwada",
+      "mapsQuery": "Manjeet Puri Chole, Sion Koliwada, Mumbai",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "north-indian",
+        "breakfast"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-gulatis",
+      "name": "Gulati's",
+      "cityId": "mumbai",
+      "area": "Andheri East",
+      "mapsQuery": "Gulati's, Andheri East, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "north-indian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-dilli-se",
+      "name": "Dilli Se",
+      "cityId": "mumbai",
+      "area": "Chembur",
+      "mapsQuery": "Dilli Se, Chembur, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "north-indian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-punjab-da-chulha",
+      "name": "Punjab Da Chulha",
+      "cityId": "mumbai",
+      "area": "Sion West",
+      "mapsQuery": "Punjab Da Chulha, Sion West, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "north-indian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-cream-centre",
+      "name": "Cream Centre",
+      "cityId": "mumbai",
+      "area": "Chowpatty",
+      "mapsQuery": "Cream Centre, Chowpatty, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "veg"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "mumbai-chawlas__chole-bhature",
+      "restaurantId": "mumbai-chawlas",
+      "dishId": "chole-bhature",
+      "cityId": "mumbai",
+      "signatureItem": "Chole bhature",
+      "why": "Sion Koliwada dhaba; ranked first in one round-up.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-22",
+          "type": "blog",
+          "url": "https://curlytales.com/best-chole-bhature-in-mumbai",
+          "title": "Curly Tales: Best Chole Bhature in Mumbai",
+          "summary": "Per search summary: Chawla's in Sion Koliwada ranked first for chole bhature. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-manjeet-puri-chole__chole-bhature",
+      "restaurantId": "mumbai-manjeet-puri-chole",
+      "dishId": "chole-bhature",
+      "cityId": "mumbai",
+      "signatureItem": "Puri chole (Sunday breakfast)",
+      "why": "Sion Koliwada stall with a whole article to itself.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-23",
+          "type": "blog",
+          "url": "https://curlytales.com/manjeet-puri-chole-in-sion-koliwada-is-the-best-joint-for-sunday-breakfast/",
+          "title": "Curly Tales: Manjeet Puri Chole in Sion Koliwada Is the Best Joint for Sunday Breakfast",
+          "summary": "Per search summary: A dedicated piece calls Manjeet Puri Chole the best joint for a Sunday breakfast.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-gulatis__chole-bhature",
+      "restaurantId": "mumbai-gulatis",
+      "dishId": "chole-bhature",
+      "cityId": "mumbai",
+      "signatureItem": "Chole bhature",
+      "why": "Andheri East; has its own LBB page.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-24",
+          "type": "blog",
+          "url": "https://lbb.in/mumbai/gulatis-andheri-east",
+          "title": "LBB Mumbai: Gulati's, Andheri East",
+          "summary": "Per search summary: Dedicated LBB page on Gulati's for Delhi-style chole bhature.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-dilli-se__chole-bhature",
+      "restaurantId": "mumbai-dilli-se",
+      "dishId": "chole-bhature",
+      "cityId": "mumbai",
+      "signatureItem": "Chole bhature",
+      "why": "Chembur; tagged as a celebrity favourite.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-25",
+          "type": "blog",
+          "url": "https://www.freepressjournal.in/ampstories/photo-gallery/7-best-dilli-jaise-chole-bhature-joints-in-mumbai",
+          "title": "Free Press Journal: 7 Best Dilli-Jaise Chole Bhature Joints in Mumbai",
+          "summary": "Per search summary: Dilli Se in Chembur listed among Delhi-style chole bhature spots. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-punjab-da-chulha__chole-bhature",
+      "restaurantId": "mumbai-punjab-da-chulha",
+      "dishId": "chole-bhature",
+      "cityId": "mumbai",
+      "signatureItem": "Chole bhature",
+      "why": "Sion West Punjabi spot in a 2025 round-up.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-26",
+          "type": "blog",
+          "url": "https://theunstumbled.com/?p=25303",
+          "title": "The Unstumbled: chole bhature in Mumbai (2025)",
+          "summary": "Per search summary: Punjab Da Chulha in Sion West recommended for chole bhature. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2025-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-cream-centre__chole-bhature",
+      "restaurantId": "mumbai-cream-centre",
+      "dishId": "chole-bhature",
+      "cityId": "mumbai",
+      "signatureItem": "Chhole bhature",
+      "why": "Chowpatty classic; one list quotes about ₹70 a bhatura.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-27",
+          "type": "blog",
+          "url": "https://curlytales.com/best-chole-bhature-in-mumbai",
+          "title": "Curly Tales: Best Chole Bhature in Mumbai",
+          "summary": "Per search summary: Cream Centre at Chowpatty listed for chole bhature, about ₹70 per bhatura. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Oye Kake",
+      "area": "",
+      "note": "Named in chole bhature lists.",
+      "source": "https://www.freepressjournal.in/ampstories/photo-gallery/7-best-dilli-jaise-chole-bhature-joints-in-mumbai"
+    },
+    {
+      "name": "Shree Chole Bhature",
+      "area": "Mira Road",
+      "note": "Said to be running for five decades; outside the core city.",
+      "source": "https://curlytales.com/best-chole-bhature-in-mumbai"
+    }
+  ]
+}

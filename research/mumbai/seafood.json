@@ -1,0 +1,237 @@
+{
+  "board": {
+    "cityId": "mumbai",
+    "dishId": "seafood"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page, places outside Mumbai proper (Thane, Navi Mumbai) and places that may have closed are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "mumbai-gajalee",
+      "area": "Vile Parle (and Andheri W, Lower Parel)"
+    },
+    {
+      "id": "mumbai-mahesh",
+      "area": "Fort; Juhu; Saki Naka (and Thane, Vashi)"
+    },
+    {
+      "id": "mumbai-jai-hind-lunch-home",
+      "name": "Jai Hind Lunch Home",
+      "cityId": "mumbai",
+      "area": "Bandra West",
+      "mapsQuery": "Jai Hind Lunch Home, Bandra West, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "seafood",
+        "budget"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-highway-gomantak",
+      "name": "Highway Gomantak",
+      "cityId": "mumbai",
+      "area": "Gandhi Nagar (Bandra East)",
+      "mapsQuery": "Highway Gomantak, Gandhi Nagar, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "goan",
+        "seafood"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-bastian",
+      "name": "Bastian",
+      "cityId": "mumbai",
+      "area": "Bandra West (Linking Road)",
+      "mapsQuery": "Bastian, Bandra West, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "seafood",
+        "fine-dine"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "mumbai-trishna__seafood",
+      "restaurantId": "mumbai-trishna",
+      "dishId": "seafood",
+      "cityId": "mumbai",
+      "signatureItem": "Butter garlic crab",
+      "why": "Kala Ghoda; the butter garlic crab is why it's in every guidebook.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-121",
+          "type": "news",
+          "url": "https://theworlds50best.com/discovery/Establishments/India/Mumbai/Trishna.html",
+          "title": "World's 50 Best Discovery: Trishna",
+          "summary": "Per search summary: Listed on 50 Best Discovery.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-mum-20261205-122",
+          "type": "blog",
+          "url": "https://lbb.in/mumbai/seafood-restaurants-in-mumbai",
+          "title": "LBB Mumbai: Best Seafood Restaurants",
+          "summary": "Per search summary: Trishna's butter garlic crab is the reason it's in every guidebook; prawns koliwada and king crab also noted. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-gajalee__seafood",
+      "restaurantId": "mumbai-gajalee",
+      "dishId": "seafood",
+      "cityId": "mumbai",
+      "signatureItem": "Tandoori crab",
+      "why": "Vile Parle flagship; tandoori crab is the signature.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-123",
+          "type": "news",
+          "url": "https://www.theworlds50best.com/discovery/Establishments/India/Mumbai/Gajalee.html",
+          "title": "World's 50 Best Discovery: Gajalee",
+          "summary": "Per search summary: Listed on 50 Best Discovery.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-mum-20261205-124",
+          "type": "blog",
+          "url": "https://www.district.in/blog/mumbai-seafood-restaurants",
+          "title": "District: Where to Eat Seafood in Mumbai",
+          "summary": "Per search summary: Gajalee known for tandoori crab, fried bombil, crab and prawn masala. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-mahesh__seafood",
+      "restaurantId": "mumbai-mahesh",
+      "dishId": "seafood",
+      "cityId": "mumbai",
+      "signatureItem": "Crab ghee roast, fish tawa fry",
+      "why": "Mangalorean seafood; locals split between it and Gajalee.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-125",
+          "type": "blog",
+          "url": "https://homegrown.co.in/homegrown-explore/bombays-14-best-seafood-meals-for-every-budget",
+          "title": "Homegrown: Mumbai's 14 Best Seafood Meals",
+          "summary": "Per search summary: Locals are split fairly evenly between Mahesh Lunch Home and Gajalee; crab ghee roast and fish tawa fry recommended. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-jai-hind-lunch-home__seafood",
+      "restaurantId": "mumbai-jai-hind-lunch-home",
+      "dishId": "seafood",
+      "cityId": "mumbai",
+      "signatureItem": "Fish thali & takeaway",
+      "why": "No-frills Bandra seafood since 1978.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-126",
+          "type": "blog",
+          "url": "https://lbb.in/mumbai/seafood-restaurants-in-mumbai",
+          "title": "LBB Mumbai: Best Seafood Restaurants",
+          "summary": "Per search summary: Jai Hind Lunch Home called a hole-in-the-wall and the best takeaway; affordable seafood since 1978. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-highway-gomantak__seafood",
+      "restaurantId": "mumbai-highway-gomantak",
+      "dishId": "seafood",
+      "cityId": "mumbai",
+      "signatureItem": "Stuffed pomfret",
+      "why": "Gandhi Nagar Goan spot, 20+ years running.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-127",
+          "type": "blog",
+          "url": "https://lbb.in/mumbai/seafood-restaurants-in-mumbai",
+          "title": "LBB Mumbai: Best Seafood Restaurants",
+          "summary": "Per search summary: Highway Gomantak praised for authentic Goan seafood; 'the nicest stuffed pomfret we've had in a long time'. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-bastian__seafood",
+      "restaurantId": "mumbai-bastian",
+      "dishId": "seafood",
+      "cityId": "mumbai",
+      "signatureItem": "Baby lobster tail",
+      "why": "Upscale Linking Road seafood; ~₹2,500 for two.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-128",
+          "type": "blog",
+          "url": "https://homegrown.co.in/homegrown-explore/bombays-14-best-seafood-meals-for-every-budget",
+          "title": "Homegrown: Mumbai's 14 Best Seafood Meals",
+          "summary": "Per search summary: Bastian on Linking Road popular with seafood fans; baby lobster tail; around ₹2,500 for two. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": []
+}

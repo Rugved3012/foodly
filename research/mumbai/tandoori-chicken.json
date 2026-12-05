@@ -1,0 +1,203 @@
+{
+  "board": {
+    "cityId": "mumbai",
+    "dishId": "tandoori-chicken"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page, places outside Mumbai proper (Thane, Navi Mumbai) and places that may have closed are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "mumbai-sarvi",
+      "name": "Sarvi",
+      "cityId": "mumbai",
+      "area": "Mohammed Ali Road area",
+      "mapsQuery": "Sarvi, Mohammed Ali Road area, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "kebabs",
+        "legend"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-jai-jawan",
+      "name": "Jai Jawan",
+      "cityId": "mumbai",
+      "area": "Bandra",
+      "mapsQuery": "Jai Jawan, Bandra, Mumbai",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "kebabs",
+        "street"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-singh-saab",
+      "name": "Singh Saab",
+      "cityId": "mumbai",
+      "area": "Chembur",
+      "mapsQuery": "Singh Saab, Chembur, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "kebabs"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-farid-seekh",
+      "name": "Farid Seekh Kebab",
+      "cityId": "mumbai",
+      "area": "Jogeshwari",
+      "mapsQuery": "Farid Seekh Kebab, Jogeshwari, Mumbai",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "kebabs",
+        "street"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "mumbai-bademiya__tandoori-chicken",
+      "restaurantId": "mumbai-bademiya",
+      "dishId": "tandoori-chicken",
+      "cityId": "mumbai",
+      "signatureItem": "Chicken tikka & seekh",
+      "why": "Colaba late-night grill; char and juiciness praised.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-46",
+          "type": "blog",
+          "url": "https://curlytales.com/best-tandoori-chicken-in-mumbai",
+          "title": "Curly Tales: Best Tandoori Chicken in Mumbai",
+          "summary": "Per search summary: Bademiya in Colaba praised for charred, juicy grilled chicken. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-sarvi__tandoori-chicken",
+      "restaurantId": "mumbai-sarvi",
+      "dishId": "tandoori-chicken",
+      "cityId": "mumbai",
+      "signatureItem": "Chicken seekh",
+      "why": "Old kebab house near Mohammed Ali Road.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-47",
+          "type": "blog",
+          "url": "https://homegrown.co.in/homegrown-explore/mumbais-18-yummiest-kebab-spots-what-to-get-at-each",
+          "title": "Homegrown: Mumbai's 18 Yummiest Kebab Spots",
+          "summary": "Per search summary: Sarvi recommended for its chicken seekh kebab. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-jai-jawan__tandoori-chicken",
+      "restaurantId": "mumbai-jai-jawan",
+      "dishId": "tandoori-chicken",
+      "cityId": "mumbai",
+      "signatureItem": "Tandoori chicken",
+      "why": "Bandra grill stall.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-48",
+          "type": "blog",
+          "url": "https://curlytales.com/best-tandoori-chicken-in-mumbai",
+          "title": "Curly Tales: Best Tandoori Chicken in Mumbai",
+          "summary": "Per search summary: Jai Jawan in Bandra listed for tandoori chicken. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-singh-saab__tandoori-chicken",
+      "restaurantId": "mumbai-singh-saab",
+      "dishId": "tandoori-chicken",
+      "cityId": "mumbai",
+      "signatureItem": "Tandoori chicken",
+      "why": "Chembur.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-49",
+          "type": "blog",
+          "url": "https://www.freepressjournal.in/food/tame-your-hunger-with-best-tandoori-food-in-mumbai",
+          "title": "Free Press Journal: Best Tandoori Food in Mumbai",
+          "summary": "Per search summary: Singh Saab in Chembur listed for tandoori dishes. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-farid-seekh__tandoori-chicken",
+      "restaurantId": "mumbai-farid-seekh",
+      "dishId": "tandoori-chicken",
+      "cityId": "mumbai",
+      "signatureItem": "Seekh kebab",
+      "why": "Jogeshwari kebab stall.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-50",
+          "type": "blog",
+          "url": "https://homegrown.co.in/homegrown-explore/mumbais-18-yummiest-kebab-spots-what-to-get-at-each",
+          "title": "Homegrown: Mumbai's 18 Yummiest Kebab Spots",
+          "summary": "Per search summary: Farid Seekh Kebab in Jogeshwari listed. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": false,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Noor Mohammadi (tandoori)",
+      "area": "Bhendi Bazaar",
+      "note": "Mixed mentions for tandoori; better known for nihari.",
+      "source": "https://curlytales.com/best-tandoori-chicken-in-mumbai"
+    }
+  ]
+}

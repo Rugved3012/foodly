@@ -1,0 +1,251 @@
+{
+  "board": {
+    "cityId": "mumbai",
+    "dishId": "shawarma"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page, places outside Mumbai proper (Thane, Navi Mumbai) and places that may have closed are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "mumbai-kings-shawarma",
+      "name": "King's Shawarma",
+      "cityId": "mumbai",
+      "area": "Mohammed Ali Road area",
+      "mapsQuery": "King's Shawarma, Mohammed Ali Road area, Mumbai",
+      "kind": "stall",
+      "socials": [
+        {
+          "platform": "other",
+          "url": "https://wanderlog.com/place/details/4075711/kings-shawarma",
+          "official": false,
+          "label": "Wanderlog reviews"
+        }
+      ],
+      "photos": [],
+      "tags": [
+        "street",
+        "lebanese"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-carters-blue",
+      "name": "Carter's Blue",
+      "cityId": "mumbai",
+      "area": "Bandra West (Carter Road)",
+      "mapsQuery": "Carter's Blue, Bandra West, Mumbai",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street",
+        "lebanese"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-yalla-yalla",
+      "name": "Yalla Yalla",
+      "cityId": "mumbai",
+      "area": "Andheri West (and other outlets)",
+      "mapsQuery": "Yalla Yalla, Andheri West, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "lebanese"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-shawarma-factory",
+      "name": "Shawarma Factory",
+      "cityId": "mumbai",
+      "area": "Andheri",
+      "mapsQuery": "Shawarma Factory, Andheri, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "lebanese"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-arbab",
+      "name": "Arbab",
+      "cityId": "mumbai",
+      "area": "Linking Road (Bandra West)",
+      "mapsQuery": "Arbab, Linking Road, Mumbai",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street",
+        "lebanese"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "mumbai-kings-shawarma__shawarma",
+      "restaurantId": "mumbai-kings-shawarma",
+      "dishId": "shawarma",
+      "cityId": "mumbai",
+      "signatureItem": "Chicken shawarma",
+      "why": "Called the oldest shawarma name in the city.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-28",
+          "type": "blog",
+          "url": "https://www.slurrp.com/article/8-best-places-to-have-shawarma-in-mumbai-1673001993443",
+          "title": "Slurrp: 8 Best Places to Have Shawarma in Mumbai",
+          "summary": "Per search summary: King's Shawarma described as one of the oldest shawarma spots in Mumbai. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2023-01-01",
+          "verified": false
+        },
+        {
+          "id": "ev-mum-20261205-29",
+          "type": "blog",
+          "url": "https://wanderlog.com/place/details/4075711/kings-shawarma",
+          "title": "Wanderlog: King's Shawarma (reviews)",
+          "summary": "Per search summary: Reviews page for King's Shawarma.",
+          "sentiment": "positive",
+          "dishSpecific": false,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-carters-blue__shawarma",
+      "restaurantId": "mumbai-carters-blue",
+      "dishId": "shawarma",
+      "cityId": "mumbai",
+      "signatureItem": "Dajjaj shawarma",
+      "why": "Bandra stall known for the Dajjaj.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-30",
+          "type": "blog",
+          "url": "https://lbb.in/mumbai/best-shawarmas-mumbai",
+          "title": "LBB Mumbai: Best Shawarmas in Mumbai",
+          "summary": "Per search summary: Carter's Blue in Bandra recommended for its Dajjaj shawarma. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-yalla-yalla__shawarma",
+      "restaurantId": "mumbai-yalla-yalla",
+      "dishId": "shawarma",
+      "cityId": "mumbai",
+      "signatureItem": "Shawarma",
+      "why": "Andheri West; four outlets.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-31",
+          "type": "blog",
+          "url": "https://www.eazydiner.com/food-trends/top-7-shawarma-spots-in-mumbai-to-gorge-on-this-popular-middle-eastern-street-food",
+          "title": "EazyDiner: Top 7 Shawarma Spots in Mumbai",
+          "summary": "Per search summary: Yalla Yalla, Andheri West, with four outlets, listed for shawarma. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-shawarma-factory__shawarma",
+      "restaurantId": "mumbai-shawarma-factory",
+      "dishId": "shawarma",
+      "cityId": "mumbai",
+      "signatureItem": "Shawarma",
+      "why": "Andheri shawarma specialist.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-32",
+          "type": "blog",
+          "url": "https://curlytales.com/foodies-must-visit-these-5-best-shawarma-places-in-mumbai",
+          "title": "Curly Tales: 5 Best Shawarma Places in Mumbai",
+          "summary": "Per search summary: Shawarma Factory in Andheri listed among the best five. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-arbab__shawarma",
+      "restaurantId": "mumbai-arbab",
+      "dishId": "shawarma",
+      "cityId": "mumbai",
+      "signatureItem": "Shawarma",
+      "why": "Linking Road stall.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-33",
+          "type": "blog",
+          "url": "https://www.slurrp.com/article/8-best-places-to-have-shawarma-in-mumbai-1673001993443",
+          "title": "Slurrp: 8 Best Places to Have Shawarma in Mumbai",
+          "summary": "Per search summary: Arbab on Linking Road listed for shawarma. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2023-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Maroosh",
+      "area": "",
+      "note": "Named in lists; no detail captured.",
+      "source": "https://lbb.in/mumbai/best-shawarmas-mumbai"
+    },
+    {
+      "name": "Bayroute",
+      "area": "",
+      "note": "Lebanese restaurant; named in lists.",
+      "source": "https://www.eazydiner.com/food-trends/top-7-shawarma-spots-in-mumbai-to-gorge-on-this-popular-middle-eastern-street-food"
+    },
+    {
+      "name": "Arsalan",
+      "area": "Malad",
+      "note": "Named once.",
+      "source": "https://www.slurrp.com/article/8-best-places-to-have-shawarma-in-mumbai-1673001993443"
+    }
+  ]
+}

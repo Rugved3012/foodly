@@ -1,0 +1,270 @@
+{
+  "board": {
+    "cityId": "mumbai",
+    "dishId": "butter-chicken"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page, places outside Mumbai proper (Thane, Navi Mumbai) and places that may have closed are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "mumbai-khyber",
+      "name": "Khyber",
+      "cityId": "mumbai",
+      "area": "Fort (Kala Ghoda)",
+      "mapsQuery": "Khyber, Fort, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "north-indian",
+        "legend"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-goila",
+      "name": "Goila Butter Chicken",
+      "cityId": "mumbai",
+      "area": "Several outlets (incl. Bandra West, Govandi)",
+      "mapsQuery": "Goila Butter Chicken, Several outlets, Mumbai",
+      "kind": "restaurant",
+      "socials": [
+        {
+          "platform": "other",
+          "url": "https://magicpin.in/Mumbai/Bandra-West/Restaurant/Goila-Butter-Chicken/store/5c0366",
+          "official": false,
+          "label": "magicpin: Bandra West outlet"
+        }
+      ],
+      "photos": [],
+      "tags": [
+        "north-indian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-shalimar",
+      "name": "Shalimar",
+      "cityId": "mumbai",
+      "area": "Bhendi Bazaar (Mohammed Ali Road)",
+      "mapsQuery": "Shalimar, Bhendi Bazaar, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "mughlai"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-mini-punjab",
+      "name": "Mini Punjab",
+      "cityId": "mumbai",
+      "area": "Powai (and other branches)",
+      "mapsQuery": "Mini Punjab, Powai, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "north-indian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-gopals",
+      "name": "Gopal's",
+      "cityId": "mumbai",
+      "area": "Chembur",
+      "mapsQuery": "Gopal's, Chembur, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "north-indian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-pritam-da-dhaba",
+      "name": "Pritam Da Dhaba",
+      "cityId": "mumbai",
+      "area": "Dadar East",
+      "mapsQuery": "Pritam Da Dhaba, Dadar East, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "north-indian",
+        "dhaba"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "mumbai-khyber__butter-chicken",
+      "restaurantId": "mumbai-khyber",
+      "dishId": "butter-chicken",
+      "cityId": "mumbai",
+      "signatureItem": "Butter chicken",
+      "why": "A chef's pick for the city's best Punjabi comfort food.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-40",
+          "type": "blog",
+          "url": "https://www.timeout.com/mumbai/restaurants/chef-rijul-gulati-guide-to-punjabi-comfort-food-in-mumbai",
+          "title": "Time Out Mumbai: Chef Rijul Gulati's Guide to Punjabi Comfort Food",
+          "summary": "Per search summary: Chef Rijul Gulati names Khyber in Fort among the best for Punjabi comfort food, butter chicken included.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-goila__butter-chicken",
+      "restaurantId": "mumbai-goila",
+      "dishId": "butter-chicken",
+      "cityId": "mumbai",
+      "signatureItem": "Butter chicken",
+      "why": "Delivery-first brand built around one dish.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-41",
+          "type": "blog",
+          "url": "https://lbb.in/mumbai/butter-chicken-guide/",
+          "title": "LBB Mumbai: Butter Chicken Guide",
+          "summary": "Per search summary: Goila Butter Chicken recommended; several outlets across the city. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-shalimar__butter-chicken",
+      "restaurantId": "mumbai-shalimar",
+      "dishId": "butter-chicken",
+      "cityId": "mumbai",
+      "signatureItem": "Creamy butter chicken",
+      "why": "Bhendi Bazaar old-timer; rich and creamy.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-42",
+          "type": "blog",
+          "url": "https://curlytales.com/places-that-serve-best-butter-chicken-in-mumbai/",
+          "title": "Curly Tales: Places That Serve the Best Butter Chicken in Mumbai",
+          "summary": "Per search summary: Shalimar's butter chicken described as rich with cream. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-mini-punjab__butter-chicken",
+      "restaurantId": "mumbai-mini-punjab",
+      "dishId": "butter-chicken",
+      "cityId": "mumbai",
+      "signatureItem": "Butter chicken",
+      "why": "Powai Punjabi chain.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-43",
+          "type": "blog",
+          "url": "https://slurrp.com/article/north-indian-s-guide-to-the-best-butter-chicken-in-mumbai-5-places-to-try-1638791939720",
+          "title": "Slurrp: A North Indian's Guide to the Best Butter Chicken in Mumbai",
+          "summary": "Per search summary: Mini Punjab in Powai listed for butter chicken. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2021-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-gopals__butter-chicken",
+      "restaurantId": "mumbai-gopals",
+      "dishId": "butter-chicken",
+      "cityId": "mumbai",
+      "signatureItem": "Butter chicken",
+      "why": "Chembur since 1978; pitched as a hidden find.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-44",
+          "type": "blog",
+          "url": "https://theunstumbled.com/?p=36734",
+          "title": "The Unstumbled: butter chicken in Mumbai",
+          "summary": "Per search summary: Gopal's in Chembur, running since 1978, called a hidden gem for butter chicken. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-pritam-da-dhaba__butter-chicken",
+      "restaurantId": "mumbai-pritam-da-dhaba",
+      "dishId": "butter-chicken",
+      "cityId": "mumbai",
+      "signatureItem": "Butter chicken",
+      "why": "Dadar East dhaba.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-45",
+          "type": "blog",
+          "url": "https://curlytales.com/places-that-serve-best-butter-chicken-in-mumbai/",
+          "title": "Curly Tales: Places That Serve the Best Butter Chicken in Mumbai",
+          "summary": "Per search summary: Pritam Da Dhaba in Dadar East listed for butter chicken. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Ashok Restaurant",
+      "area": "Prabhadevi",
+      "note": "Called underrated in one list.",
+      "source": "https://theunstumbled.com/?p=36734"
+    },
+    {
+      "name": "Copper Chimney / Punjab Grill",
+      "area": "",
+      "note": "Chains, named in lists.",
+      "source": "https://lbb.in/mumbai/butter-chicken-guide/"
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "board": {
+    "cityId": "mumbai",
+    "dishId": "jain-food"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page, places outside Mumbai proper (Thane, Navi Mumbai) and places that may have closed are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "mumbai-jain-sabkuchh",
+      "name": "Jain Sabkuchh Food Plaza",
+      "cityId": "mumbai",
+      "area": "Malad West (near Inorbit)",
+      "mapsQuery": "Jain Sabkuchh Food Plaza, Malad West, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "jain",
+        "veg"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-samrat",
+      "name": "Samrat",
+      "cityId": "mumbai",
+      "area": "Churchgate",
+      "mapsQuery": "Samrat, Churchgate, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "gujarati",
+        "veg",
+        "jain-options"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-big-binge-co",
+      "name": "Big Binge Co",
+      "cityId": "mumbai",
+      "mapsQuery": "Big Binge Co, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "jain",
+        "veg"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-agarwal-fast-food",
+      "name": "Agarwal Fast Food",
+      "cityId": "mumbai",
+      "area": "Kalbadevi",
+      "mapsQuery": "Agarwal Fast Food, Kalbadevi, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "jain",
+        "veg"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-relish",
+      "name": "Relish",
+      "cityId": "mumbai",
+      "area": "Churchgate",
+      "mapsQuery": "Relish, Churchgate, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "jain",
+        "south-indian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "mumbai-jain-sabkuchh__jain-food",
+      "restaurantId": "mumbai-jain-sabkuchh",
+      "dishId": "jain-food",
+      "cityId": "mumbai",
+      "signatureItem": "All-Jain menu",
+      "why": "Malad West food plaza; about ₹600 for two.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-101",
+          "type": "blog",
+          "url": "https://curlytales.com/hit-up-these-restaurants-in-mumbai-for-amazing-jain-food-list",
+          "title": "Curly Tales: Restaurants in Mumbai for Amazing Jain Food",
+          "summary": "Per search summary: Jain Sabkuchh Food Plaza near Inorbit, Malad; about ₹600 for two. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-mum-20261205-102",
+          "type": "blog",
+          "url": "https://www.localsamosa.com/food-and-drinks/jain-restaurants-across-major-cities-in-india-8943162",
+          "title": "Local Samosa: Jain Restaurants Across Major Cities in India",
+          "summary": "Per search summary: Jain Sabkuchh named among Jain restaurants in Indian cities. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-samrat__jain-food",
+      "restaurantId": "mumbai-samrat",
+      "dishId": "jain-food",
+      "cityId": "mumbai",
+      "signatureItem": "Gujarati thali (Jain on request)",
+      "why": "Churchgate Gujarati thali house.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-103",
+          "type": "blog",
+          "url": "https://curlytales.com/5-restaurants-mumbai-serve-excellent-jain-cuisine",
+          "title": "Curly Tales: 5 Restaurants in Mumbai That Serve Excellent Jain Cuisine",
+          "summary": "Per search summary: Samrat in Churchgate listed for Jain-friendly Gujarati thali. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-big-binge-co__jain-food",
+      "restaurantId": "mumbai-big-binge-co",
+      "dishId": "jain-food",
+      "cityId": "mumbai",
+      "signatureItem": "Jain fast food",
+      "why": "Has a dedicated write-up for its Jain food.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-104",
+          "type": "blog",
+          "url": "https://curlytales.com/big-binge-co-is-the-place-for-amazing-jain-food-in-mumbai",
+          "title": "Curly Tales: Big Binge Co Is the Place for Amazing Jain Food",
+          "summary": "Per search summary: Dedicated piece on Big Binge Co's Jain menu.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-agarwal-fast-food__jain-food",
+      "restaurantId": "mumbai-agarwal-fast-food",
+      "dishId": "jain-food",
+      "cityId": "mumbai",
+      "signatureItem": "Jain snacks",
+      "why": "Kalbadevi.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-105",
+          "type": "blog",
+          "url": "https://www.freepressjournal.in/ampstories/mumbai/mumbai-guide-check-out-7-authentic-jain-eateries-city-has-to-offer",
+          "title": "Free Press Journal: 7 Authentic Jain Eateries in Mumbai",
+          "summary": "Per search summary: Agarwal Fast Food in Kalbadevi listed for Jain food. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-relish__jain-food",
+      "restaurantId": "mumbai-relish",
+      "dishId": "jain-food",
+      "cityId": "mumbai",
+      "signatureItem": "Jain idli & dosa",
+      "why": "Churchgate.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-106",
+          "type": "blog",
+          "url": "https://curlytales.com/5-restaurants-mumbai-serve-excellent-jain-cuisine",
+          "title": "Curly Tales: 5 Restaurants in Mumbai That Serve Excellent Jain Cuisine",
+          "summary": "Per search summary: Relish in Churchgate does Jain idli and dosa. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Breeze",
+      "area": "",
+      "note": "Upscale; named once.",
+      "source": "https://travenix.com/?p=8241"
+    },
+    {
+      "name": "Rolling Pin",
+      "area": "Lower Parel",
+      "note": "Jain burgers per a 2019 list; may be outdated.",
+      "source": "https://www.republicworld.com/lifestyle/foodjain-burger-the-best-outlets-that-serve-jain-burgers-in-mumbai"
+    }
+  ]
+}

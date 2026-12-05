@@ -1,0 +1,304 @@
+{
+  "board": {
+    "cityId": "mumbai",
+    "dishId": "fish-thali"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page, places outside Mumbai proper (Thane, Navi Mumbai) and places that may have closed are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "mumbai-malvani-fat-fish",
+      "name": "Malvani Fat Fish",
+      "cityId": "mumbai",
+      "area": "Prabhadevi",
+      "mapsQuery": "Malvani Fat Fish, Prabhadevi, Mumbai",
+      "kind": "restaurant",
+      "socials": [
+        {
+          "platform": "other",
+          "url": "https://www.district.in/dining/mumbai/malvani-fat-fish-prabhadevi",
+          "official": false,
+          "label": "District listing"
+        }
+      ],
+      "photos": [],
+      "tags": [
+        "malvani",
+        "seafood"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-satkar-goregaon",
+      "name": "Satkar Rice Plate House",
+      "cityId": "mumbai",
+      "area": "Goregaon East",
+      "mapsQuery": "Satkar Rice Plate House, Goregaon East, Mumbai",
+      "kind": "restaurant",
+      "socials": [
+        {
+          "platform": "other",
+          "url": "https://www.district.in/dining/mumbai/satkar-rice-plate-house-goregaon-east",
+          "official": false,
+          "label": "District listing"
+        }
+      ],
+      "photos": [],
+      "tags": [
+        "malvani",
+        "thali"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-malvan-kutta",
+      "name": "Acharekar's Malvan Kutta",
+      "cityId": "mumbai",
+      "mapsQuery": "Acharekar's Malvan Kutta, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "malvani",
+        "seafood"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-jai-hind-lunch-home",
+      "name": "Jai Hind Lunch Home",
+      "cityId": "mumbai",
+      "area": "Bandra West",
+      "mapsQuery": "Jai Hind Lunch Home, Bandra West, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "seafood",
+        "budget"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-hotel-satkar-matunga",
+      "name": "Hotel Satkar",
+      "cityId": "mumbai",
+      "area": "Matunga West",
+      "mapsQuery": "Hotel Satkar, Matunga West, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "malvani",
+        "seafood"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-gomantak",
+      "name": "Gomantak",
+      "cityId": "mumbai",
+      "area": "Dadar West",
+      "mapsQuery": "Gomantak, Dadar West, Mumbai",
+      "kind": "restaurant",
+      "socials": [
+        {
+          "platform": "other",
+          "url": "https://www.district.in/dining/mumbai/gomantak-dadar-west",
+          "official": false,
+          "label": "District listing"
+        }
+      ],
+      "photos": [],
+      "tags": [
+        "malvani",
+        "seafood"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "mumbai-malvani-fat-fish__fish-thali",
+      "restaurantId": "mumbai-malvani-fat-fish",
+      "dishId": "fish-thali",
+      "cityId": "mumbai",
+      "signatureItem": "Surmai thali",
+      "why": "Prabhadevi; reviewers praise the kingfish.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-114",
+          "type": "blog",
+          "url": "https://www.district.in/dining/mumbai/malvani-fat-fish-prabhadevi",
+          "title": "District: Malvani Fat Fish, Prabhadevi",
+          "summary": "Per search summary: A reviewer calls the surmai perfectly cooked, tender and full of Malvani spice.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-satkar-goregaon__fish-thali",
+      "restaurantId": "mumbai-satkar-goregaon",
+      "dishId": "fish-thali",
+      "cityId": "mumbai",
+      "signatureItem": "Fish & prawn thali",
+      "why": "Goregaon East; the 'gold standard' for Malvani thali.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-115",
+          "type": "blog",
+          "url": "https://www.district.in/dining/mumbai/satkar-rice-plate-house-goregaon-east",
+          "title": "District: Satkar Rice Plate House, Goregaon East",
+          "summary": "Per search summary: Called the gold standard for Malvani thali; one reviewer says nowhere in Mumbai, or even Malvan, matches it.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-malvan-kutta__fish-thali",
+      "restaurantId": "mumbai-malvan-kutta",
+      "dishId": "fish-thali",
+      "cityId": "mumbai",
+      "signatureItem": "Bombil thali",
+      "why": "A food writer's favourite; rava-coated bombil with coconut gravy.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-116",
+          "type": "blog",
+          "url": "https://www.pastemagazine.com/food/seafood/9-seafood-dishes-to-try-in-mumbai/",
+          "title": "Paste: Seafood Dishes to Savor in Mumbai",
+          "summary": "Per search summary: A writer's favourite seafood spot; recommends the bombil thali with semolina-coated fish and coconut gravy. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-jai-hind-lunch-home__fish-thali",
+      "restaurantId": "mumbai-jai-hind-lunch-home",
+      "dishId": "fish-thali",
+      "cityId": "mumbai",
+      "signatureItem": "Fish thali / prawn thali",
+      "why": "Bandra; eat with neer dosa.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-117",
+          "type": "blog",
+          "url": "https://homegrown.co.in/homegrown-explore/18-delicious-fish-thalis-in-mumbai-for-every-seafood-lover",
+          "title": "Homegrown: 17 Delicious Fish Thalis in Mumbai",
+          "summary": "Per search summary: Jai Hind Lunch Home's fish and prawn thalis are favourites; get neer dosa. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-hotel-satkar-matunga__fish-thali",
+      "restaurantId": "mumbai-hotel-satkar-matunga",
+      "dishId": "fish-thali",
+      "cityId": "mumbai",
+      "signatureItem": "Surmai thali & bombil fry",
+      "why": "Matunga West.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-118",
+          "type": "blog",
+          "url": "https://homegrown.co.in/homegrown-explore/18-delicious-fish-thalis-in-mumbai-for-every-seafood-lover",
+          "title": "Homegrown: 17 Delicious Fish Thalis in Mumbai",
+          "summary": "Per search summary: Hotel Satkar, Matunga West: bombil fry and surmai thali are crowd pleasers. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-gomantak__fish-thali",
+      "restaurantId": "mumbai-gomantak",
+      "dishId": "fish-thali",
+      "cityId": "mumbai",
+      "signatureItem": "Bombil fry thali",
+      "why": "Dadar; famed for bombil, but one diner was disappointed.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-119",
+          "type": "blog",
+          "url": "https://migrationology.com/bombay-duck-gomantak-restaurant-mumbai/",
+          "title": "Migrationology: Bombay Duck at Gomantak",
+          "summary": "Per search summary: Food blog on eating bombil (Bombay duck) at Gomantak.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-mum-20261205-120",
+          "type": "blog",
+          "url": "https://www.district.in/dining/mumbai/gomantak-dadar-west",
+          "title": "District: Gomantak, Dadar West",
+          "summary": "Per search summary: One diner found the fish fry poor and preferred Jai Hind at a similar price.",
+          "sentiment": "negative",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Konkan Curry",
+      "area": "Kopar Khairane (Navi Mumbai)",
+      "note": "Surmai thali recommended; outside Mumbai proper.",
+      "source": "https://homegrown.co.in/homegrown-explore/18-delicious-fish-thalis-in-mumbai-for-every-seafood-lover"
+    },
+    {
+      "name": "The Flying Butler",
+      "area": "Thane",
+      "note": "Bombil thali praised; in Thane.",
+      "source": "https://homegrown.co.in/homegrown-explore/18-delicious-fish-thalis-in-mumbai-for-every-seafood-lover"
+    },
+    {
+      "name": "Sindhudurg",
+      "area": "Dadar",
+      "note": "LBB page could not be opened.",
+      "source": "https://lbb.in/mumbai/sindhudurg-hotel-in-dadar-for-9be086/"
+    }
+  ]
+}

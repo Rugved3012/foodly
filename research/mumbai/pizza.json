@@ -1,0 +1,243 @@
+{
+  "board": {
+    "cityId": "mumbai",
+    "dishId": "pizza"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page, places outside Mumbai proper (Thane, Navi Mumbai) and places that may have closed are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "mumbai-gustoso",
+      "name": "Gustoso",
+      "cityId": "mumbai",
+      "area": "Kemps Corner; Khar",
+      "mapsQuery": "Gustoso, Kemps Corner, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "italian",
+        "pizza",
+        "pasta"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-vincenzo-capuano",
+      "name": "Vincenzo Capuano",
+      "cityId": "mumbai",
+      "mapsQuery": "Vincenzo Capuano, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "pizza",
+        "neapolitan"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-cincin",
+      "name": "CinCin",
+      "cityId": "mumbai",
+      "area": "BKC (Bandra East)",
+      "mapsQuery": "CinCin, BKC, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "italian",
+        "pizza"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-pizzaneo",
+      "name": "PizzaNeo",
+      "cityId": "mumbai",
+      "area": "Kandivali East",
+      "mapsQuery": "PizzaNeo, Kandivali East, Mumbai",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "pizza",
+        "neapolitan"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-pizza-by-the-bay",
+      "name": "Pizza By The Bay",
+      "cityId": "mumbai",
+      "area": "Marine Drive",
+      "mapsQuery": "Pizza By The Bay, Marine Drive, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "pizza"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "mumbai-gustoso__pizza",
+      "restaurantId": "mumbai-gustoso",
+      "dishId": "pizza",
+      "cityId": "mumbai",
+      "signatureItem": "Diavola / pesto pizza",
+      "why": "24–36-hour dough, wood-fired; the most praised, though one diner hated the Margherita.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-134",
+          "type": "blog",
+          "url": "https://oteats.outlooktraveller.com/reviews/gustoso-impresses-with-wood-fire-oven-pizzas-that-nonnas-would-approve-of",
+          "title": "Outlook Traveller: Gustoso Impresses With Wood-Fire Oven Pizzas",
+          "summary": "Per search summary: Slow 24–36-hour fermentation gives a charred, pillowy crust.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-mum-20261205-135",
+          "type": "blog",
+          "url": "https://lbb.in/mumbai/the-best-neapolitan-pizza-baby-6db445",
+          "title": "LBB Mumbai: The Best Neapolitan Pizza",
+          "summary": "Per search summary: One diner called the popular Margherita a massive flop and the prices high; a pesto pizza did well. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "mixed",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-vincenzo-capuano__pizza",
+      "restaurantId": "mumbai-vincenzo-capuano",
+      "dishId": "pizza",
+      "cityId": "mumbai",
+      "signatureItem": "Neapolitan pizza",
+      "why": "Run by a third-generation Neapolitan pizzaiolo.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-136",
+          "type": "blog",
+          "url": "https://www.timeout.com/mumbai/restaurants/vincenzo-capuano",
+          "title": "Time Out Mumbai: Vincenzo Capuano",
+          "summary": "Per search summary: Third-generation pizzaiolo and contemporary-pizza world champion; expectations run high.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-cincin__pizza",
+      "restaurantId": "mumbai-cincin",
+      "dishId": "pizza",
+      "cityId": "mumbai",
+      "signatureItem": "Wood-fired pizza",
+      "why": "BKC; thin crust with a light char.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-137",
+          "type": "blog",
+          "url": "https://curlytales.com/web-stories/6-best-neapolitan-pizzas-in-mumbai-curly-tales",
+          "title": "Curly Tales: 6 Best Neapolitan Pizzas in Mumbai",
+          "summary": "Per search summary: CinCin's wood-fired pies have a thin crust with a slight char. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-pizzaneo__pizza",
+      "restaurantId": "mumbai-pizzaneo",
+      "dishId": "pizza",
+      "cityId": "mumbai",
+      "signatureItem": "Burrata pizza",
+      "why": "Kandivali East; Neapolitan on a street-food budget.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-138",
+          "type": "blog",
+          "url": "https://curlytales.com/india/food/neopolitan-pizza-on-mumbai-roads-pizzaneo-serves-burrata-bliss-with-street-food-vibes-in-kandivali/",
+          "title": "Curly Tales: PizzaNeo Serves Burrata Bliss in Kandivali",
+          "summary": "Per search summary: Neapolitan pizza from a wood-fired oven, street-food style.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-pizza-by-the-bay__pizza",
+      "restaurantId": "mumbai-pizza-by-the-bay",
+      "dishId": "pizza",
+      "cityId": "mumbai",
+      "signatureItem": "Pesto e Pollo, Margherita",
+      "why": "Marine Drive.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-139",
+          "type": "blog",
+          "url": "https://homegrown.co.in/homegrown-explore/the-8-best-places-to-get-artisanal-pizzas-in-mumbai",
+          "title": "Homegrown: The 8 Best Places for Artisanal Pizza in Mumbai",
+          "summary": "Per search summary: Pizza By The Bay's Pesto e Pollo and Margherita recommended as genuine Neapolitan.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "1441 Pizzeria",
+      "area": "",
+      "note": "Wood-fired oven centre stage.",
+      "source": "https://theculturetrip.com/asia/india/articles/1441-pizzeria-brings-authentic-wood-fired-pizzas-to-mumbai"
+    },
+    {
+      "name": "Queen Margherita's",
+      "area": "Malad",
+      "note": "8–10 seat pop-up; check it still runs.",
+      "source": "https://oteats.outlooktraveller.com/features/in-crust-we-trust-where-to-find-the-perfect-pizza-in-mumbai"
+    },
+    {
+      "name": "The Mad Pepperoni",
+      "area": "CBD Belapur (Navi Mumbai)",
+      "note": "Outside Mumbai proper.",
+      "source": "https://www.district.in/dining/mumbai/the-mad-pepperoni-cbd-belapur-navi-mumbai"
+    }
+  ]
+}

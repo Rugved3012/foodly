@@ -1,0 +1,234 @@
+{
+  "board": {
+    "cityId": "mumbai",
+    "dishId": "chicken-thali"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page, places outside Mumbai proper (Thane, Navi Mumbai) and places that may have closed are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "mumbai-purepur-kolhapur",
+      "name": "Purepur Kolhapur",
+      "cityId": "mumbai",
+      "area": "Dadar",
+      "mapsQuery": "Purepur Kolhapur, Dadar, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "kolhapuri"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-chaitanya",
+      "name": "Chaitanya",
+      "cityId": "mumbai",
+      "area": "Dadar",
+      "mapsQuery": "Chaitanya, Dadar, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "malvani"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-satkar-goregaon",
+      "name": "Satkar Rice Plate House",
+      "cityId": "mumbai",
+      "area": "Goregaon East",
+      "mapsQuery": "Satkar Rice Plate House, Goregaon East, Mumbai",
+      "kind": "restaurant",
+      "socials": [
+        {
+          "platform": "other",
+          "url": "https://www.district.in/dining/mumbai/satkar-rice-plate-house-goregaon-east",
+          "official": false,
+          "label": "District listing"
+        }
+      ],
+      "photos": [],
+      "tags": [
+        "malvani",
+        "thali"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-maasoli",
+      "name": "Maasoli",
+      "cityId": "mumbai",
+      "area": "Byculla",
+      "mapsQuery": "Maasoli, Byculla, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "malvani"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-jps-lunch-home",
+      "name": "JP's Lunch Home",
+      "cityId": "mumbai",
+      "mapsQuery": "JP's Lunch Home, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "malvani"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "mumbai-purepur-kolhapur__chicken-thali",
+      "restaurantId": "mumbai-purepur-kolhapur",
+      "dishId": "chicken-thali",
+      "cityId": "mumbai",
+      "signatureItem": "Chicken Dhangari thali",
+      "why": "Dadar Kolhapuri thali specialist.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-51",
+          "type": "news",
+          "url": "https://www.lonelyplanet.com/pois/1553919",
+          "title": "Lonely Planet: Purepur Kolhapur",
+          "summary": "Per search summary: Described as a Kolhapuri thali specialist in Dadar.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-mum-20261205-52",
+          "type": "blog",
+          "url": "https://homegrown.co.in/homegrown-explore/where-to-get-8-of-mumbais-most-satisfying-chicken-mutton-thalis",
+          "title": "Homegrown: 8 of Mumbai's Most Satisfying Chicken & Mutton Thalis",
+          "summary": "Per search summary: Purepur Kolhapur's Chicken Dhangari thali recommended. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-chaitanya__chicken-thali",
+      "restaurantId": "mumbai-chaitanya",
+      "dishId": "chicken-thali",
+      "cityId": "mumbai",
+      "signatureItem": "Malvani chicken thali",
+      "why": "Dadar Malvani house with an international review.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-53",
+          "type": "news",
+          "url": "https://theinfatuation.com/mumbai/reviews/chaitanya",
+          "title": "The Infatuation: Chaitanya review",
+          "summary": "Per search summary: The Infatuation reviews Chaitanya in Dadar for Malvani food.",
+          "sentiment": "positive",
+          "dishSpecific": false,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-satkar-goregaon__chicken-thali",
+      "restaurantId": "mumbai-satkar-goregaon",
+      "dishId": "chicken-thali",
+      "cityId": "mumbai",
+      "signatureItem": "Kombdi vade / chicken thali",
+      "why": "Goregaon East Malvani thali house, called the 'gold standard'.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-54",
+          "type": "blog",
+          "url": "https://www.district.in/dining/mumbai/satkar-rice-plate-house-goregaon-east",
+          "title": "District: Satkar Rice Plate House, Goregaon East",
+          "summary": "Per search summary: Called the gold standard for Malvani thali, with kombdi vada and fish, prawn and egg thalis.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-maasoli__chicken-thali",
+      "restaurantId": "mumbai-maasoli",
+      "dishId": "chicken-thali",
+      "cityId": "mumbai",
+      "signatureItem": "Malvani chicken thali",
+      "why": "Byculla Malvani restaurant.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-55",
+          "type": "blog",
+          "url": "https://lbb.in/mumbai/maharashtrian-thali-mumbai",
+          "title": "LBB Mumbai: Maharashtrian Thali in Mumbai",
+          "summary": "Per search summary: Maasoli in Byculla listed for Malvani thalis. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-jps-lunch-home__chicken-thali",
+      "restaurantId": "mumbai-jps-lunch-home",
+      "dishId": "chicken-thali",
+      "cityId": "mumbai",
+      "signatureItem": "Chicken fry thali",
+      "why": "Known for chicken fry.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-56",
+          "type": "blog",
+          "url": "https://www.district.in/blog/maharashtrian-thalis-in-mumbai",
+          "title": "District: Maharashtrian Thalis in Mumbai",
+          "summary": "Per search summary: JP's Lunch Home recommended for its chicken fry. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Khat N Ghat",
+      "area": "Thane",
+      "note": "Recommended for chicken thali, but it is in Thane.",
+      "source": "https://homegrown.co.in/homegrown-explore/where-to-get-8-of-mumbais-most-satisfying-chicken-mutton-thalis"
+    }
+  ]
+}

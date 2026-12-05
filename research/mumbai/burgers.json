@@ -1,0 +1,230 @@
+{
+  "board": {
+    "cityId": "mumbai",
+    "dishId": "burgers"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page, places outside Mumbai proper (Thane, Navi Mumbai) and places that may have closed are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "mumbai-veronicas",
+      "name": "Veronica's",
+      "cityId": "mumbai",
+      "area": "Bandra West",
+      "mapsQuery": "Veronica's, Bandra West, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "burgers"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-jimis",
+      "name": "Jimis Burger",
+      "cityId": "mumbai",
+      "mapsQuery": "Jimis Burger, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "burgers",
+        "smash"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-woodside-inn",
+      "name": "Woodside Inn",
+      "cityId": "mumbai",
+      "mapsQuery": "Woodside Inn, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "american",
+        "bar"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-hearsh-bakery",
+      "name": "Hearsh Bakery",
+      "cityId": "mumbai",
+      "mapsQuery": "Hearsh Bakery, Mumbai",
+      "kind": "bakery",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "burgers",
+        "budget"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-mad-about-burgers",
+      "name": "Mad About Burgers",
+      "cityId": "mumbai",
+      "mapsQuery": "Mad About Burgers, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "burgers"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "mumbai-veronicas__burgers",
+      "restaurantId": "mumbai-veronicas",
+      "dishId": "burgers",
+      "cityId": "mumbai",
+      "signatureItem": "Smash burger",
+      "why": "The name that 'consistently comes up' for best burger in Mumbai.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-129",
+          "type": "blog",
+          "url": "https://oteats.outlooktraveller.com/features/craving-a-burger-these-are-the-best-ones-to-devour-in-mumbai",
+          "title": "Outlook Traveller: Craving a Burger? The Best Ones in Mumbai (Dec 2025)",
+          "summary": "Per search summary: If one place consistently comes up for the best burger in Mumbai, it's Veronica's.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2025-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-jimis__burgers",
+      "restaurantId": "mumbai-jimis",
+      "dishId": "burgers",
+      "cityId": "mumbai",
+      "signatureItem": "Smash burger",
+      "why": "Praised for smash patties and soft buns.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-130",
+          "type": "blog",
+          "url": "https://oteats.outlooktraveller.com/features/craving-a-burger-these-are-the-best-ones-to-devour-in-mumbai",
+          "title": "Outlook Traveller: Craving a Burger? The Best Ones in Mumbai (Dec 2025)",
+          "summary": "Per search summary: Jimis praised for smash-style patties and soft buns.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2025-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-woodside-inn__burgers",
+      "restaurantId": "mumbai-woodside-inn",
+      "dishId": "burgers",
+      "cityId": "mumbai",
+      "signatureItem": "Classic burger",
+      "why": "American comfort-food bar.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-131",
+          "type": "blog",
+          "url": "https://oteats.outlooktraveller.com/features/craving-a-burger-these-are-the-best-ones-to-devour-in-mumbai",
+          "title": "Outlook Traveller: Craving a Burger? The Best Ones in Mumbai (Dec 2025)",
+          "summary": "Per search summary: Woodside Inn recognised for American comfort food.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2025-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-hearsh-bakery__burgers",
+      "restaurantId": "mumbai-hearsh-bakery",
+      "dishId": "burgers",
+      "cityId": "mumbai",
+      "signatureItem": "Budget burgers",
+      "why": "Short, cheap menu; long-time cult favourite.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-132",
+          "type": "blog",
+          "url": "https://theculturetrip.com/asia/india/articles/the-best-burger-joints-in-mumbai",
+          "title": "Culture Trip: The Best Burger Joints in Mumbai",
+          "summary": "Per search summary: Hearsh Bakery called one of the most sought-after burger joints, with a short inexpensive menu.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-mad-about-burgers__burgers",
+      "restaurantId": "mumbai-mad-about-burgers",
+      "dishId": "burgers",
+      "cityId": "mumbai",
+      "signatureItem": "Build-your-own burger",
+      "why": "You pick the bun.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-133",
+          "type": "blog",
+          "url": "https://popxo.com/2019/08/best-restaurants-for-burgers-in-mumbai",
+          "title": "POPxo: Best Restaurants for Burgers in Mumbai (2019)",
+          "summary": "Per search summary: Mad About Burgers lets you choose your bun.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2019-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "OMG Burger (Cafe Universal)",
+      "area": "",
+      "note": "Teriyaki and peri peri burgers; open late. LBB page not opened.",
+      "source": "https://lbb.in/delhi/mumbai-best-burgers"
+    },
+    {
+      "name": "Howra Burger",
+      "area": "",
+      "note": "20+ burgers.",
+      "source": "https://travenix.com/?p=7431"
+    },
+    {
+      "name": "Drip Burgers",
+      "area": "Airoli (Navi Mumbai)",
+      "note": "Outside Mumbai proper.",
+      "source": "https://www.eazydiner.com/food-trends/best-burgers-in-mumbai"
+    }
+  ]
+}

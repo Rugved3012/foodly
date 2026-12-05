@@ -1,0 +1,232 @@
+{
+  "board": {
+    "cityId": "mumbai",
+    "dishId": "pav-bhaji"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page, places outside Mumbai proper (Thane, Navi Mumbai) and places that may have closed are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "mumbai-amar-juice",
+      "name": "Amar Juice Centre",
+      "cityId": "mumbai",
+      "area": "Vile Parle West",
+      "mapsQuery": "Amar Juice Centre, Vile Parle West, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-sukh-sagar",
+      "name": "Sukh Sagar",
+      "cityId": "mumbai",
+      "area": "Chowpatty",
+      "mapsQuery": "Sukh Sagar, Chowpatty, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street",
+        "veg"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-sadguru-pav-bhaji",
+      "name": "Sadguru",
+      "cityId": "mumbai",
+      "area": "Chembur (opposite the station)",
+      "mapsQuery": "Sadguru, Chembur, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-gypsy-corner",
+      "name": "Gypsy Corner",
+      "cityId": "mumbai",
+      "area": "Shivaji Park (Dadar)",
+      "mapsQuery": "Gypsy Corner, Shivaji Park, Mumbai",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "mumbai-sardar-pav-bhaji__pav-bhaji",
+      "restaurantId": "mumbai-sardar-pav-bhaji",
+      "dishId": "pav-bhaji",
+      "cityId": "mumbai",
+      "signatureItem": "Butter pav bhaji",
+      "why": "Tardeo's butter-drenched pav bhaji.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-16",
+          "type": "blog",
+          "url": "https://www.slurrp.com/article/best-pav-bhaji-places-in-mumbai-1636378798985",
+          "title": "Slurrp: Best Pav Bhaji Places in Mumbai",
+          "summary": "Per search summary: Sardar in Tardeo known for its butter-heavy pav bhaji. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2021-01-01",
+          "verified": false
+        },
+        {
+          "id": "ev-mum-20261205-17",
+          "type": "blog",
+          "url": "https://theculturetrip.com/asia/india/articles/mumbais-favorite-food-tastiest-pav-bhaji-spots-in-the-city",
+          "title": "Culture Trip: Tastiest Pav Bhaji Spots in the City",
+          "summary": "Per search summary: Sardar Pav Bhaji named among Mumbai's tastiest spots. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-amar-juice__pav-bhaji",
+      "restaurantId": "mumbai-amar-juice",
+      "dishId": "pav-bhaji",
+      "cityId": "mumbai",
+      "signatureItem": "Black masala pav bhaji",
+      "why": "Vile Parle juice centre famous for pav bhaji, including a black masala version.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-18",
+          "type": "blog",
+          "url": "https://www.thebetterindia.com/339929/mumbai-best-pav-bhaji-places-to-eat-restaurants-amar-juice-centre-sukh-sagar-sadguru-achija/",
+          "title": "The Better India: 8 Legendary Pav Bhaji Places in Mumbai",
+          "summary": "Per search summary: Amar Juice Centre named among Mumbai's legendary pav bhaji spots.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-sukh-sagar__pav-bhaji",
+      "restaurantId": "mumbai-sukh-sagar",
+      "dishId": "pav-bhaji",
+      "cityId": "mumbai",
+      "signatureItem": "Pav bhaji",
+      "why": "Chowpatty name on the 'legendary' list.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-19",
+          "type": "blog",
+          "url": "https://www.thebetterindia.com/339929/mumbai-best-pav-bhaji-places-to-eat-restaurants-amar-juice-centre-sukh-sagar-sadguru-achija/",
+          "title": "The Better India: 8 Legendary Pav Bhaji Places in Mumbai",
+          "summary": "Per search summary: Sukh Sagar named among Mumbai's legendary pav bhaji spots.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-sadguru-pav-bhaji__pav-bhaji",
+      "restaurantId": "mumbai-sadguru-pav-bhaji",
+      "dishId": "pav-bhaji",
+      "cityId": "mumbai",
+      "signatureItem": "Pav bhaji",
+      "why": "Chembur, opposite the station.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-20",
+          "type": "blog",
+          "url": "https://www.thebetterindia.com/339929/mumbai-best-pav-bhaji-places-to-eat-restaurants-amar-juice-centre-sukh-sagar-sadguru-achija/",
+          "title": "The Better India: 8 Legendary Pav Bhaji Places in Mumbai",
+          "summary": "Per search summary: Sadguru in Chembur named among Mumbai's legendary pav bhaji spots.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "mumbai-gypsy-corner__pav-bhaji",
+      "restaurantId": "mumbai-gypsy-corner",
+      "dishId": "pav-bhaji",
+      "cityId": "mumbai",
+      "signatureItem": "Pav bhaji",
+      "why": "Shivaji Park favourite.",
+      "evidence": [
+        {
+          "id": "ev-mum-20261205-21",
+          "type": "blog",
+          "url": "https://lbb.in/mumbai/best-pav-bhajis-in-mumbai",
+          "title": "LBB Mumbai: Best Pav Bhajis in Mumbai",
+          "summary": "Per search summary: Gypsy Corner near Shivaji Park listed for pav bhaji. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Cannon Pav Bhaji",
+      "area": "Near CSMT",
+      "note": "Open very late (to ~5am per one list); sources disagree on the exact location.",
+      "source": "https://homegrown.co.in/homegrown-explore/mumbai-visit-these-8-places-for-the-best-damn-pav-bhaji-in-town"
+    },
+    {
+      "name": "Shiv Sagar",
+      "area": "",
+      "note": "Chain; named in lists.",
+      "source": "https://www.slurrp.com/article/best-pav-bhaji-places-in-mumbai-1636378798985"
+    },
+    {
+      "name": "Bhagwati Pav Bhaji",
+      "area": "Borivali",
+      "note": "Named once.",
+      "source": "https://lbb.in/mumbai/best-pav-bhajis-in-mumbai"
+    },
+    {
+      "name": "Anand Stall",
+      "area": "Near Mithibai College",
+      "note": "Also on the vada pav board; pav bhaji mentions are thin.",
+      "source": "https://homegrown.co.in/homegrown-explore/mumbai-visit-these-8-places-for-the-best-damn-pav-bhaji-in-town"
+    }
+  ]
+}

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { getRanking } from "@/lib/data";
+import { BOARD_SIZE } from "@/config/ranking";
 import { RankBoard } from "@/components/RankBoard";
 import { DishThumb } from "@/components/DishCards";
 import { BucketDishButton } from "@/components/BucketDishButton";
@@ -15,7 +16,7 @@ export async function generateMetadata({ params }: PageProps<"/[city]/[dish]">):
 
 export default async function DishPage({ params }: PageProps<"/[city]/[dish]">) {
   const p = await params;
-  const { city, dish, ranked } = await getRanking(p.city, p.dish);
+  const { city, dish, ranked, contenders } = await getRanking(p.city, p.dish);
   if (!city || !dish) notFound();
 
   return (
@@ -36,7 +37,19 @@ export default async function DishPage({ params }: PageProps<"/[city]/[dish]">) 
       </header>
 
       {ranked.length ? (
-        <RankBoard ranked={ranked} dish={dish} cityId={city.id} />
+        <>
+          <RankBoard ranked={ranked} dish={dish} cityId={city.id} />
+          <p className="text-center text-sm text-ink-soft">
+            {ranked.length < BOARD_SIZE
+              ? `Only ${ranked.length} place${ranked.length === 1 ? "" : "s"} with evidence so far. The board holds up to ${BOARD_SIZE}.`
+              : contenders
+                ? `Top ${BOARD_SIZE} only. ${contenders} more contender${contenders === 1 ? " is" : "s are"} still collecting evidence.`
+                : `Top ${BOARD_SIZE}.`}{" "}
+            <Link href={`/submit?city=${city.id}&dish=${dish.id}`} className="font-bold underline">
+              Know a better one?
+            </Link>
+          </p>
+        </>
       ) : (
         <div className="sticker grid place-items-center gap-3 p-10 text-center">
           <span className="text-6xl">🐘💤</span>

@@ -2,6 +2,7 @@ import "server-only";
 import { getRepo } from "./repo";
 import { rankListings, type RankedListing } from "./ranking";
 import type { City, Database, Dish, Restaurant } from "./types";
+import { BOARD_SIZE } from "@/config/ranking";
 
 export async function db(): Promise<Database> {
   return getRepo().snapshot();
@@ -23,7 +24,7 @@ export async function getCityDishes(cityId: string): Promise<DishSummary[]> {
   return d.dishes.map((dish) => {
     const listings = d.listings.filter((l) => l.cityId === cityId && l.dishId === dish.id);
     const ranked = rankListings(listings, d.restaurants, cfg);
-    return { ...dish, count: listings.length, topPick: ranked[0]?.restaurant.name };
+    return { ...dish, count: Math.min(listings.length, BOARD_SIZE), topPick: ranked[0]?.restaurant.name };
   });
 }
 
@@ -31,13 +32,16 @@ export async function getRanking(cityId: string, dishId: string): Promise<{
   city?: City;
   dish?: Dish;
   ranked: RankedListing[];
+  /** Ranked below the top BOARD_SIZE: kept in the data, not shown on the board. */
+  contenders: number;
 }> {
   const d = await db();
   const cfg = await getRepo().getRankingConfig();
   const city = d.cities.find((c) => c.id === cityId);
   const dish = d.dishes.find((x) => x.id === dishId);
   const listings = d.listings.filter((l) => l.cityId === cityId && l.dishId === dishId);
-  return { city, dish, ranked: rankListings(listings, d.restaurants, cfg) };
+  const all = rankListings(listings, d.restaurants, cfg);
+  return { city, dish, ranked: all.slice(0, BOARD_SIZE), contenders: Math.max(0, all.length - BOARD_SIZE) };
 }
 
 /** All ranked listings in a city, across dishes (for Hidden Gem mode, roulette, explorer). */
@@ -47,7 +51,7 @@ export async function getCityBoard(cityId: string) {
   const out: (RankedListing & { dish: Dish })[] = [];
   for (const dish of d.dishes) {
     const listings = d.listings.filter((l) => l.cityId === cityId && l.dishId === dish.id);
-    for (const r of rankListings(listings, d.restaurants, cfg)) out.push({ ...r, dish });
+    for (const r of rankListings(listings, d.restaurants, cfg).slice(0, BOARD_SIZE)) out.push({ ...r, dish });
   }
   return out;
 }
@@ -68,7 +72,8 @@ export async function getRestaurant(id: string) {
         d.restaurants,
         cfg,
       );
-      return { dish, entry: board.find((b) => b.listing.id === l.id)!, of: board.length };
+      const entry = board.find((b) => b.listing.id === l.id)!;
+      return { dish, entry, of: Math.min(board.length, BOARD_SIZE), onBoard: entry.rank <= BOARD_SIZE };
     });
   return { restaurant, city, boards };
 }
@@ -102,7 +107,7 @@ export async function search(q: string, cityId?: string): Promise<SearchHit[]> {
   for (const dish of d.dishes) {
     const s = Math.max(match(dish.name), ...(dish.aliases ?? []).map(match));
     if (s) {
-      const count = d.listings.filter((l) => l.cityId === city && l.dishId === dish.id).length;
+      const count = Math.min(BOARD_SIZE, d.listings.filter((l) => l.cityId === city && l.dishId === dish.id).length);
       hits.push({
         kind: "dish",
         id: dish.id,

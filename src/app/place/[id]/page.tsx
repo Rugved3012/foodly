@@ -30,9 +30,8 @@ export default async function PlacePage({ params }: PageProps<"/place/[id]">) {
   const data = await getRestaurant((await params).id);
   if (!data) notFound();
   const { restaurant: r, city, boards } = data;
-  const best = [...boards].sort((a, b) => a.entry.rank - b.entry.rank)[0];
-
-  const top = [...boards].sort((a, b) => a.entry.rank - b.entry.rank);
+  const top = [...boards].sort((a, b) => Number(b.onBoard) - Number(a.onBoard) || a.entry.rank - b.entry.rank);
+  const best = top[0];
   const embeds = r.embeds ?? [];
   const official = r.socials.filter((x) => x.official);
   const listings = r.socials.filter((x) => !x.official);
@@ -56,7 +55,7 @@ export default async function PlacePage({ params }: PageProps<"/place/[id]">) {
               <Link href={`/${city.id}`} className="underline">{city.name}</Link> / {r.name}
             </nav>
             <div className="flex flex-wrap gap-2">
-              {top.slice(0, 3).map(({ dish, entry }) => (
+              {top.filter((b) => b.onBoard).slice(0, 3).map(({ dish, entry }) => (
                 <Link key={dish.id} href={`/${city.id}/${dish.id}`} className="chip !border-chocolate !bg-mustard !text-chocolate">
                   🏆 #{entry.rank} for {dish.name} in {city.name}
                 </Link>
@@ -119,13 +118,13 @@ export default async function PlacePage({ params }: PageProps<"/place/[id]">) {
               <p className="eyebrow">What to order</p>
               <h2 className="display mb-4 text-4xl">The plates that put it on the map</h2>
               <div className="grid gap-4 sm:grid-cols-2">
-                {top.map(({ dish, entry, of }) => (
+                {top.map(({ dish, entry, of, onBoard }) => (
                   <Link key={dish.id} href={`/${city.id}/${dish.id}`} className="sticker group space-y-3 p-4 transition hover:-translate-y-1">
                     <div className="flex items-start gap-3">
                       <span className="grid size-12 shrink-0 place-items-center rounded-xl border-[3px] border-line text-2xl" style={{ background: dish.accent }}>{dish.glyph}</span>
                       <div className="min-w-0 flex-1">
                         <p className="display text-xl group-hover:text-tomato">{entry.listing.signatureItem}</p>
-                        <p className="text-xs font-semibold text-ink-soft">#{entry.rank} of {of} · {dish.name} · {entry.label.emoji} {entry.label.title}{entry.label.provisional ? " (provisional)" : ""}</p>
+                        <p className="text-xs font-semibold text-ink-soft">{onBoard ? `#${entry.rank} of ${of}` : "Contender (outside the top 5)"} · {dish.name} · {entry.label.emoji} {entry.label.title}{entry.label.provisional ? " (provisional)" : ""}</p>
                       </div>
                       <ScoreRing score={entry.score} size={48} />
                     </div>

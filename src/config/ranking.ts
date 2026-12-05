@@ -42,6 +42,9 @@ export const DEFAULT_RANKING: RankingConfig = {
   confidence: { high: 0.7, medium: 0.4 },
 };
 
+/** Each dish board shows at most this many places. Places ranked lower stay in the data as contenders. */
+export const BOARD_SIZE = 5;
+
 export const SIGNAL_LABELS: Record<keyof RankingWeights, string> = {
   dishSpecific: "Dish-specific shout-outs",
   consistency: "Consistently loved",

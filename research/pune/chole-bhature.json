@@ -1,0 +1,233 @@
+{
+  "board": {
+    "cityId": "pune",
+    "dishId": "chole-bhature"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "pune-mona-foods",
+      "name": "Mona Foods",
+      "cityId": "pune",
+      "area": "MG Road (Camp)",
+      "mapsQuery": "Mona Foods, MG Road, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "legend"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-cream-centre",
+      "name": "Cream Centre",
+      "cityId": "pune",
+      "area": "Phoenix Market City (Viman Nagar)",
+      "mapsQuery": "Cream Centre, Phoenix Market City, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "veg"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-pink-turbann",
+      "name": "Pink Turbann",
+      "cityId": "pune",
+      "area": "Aundh",
+      "mapsQuery": "Pink Turbann, Aundh, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "north-indian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-haryana-handi",
+      "name": "Haryana Handi",
+      "cityId": "pune",
+      "area": "Viman Nagar",
+      "mapsQuery": "Haryana Handi, Viman Nagar, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "north-indian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "pune-mona-foods__chole-bhature",
+      "restaurantId": "pune-mona-foods",
+      "dishId": "chole-bhature",
+      "cityId": "pune",
+      "signatureItem": "Classic chole bhature",
+      "why": "One of Pune's oldest spots for it, cheap and long-loved.",
+      "evidence": [
+        {
+          "id": "ev-20261205-23",
+          "type": "blog",
+          "url": "https://curlytales.com/best-chole-bhature-places-in-pune/amp/",
+          "title": "Curly Tales: 10 Best Chole Bhature Places In Pune (2020)",
+          "summary": "Per search summary: Mona Foods (Camp, MG Road) 'is famous for its delicious classic chole bhaturas which has bewitched Pune since ages'. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2020-01-01",
+          "verified": false
+        },
+        {
+          "id": "ev-20261205-24",
+          "type": "blog",
+          "url": "https://lbb.in/pune/best-chole-bhature-pune",
+          "title": "LBB Pune: Breakfast Or A Snack? The Best Chole Bhature In Pune",
+          "summary": "Per search summary: Mona Foods named as a long-standing favourite. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-cream-centre__chole-bhature",
+      "restaurantId": "pune-cream-centre",
+      "dishId": "chole-bhature",
+      "cityId": "pune",
+      "signatureItem": "Chole bhature",
+      "why": "One list puts it at the top: the dish most of its customers order.",
+      "evidence": [
+        {
+          "id": "ev-20261205-25",
+          "type": "blog",
+          "url": "https://curlytales.com/best-chole-bhature-places-in-pune-2/amp/",
+          "title": "Curly Tales: 8 Best Chole Bhature Places In Pune (2020)",
+          "summary": "Per search summary: Cream Centre (Phoenix Market City): 'their chole bhature is the best and is ordered by a majority of their customers'. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2020-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-wadeshwar__chole-bhature",
+      "restaurantId": "pune-wadeshwar",
+      "dishId": "chole-bhature",
+      "cityId": "pune",
+      "signatureItem": "Chole bhature",
+      "why": "Better known for South Indian, but its chole bhature is called 'a class apart'.",
+      "evidence": [
+        {
+          "id": "ev-20261205-26",
+          "type": "blog",
+          "url": "https://curlytales.com/best-chole-bhature-places-in-pune/amp/",
+          "title": "Curly Tales: 10 Best Chole Bhature Places In Pune (2020)",
+          "summary": "Per search summary: Wadeshwar's chole bhature described as 'a class apart'. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2020-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-pink-turbann__chole-bhature",
+      "restaurantId": "pune-pink-turbann",
+      "dishId": "chole-bhature",
+      "cityId": "pune",
+      "signatureItem": "Chole bhature",
+      "why": "Fluffy bhatura, flavourful chole.",
+      "evidence": [
+        {
+          "id": "ev-20261205-27",
+          "type": "blog",
+          "url": "https://lbb.in/pune/best-chole-bhature-pune",
+          "title": "LBB Pune: Breakfast Or A Snack? The Best Chole Bhature In Pune",
+          "summary": "Per search summary: Pink Turbann (Aundh): 'the Bhatura is fluffy and the Chole is really flavoursome'. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-haryana-handi__chole-bhature",
+      "restaurantId": "pune-haryana-handi",
+      "dishId": "chole-bhature",
+      "cityId": "pune",
+      "signatureItem": "Paneer chole bhature",
+      "why": "LBB's write-up puts its paneer chole bhature at the top of its order list.",
+      "evidence": [
+        {
+          "id": "ev-20261205-28",
+          "type": "blog",
+          "url": "https://lbb.in/pune/haryana-handi-viman-nagar",
+          "title": "LBB Pune: Chole Bhature, Bedmi Puri & More at Haryana Handi",
+          "summary": "Per search summary: 'At the top of our recommendation is Paneer Chole Bhature.'",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Darshan",
+      "area": "",
+      "note": "Big bhaturas, well-spiced chole per one list.",
+      "source": "https://curlytales.com/best-chole-bhature-places-in-pune/amp/"
+    },
+    {
+      "name": "Raju Uncle's Chole Bhature",
+      "area": "Bharati Vihar / Dhankawadi",
+      "note": "Popular with reviewers but one listing flags possible permanent closure. Confirm before adding.",
+      "source": "https://wanderlog.com/place/details/7473151/raju-uncles-chole-bhature"
+    },
+    {
+      "name": "Aaoji Khhaoji",
+      "area": "Multiple outlets",
+      "note": "Known for paneer/cheese variations.",
+      "source": "https://lbb.in/pune/best-chole-bhature-pune"
+    },
+    {
+      "name": "Nagpal's Chole Bhature",
+      "area": "Nigdi",
+      "note": "Listing page only.",
+      "source": "https://www.eazydiner.com/pune/nagpals-chole-bhature-nigdi-pune-701472"
+    }
+  ]
+}

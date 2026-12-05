@@ -1,0 +1,228 @@
+{
+  "board": {
+    "cityId": "pune",
+    "dishId": "tandoori-chicken"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "pune-taaareef",
+      "name": "Taaareef",
+      "cityId": "pune",
+      "area": "Aundh",
+      "mapsQuery": "Taaareef, Aundh, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "mughlai"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-kgn-xprs",
+      "name": "KGN Xprs",
+      "cityId": "pune",
+      "area": "FC Road (and other branches)",
+      "mapsQuery": "KGN Xprs, FC Road, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "mughlai"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05",
+      "costForTwo": {
+        "min": 300,
+        "max": 300,
+        "currency": "INR",
+        "basis": "editorial-estimate"
+      }
+    },
+    {
+      "id": "pune-desi-aroma",
+      "name": "Desi Aroma",
+      "cityId": "pune",
+      "area": "Multiple outlets",
+      "mapsQuery": "Desi Aroma, Multiple outlets, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "kebabs"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-punjab-grill",
+      "name": "Punjab Grill",
+      "cityId": "pune",
+      "area": "Viman Nagar; Wakad",
+      "mapsQuery": "Punjab Grill, Viman Nagar; Wakad, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "north-indian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "pune-george__tandoori-chicken",
+      "restaurantId": "pune-george",
+      "dishId": "tandoori-chicken",
+      "cityId": "pune",
+      "signatureItem": "Tandoori chicken (half or full)",
+      "why": "A Camp institution whose tandoori chicken uses an 'age-old homemade masala'.",
+      "evidence": [
+        {
+          "id": "ev-20261205-40",
+          "type": "blog",
+          "url": "https://curlytales.com/best-tandoori-chicken-places-in-pune/amp/",
+          "title": "Curly Tales: 12 Best Tandoori Chicken Places In Pune (2020)",
+          "summary": "Per search summary: George Restaurant (Camp): tandoori chicken in full and half portions, made with their 'special age-old homemade masala'; Mughlai tandoori chicken also noted.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2020-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-taaareef__tandoori-chicken",
+      "restaurantId": "pune-taaareef",
+      "dishId": "tandoori-chicken",
+      "cityId": "pune",
+      "signatureItem": "Tandoori chicken",
+      "why": "Curly Tales' pick in Aundh.",
+      "evidence": [
+        {
+          "id": "ev-20261205-41",
+          "type": "blog",
+          "url": "https://curlytales.com/best-tandoori-chicken-places-in-pune/amp/",
+          "title": "Curly Tales: 12 Best Tandoori Chicken Places In Pune (2020)",
+          "summary": "Per search summary: Taaareef in Aundh recommended as a strong tandoori chicken pick.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2020-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-kgn-xprs__tandoori-chicken",
+      "restaurantId": "pune-kgn-xprs",
+      "dishId": "tandoori-chicken",
+      "cityId": "pune",
+      "signatureItem": "Tandoori chicken",
+      "why": "A reviewer calls it the best tandoori chicken in the city, and cheap.",
+      "evidence": [
+        {
+          "id": "ev-20261205-42",
+          "type": "blog",
+          "url": "https://lbb.in/pune/kgn-exprs-fc-road-to-31eff9/",
+          "title": "LBB Pune: KGN Xprs, FC Road (reader post)",
+          "summary": "Per search summary: Reviewer calls it the best tandoori chicken in the city, hardly ₹300 for two; another says the chicken is not dry.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-desi-aroma__tandoori-chicken",
+      "restaurantId": "pune-desi-aroma",
+      "dishId": "tandoori-chicken",
+      "cityId": "pune",
+      "signatureItem": "Tandoori chicken & kebabs",
+      "why": "In a kebab list as a place for tandoori chicken fans.",
+      "evidence": [
+        {
+          "id": "ev-20261205-43",
+          "type": "blog",
+          "url": "https://curlytales.com/best-kebab-places-in-pune/amp/",
+          "title": "Curly Tales: 13 Best Kebab Places In Pune (2019)",
+          "summary": "Per search summary: Desi Aroma featured as a place for tandoori chicken fans.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2019-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-punjab-grill__tandoori-chicken",
+      "restaurantId": "pune-punjab-grill",
+      "dishId": "tandoori-chicken",
+      "cityId": "pune",
+      "signatureItem": "Tandoori platters",
+      "why": "Included for tandoori dishes and kebabs.",
+      "evidence": [
+        {
+          "id": "ev-20261205-44",
+          "type": "blog",
+          "url": "https://curlytales.com/best-tandoori-chicken-places-in-pune/amp/",
+          "title": "Curly Tales: 12 Best Tandoori Chicken Places In Pune (2020)",
+          "summary": "Per search summary: Punjab Grill (Viman Nagar) included for tandoori dishes. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2020-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Reddy's Restaurant",
+      "area": "Wakad",
+      "note": "Described as known for tandoori and butter chicken; source page not pinned down.",
+      "source": "https://curlytales.com/best-tandoori-chicken-places-in-pune/amp/"
+    },
+    {
+      "name": "Kalinga Restaurant",
+      "area": "Erandwane",
+      "note": "Swiggy menu item only.",
+      "source": "https://www.swiggy.com/restaurants/kalinga-restaurant-and-bar-near-sharada-center-erandwane-pune-18827"
+    },
+    {
+      "name": "Jay Malhar Bhojanalay",
+      "area": "Dhayari",
+      "note": "Swiggy menu item only.",
+      "source": "https://www.swiggy.com/city/pune/jay-malhar-bhojanalay-dhayari-sinhgad-road-rest744754"
+    },
+    {
+      "name": "Ku-Kooch-Ku / Marrakesh (Deccan)",
+      "area": "",
+      "note": "Mentioned as other possibilities.",
+      "source": "https://curlytales.com/best-tandoori-chicken-places-in-pune/amp/"
+    }
+  ]
+}

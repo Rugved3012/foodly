@@ -1,0 +1,199 @@
+{
+  "board": {
+    "cityId": "pune",
+    "dishId": "jain-food"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "pune-bhagat-tarachand",
+      "name": "Bhagat Tarachand",
+      "cityId": "pune",
+      "mapsQuery": "Bhagat Tarachand, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "veg",
+        "jain-options"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-himmat-jain-bhojanshala",
+      "name": "Himmat Jain Bhojanshala",
+      "cityId": "pune",
+      "area": "Raviwar Peth",
+      "mapsQuery": "Himmat Jain Bhojanshala, Raviwar Peth, Pune",
+      "kind": "dining-hall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "jain",
+        "budget",
+        "unlimited"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-aura-cafe",
+      "name": "Aura Cafe",
+      "cityId": "pune",
+      "area": "Bibvewadi",
+      "mapsQuery": "Aura Cafe, Bibvewadi, Pune",
+      "kind": "cafe",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "veg",
+        "jain-options"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-jagruti-dining-hall",
+      "name": "Jagruti Dining Hall",
+      "cityId": "pune",
+      "area": "Budhwar Peth",
+      "mapsQuery": "Jagruti Dining Hall, Budhwar Peth, Pune",
+      "kind": "dining-hall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "veg",
+        "unlimited",
+        "jain-options"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "pune-bhagat-tarachand__jain-food",
+      "restaurantId": "pune-bhagat-tarachand",
+      "dishId": "jain-food",
+      "cityId": "pune",
+      "signatureItem": "Jain thali / Jain versions of the menu",
+      "why": "LBB calls it the best destination for Jain foodies.",
+      "evidence": [
+        {
+          "id": "ev-20261205-100",
+          "type": "blog",
+          "url": "https://lbb.in/pune/date-night-jain-food-options-well-help-make-picking-place-easier",
+          "title": "LBB Pune: Date Night But Only A Few Jain Food Options?",
+          "summary": "Per search summary: Bhagat Tarachand called 'the best destination for all Jain foodies'.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-himmat-jain-bhojanshala__jain-food",
+      "restaurantId": "pune-himmat-jain-bhojanshala",
+      "dishId": "jain-food",
+      "cityId": "pune",
+      "signatureItem": "Unlimited Jain meal",
+      "why": "Flat charge, unlimited homely Jain food.",
+      "evidence": [
+        {
+          "id": "ev-20261205-101",
+          "type": "blog",
+          "url": "https://yappe.in/maharashtra/pune/himmat-jain-bhojanshala/313630",
+          "title": "Yappe: Himmat Jain Bhojanshala (reviews)",
+          "summary": "Per search summary: Praised as affordable; a reviewer notes a flat charge for unlimited homely food.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-aura-cafe__jain-food",
+      "restaurantId": "pune-aura-cafe",
+      "dishId": "jain-food",
+      "cityId": "pune",
+      "signatureItem": "Jain cafe food",
+      "why": "A cafe built around veg and Jain options.",
+      "evidence": [
+        {
+          "id": "ev-20261205-102",
+          "type": "blog",
+          "url": "https://www.district.in/dining/pune/aura-cafe-eatery-boba-bibvewadi",
+          "title": "District: Aura Cafe, Bibvewadi",
+          "summary": "Per search summary: Described as 'a delightful heaven' for vegetarian and Jain culinary experiences.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-jagruti-dining-hall__jain-food",
+      "restaurantId": "pune-jagruti-dining-hall",
+      "dishId": "jain-food",
+      "cityId": "pune",
+      "signatureItem": "Jain thali on request",
+      "why": "Gujarati/Rajasthani dining hall with Jain options.",
+      "evidence": [
+        {
+          "id": "ev-20261205-103",
+          "type": "blog",
+          "url": "https://magicpin.in/Pune/Budhwar-Peth/Restaurant/Jagruti-Dining-Hall/store/83288",
+          "title": "magicpin: Jagruti Dining Hall, Budhwar Peth",
+          "summary": "Per search summary: Listed with Jain options (listing).",
+          "sentiment": "positive",
+          "dishSpecific": false,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Jain Bhojanshala",
+      "area": "",
+      "note": "Yappe reviewer: 'your go-to place in Pune for awesome Jain food'. Check if same as Himmat.",
+      "source": "https://yappe.in/maharashtra/pune/jain-bhojanshala/132732"
+    },
+    {
+      "name": "Sundaram Idli House (Jain)",
+      "area": "",
+      "note": "Restaurant Guru listing; idli and medu vada praised.",
+      "source": "https://restaurant-guru.in/Sundaram-Idli-House-Pune-4"
+    },
+    {
+      "name": "Hotel Maratheshahi",
+      "area": "Malwadi",
+      "note": "Swiggy listing with Jain food.",
+      "source": "https://swiggy.com/city/pune/jain-cuisine-restaurants"
+    },
+    {
+      "name": "Santé Spa Cuisine",
+      "area": "Koregaon Park; Baner",
+      "note": "Vegan; Swiggy blog lists Jain diners among its audience.",
+      "source": "https://blog.swiggy.com/order-food-online/best-vegan-restaurants-in-pune/"
+    }
+  ]
+}

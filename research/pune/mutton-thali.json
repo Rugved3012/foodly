@@ -1,0 +1,326 @@
+{
+  "board": {
+    "cityId": "pune",
+    "dishId": "mutton-thali"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "pune-umber",
+      "name": "Umber",
+      "cityId": "pune",
+      "area": "Karve Nagar",
+      "mapsQuery": "Umber, Karve Nagar, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "maharashtrian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-maratha-samrat",
+      "name": "Maratha Samrat",
+      "cityId": "pune",
+      "area": "Kothrud (and other branches)",
+      "mapsQuery": "Maratha Samrat, Kothrud, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "maharashtrian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-im-lion",
+      "name": "IM Lion",
+      "cityId": "pune",
+      "area": "Bavdhan",
+      "mapsQuery": "IM Lion, Bavdhan, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "maharashtrian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-ahilyadevi",
+      "name": "Ahilyadevi's Mutton Shop",
+      "cityId": "pune",
+      "area": "Katraj",
+      "mapsQuery": "Ahilyadevi's Mutton Shop, Katraj, Pune",
+      "kind": "khanawal",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "solapuri"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-jai-bhawani",
+      "name": "Hotel Jai Bhawani",
+      "cityId": "pune",
+      "area": "Khed Shivapur (highway)",
+      "mapsQuery": "Hotel Jai Bhawani, Khed Shivapur, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "maharashtrian",
+        "unlimited"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-sugrans-kolhapuri",
+      "name": "Sugran's Kolhapuri Non-Veg",
+      "cityId": "pune",
+      "area": "Sadashiv Peth",
+      "mapsQuery": "Sugran's Kolhapuri Non-Veg, Sadashiv Peth, Pune",
+      "kind": "khanawal",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "kolhapuri"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-sainath-khanaval",
+      "name": "Sainath Khanaval",
+      "cityId": "pune",
+      "area": "Sadashiv Peth",
+      "mapsQuery": "Sainath Khanaval, Sadashiv Peth, Pune",
+      "kind": "khanawal",
+      "socials": [
+        {
+          "platform": "other",
+          "url": "https://www.district.in/dining/pune/sainath-khanaval-sadashiv-peth",
+          "official": false,
+          "label": "District listing"
+        }
+      ],
+      "photos": [],
+      "tags": [
+        "maharashtrian",
+        "budget"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "pune-umber__mutton-thali",
+      "restaurantId": "pune-umber",
+      "dishId": "mutton-thali",
+      "cityId": "pune",
+      "signatureItem": "Mutton thali",
+      "why": "Several guides call it the best mutton thali in the city: slow-cooked mutton with a Marathi touch.",
+      "evidence": [
+        {
+          "id": "ev-20261205-50",
+          "type": "blog",
+          "url": "https://curlytales.com/an-insider-guide-to-punes-best-mutton-thalis/amp/",
+          "title": "Curly Tales: An Insider Guide To Pune's Best Mutton Thalis",
+          "summary": "Per search summary: Umber (Karve Nagar) called the best mutton thali in the city; slow-cooked mutton in a flavourful gravy with a Marathi touch. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-20261205-51",
+          "type": "blog",
+          "url": "https://www.eazydiner.com/food-trends/the-best-5-places-to-gorge-on-fiery-mutton-thalis-in-pune",
+          "title": "EazyDiner: Best Places to Gorge on Fiery Mutton Thalis in Pune",
+          "summary": "Per search summary: Umber listed among Pune's best mutton thalis. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-maratha-samrat__mutton-thali",
+      "restaurantId": "pune-maratha-samrat",
+      "dishId": "mutton-thali",
+      "cityId": "pune",
+      "signatureItem": "Mutton chops thali",
+      "why": "Known for its mutton chops thali.",
+      "evidence": [
+        {
+          "id": "ev-20261205-52",
+          "type": "blog",
+          "url": "https://curlytales.com/an-insider-guide-to-punes-best-mutton-thalis/amp/",
+          "title": "Curly Tales: An Insider Guide To Pune's Best Mutton Thalis",
+          "summary": "Per search summary: Maratha Samrat (Kothrud and other branches) known for its mutton chops thali; a reviewer calls it one of the best places for Maharashtrian food in Pune. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-im-lion__mutton-thali",
+      "restaurantId": "pune-im-lion",
+      "dishId": "mutton-thali",
+      "cityId": "pune",
+      "signatureItem": "Mutton vade thali",
+      "why": "Ragi vade dunked in thick mutton gravy.",
+      "evidence": [
+        {
+          "id": "ev-20261205-53",
+          "type": "blog",
+          "url": "https://www.eazydiner.com/food-trends/the-best-5-places-to-gorge-on-fiery-mutton-thalis-in-pune",
+          "title": "EazyDiner: Best Places to Gorge on Fiery Mutton Thalis in Pune",
+          "summary": "Per search summary: IM Lion (Bavdhan) known for its mutton vade thali, ragi vade dipped in thick mutton gravy. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-ahilyadevi__mutton-thali",
+      "restaurantId": "pune-ahilyadevi",
+      "dishId": "mutton-thali",
+      "cityId": "pune",
+      "signatureItem": "Solapuri mutton thali",
+      "why": "A local favourite for rustic Solapuri-style mutton.",
+      "evidence": [
+        {
+          "id": "ev-20261205-54",
+          "type": "blog",
+          "url": "https://lbb.in/pune/ahilyadevis-thali-restaurants-in-pune",
+          "title": "LBB Pune: Gorge On Solapuri Mutton Thali, One Of The Best In Pune",
+          "summary": "Per search summary: Ahilyadevi's (Katraj) is a local favourite for a Solapuri mutton thali with traditional rustic cooking.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-jai-bhawani__mutton-thali",
+      "restaurantId": "pune-jai-bhawani",
+      "dishId": "mutton-thali",
+      "cityId": "pune",
+      "signatureItem": "Unlimited mutton thali with bhakri & Indrayani rice",
+      "why": "The highway stop: all-you-can-eat mutton thalis on the way out of Pune.",
+      "evidence": [
+        {
+          "id": "ev-20261205-55",
+          "type": "blog",
+          "url": "https://www.district.in/dining/pune/hotel-jai-bhawani-shivapur",
+          "title": "District: Hotel Jai Bhawani, Shivapur",
+          "summary": "Per search summary: All-you-can-eat chicken and mutton thalis with bhakri and Indrayani rice; a popular highway stop.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-sugrans-kolhapuri__mutton-thali",
+      "restaurantId": "pune-sugrans-kolhapuri",
+      "dishId": "mutton-thali",
+      "cityId": "pune",
+      "signatureItem": "Kolhapuri mutton thali",
+      "why": "One of the 'non-veg galli' Kolhapuri spots named the best of the lot.",
+      "evidence": [
+        {
+          "id": "ev-20261205-56",
+          "type": "blog",
+          "url": "https://curlytales.com/an-insider-guide-to-punes-best-mutton-thalis/amp/",
+          "title": "Curly Tales: An Insider Guide To Pune's Best Mutton Thalis",
+          "summary": "Per search summary: Sugran's Kolhapuri, Gopi, Milan and Ashirwad described as the best of the lot, each serving flavourful mutton meals. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-sainath-khanaval__mutton-thali",
+      "restaurantId": "pune-sainath-khanaval",
+      "dishId": "mutton-thali",
+      "cityId": "pune",
+      "signatureItem": "Mutton thali",
+      "why": "Budget non-veg thalis with generous portions.",
+      "evidence": [
+        {
+          "id": "ev-20261205-57",
+          "type": "blog",
+          "url": "https://www.district.in/dining/pune/sainath-khanaval-sadashiv-peth",
+          "title": "District: Sainath Khanaval, Sadashiv Peth (diner reviews)",
+          "summary": "Per search summary: Budget-friendly non-veg thali place; reviewers say portions are generous.",
+          "sentiment": "positive",
+          "dishSpecific": false,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Gopi / Milan / Ashirwad",
+      "area": "Kolhapuri 'non-veg galli'",
+      "note": "Named together with Sugran's; need their own sources and locations.",
+      "source": "https://curlytales.com/an-insider-guide-to-punes-best-mutton-thalis/amp/"
+    },
+    {
+      "name": "Saguti Retreat",
+      "area": "Ravet",
+      "note": "Kolhapuri mutton with jowar bhakri, though better known for surmai thali.",
+      "source": "https://www.eazydiner.com/food-trends/the-best-5-places-to-gorge-on-fiery-mutton-thalis-in-pune"
+    },
+    {
+      "name": "Hotel Mavala Samrat",
+      "area": "",
+      "note": "LBB 'Greatest Of All Thalis' feature; not confirmed whether it is mutton-focused or related to Maratha Samrat.",
+      "source": "https://lbb.in/delhi/hotel-mavala-samrat-thali-pune"
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+{
+  "board": {
+    "cityId": "pune",
+    "dishId": "south-indian"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "pune-anna-idli",
+      "name": "Anna Idli",
+      "cityId": "pune",
+      "area": "Multiple outlets",
+      "mapsQuery": "Anna Idli, Multiple outlets, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "budget"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-bangalore-canteen",
+      "name": "Bangalore Canteen",
+      "cityId": "pune",
+      "area": "Karve Nagar",
+      "mapsQuery": "Bangalore Canteen, Karve Nagar, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "udupi"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-yenna-dosa",
+      "name": "Yenna Dosa",
+      "cityId": "pune",
+      "area": "Bibvewadi",
+      "mapsQuery": "Yenna Dosa, Bibvewadi, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-mutuswami",
+      "name": "Mutuswami",
+      "cityId": "pune",
+      "area": "Shivaji Nagar",
+      "mapsQuery": "Mutuswami, Shivaji Nagar, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "udupi"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-cafe-udupi",
+      "name": "Cafe Udupi",
+      "cityId": "pune",
+      "area": "Viman Nagar",
+      "mapsQuery": "Cafe Udupi, Viman Nagar, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "udupi"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-lakshmi-benne",
+      "name": "Lakshmi Benne House",
+      "cityId": "pune",
+      "area": "Erandwane",
+      "mapsQuery": "Lakshmi Benne House, Erandwane, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "benne-dosa"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-dvg-benne",
+      "name": "DVG Benne Dosa",
+      "cityId": "pune",
+      "area": "Kothrud",
+      "mapsQuery": "DVG Benne Dosa, Kothrud, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "benne-dosa"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "pune-vaishali__south-indian",
+      "restaurantId": "pune-vaishali",
+      "dishId": "south-indian",
+      "cityId": "pune",
+      "signatureItem": "Masala dosa, idli sambar, Mysore cheese masala dosa",
+      "why": "A long-standing FC Road institution for South Indian staples.",
+      "evidence": [
+        {
+          "id": "ev-20261205-83",
+          "type": "blog",
+          "url": "https://www.happycow.net/reviews/vaishali-pune-13917",
+          "title": "HappyCow: Vaishali, Pune (reviews)",
+          "summary": "Per search summary: Reviewers call it a long-standing institution known for masala dosa, idli sambar and uttapam.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-20261205-84",
+          "type": "blog",
+          "url": "https://curlytales.com/best-dosa-places-in-pune/amp/",
+          "title": "Curly Tales: 8 Best Dosa Places In Pune (2019)",
+          "summary": "Per search summary: Vaishali's Mysore cheese masala dosa praised. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2019-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-rupali__south-indian",
+      "restaurantId": "pune-rupali",
+      "dishId": "south-indian",
+      "cityId": "pune",
+      "signatureItem": "Dosa & idli",
+      "why": "Named alongside Vaishali as a long-time FC Road go-to.",
+      "evidence": [
+        {
+          "id": "ev-20261205-85",
+          "type": "blog",
+          "url": "https://lbb.in/pune/south-indian-restaurants",
+          "title": "LBB Pune: South Indian Restaurants",
+          "summary": "Per search summary: Vaishali and Roopali on FC Road named as long-time go-to spots. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-wadeshwar__south-indian",
+      "restaurantId": "pune-wadeshwar",
+      "dishId": "south-indian",
+      "cityId": "pune",
+      "signatureItem": "Ghee idli, Mysore dosa",
+      "why": "Ghee idli and Mysore dosa are the must-haves.",
+      "evidence": [
+        {
+          "id": "ev-20261205-86",
+          "type": "blog",
+          "url": "https://curlytales.com/best-dosa-places-in-pune/amp/",
+          "title": "Curly Tales: 8 Best Dosa Places In Pune (2019)",
+          "summary": "Per search summary: Wadeshwar recommended for ghee idli and Mysore dosa (also ghee dosa, pav bhaji). (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2019-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-anna-idli__south-indian",
+      "restaurantId": "pune-anna-idli",
+      "dishId": "south-indian",
+      "cityId": "pune",
+      "signatureItem": "Loni dosa, ragi dosa",
+      "why": "Budget chain with sada, loni and ragi dosas.",
+      "evidence": [
+        {
+          "id": "ev-20261205-87",
+          "type": "blog",
+          "url": "https://lbb.in/pune/best-dosa-in-pune",
+          "title": "LBB Pune: These Are The Best Dosas In Town",
+          "summary": "Per search summary: Anna Idli: multiple outlets, budget menu; sada dosa, loni dosa and ragi dosa. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-bangalore-canteen__south-indian",
+      "restaurantId": "pune-bangalore-canteen",
+      "dishId": "south-indian",
+      "cityId": "pune",
+      "signatureItem": "Ghee masala dosa, ghee podi thatte idli",
+      "why": "A reviewer calls the ghee masala dosa and podi thatte idli must-tries; one recent review complained about the batter.",
+      "evidence": [
+        {
+          "id": "ev-20261205-88",
+          "type": "blog",
+          "url": "https://www.district.in/dining/pune/bangalore-canteen-1-karve-nagar",
+          "title": "District: Bangalore Canteen, Karve Nagar (diner reviews)",
+          "summary": "Per search summary: 'The Ghee Masala Dosa and Ghee Podi Thatte Idli are absolute must-tries'; one recent review complained of over-fermented batter.",
+          "sentiment": "mixed",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-yenna-dosa__south-indian",
+      "restaurantId": "pune-yenna-dosa",
+      "dishId": "south-indian",
+      "cityId": "pune",
+      "signatureItem": "Masala dosa & filter coffee",
+      "why": "Chutneys praised; one reviewer found the sambar weak.",
+      "evidence": [
+        {
+          "id": "ev-20261205-89",
+          "type": "blog",
+          "url": "https://www.district.in/dining/pune/yenna-dosa-bibvewadi",
+          "title": "District: Yenna Dosa, Bibvewadi (diner reviews)",
+          "summary": "Per search summary: Coconut and tomato chutneys praised; masala dosa and filter coffee mentioned; another review found the sambar weak.",
+          "sentiment": "mixed",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-mutuswami__south-indian",
+      "restaurantId": "pune-mutuswami",
+      "dishId": "south-indian",
+      "cityId": "pune",
+      "signatureItem": "Masala dosa, idli sambar",
+      "why": "Udupi staples with a loyal, low-key following.",
+      "evidence": [
+        {
+          "id": "ev-20261205-90",
+          "type": "blog",
+          "url": "https://www.district.in/blog/south-indian-breakfast-pune",
+          "title": "District: South Indian Breakfast Spots That Make Mornings Better in Pune",
+          "summary": "Per search summary: Mutuswami (Shivaji Nagar) listed for Udupi staples; described as having a loyal, low-key following.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-cafe-udupi__south-indian",
+      "restaurantId": "pune-cafe-udupi",
+      "dishId": "south-indian",
+      "cityId": "pune",
+      "signatureItem": "Masala dosa, idli sambar",
+      "why": "Udupi staples in Viman Nagar.",
+      "evidence": [
+        {
+          "id": "ev-20261205-91",
+          "type": "blog",
+          "url": "https://www.district.in/blog/south-indian-breakfast-pune",
+          "title": "District: South Indian Breakfast Spots That Make Mornings Better in Pune",
+          "summary": "Per search summary: Cafe Udupi (Viman Nagar) listed for masala dosa and idli sambar.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-lakshmi-benne__south-indian",
+      "restaurantId": "pune-lakshmi-benne",
+      "dishId": "south-indian",
+      "cityId": "pune",
+      "signatureItem": "Benne (butter) dosa",
+      "why": "For butter-roasted benne dosa.",
+      "evidence": [
+        {
+          "id": "ev-20261205-92",
+          "type": "blog",
+          "url": "https://www.district.in/blog/benne-dosa-pune",
+          "title": "District: Craving Crisp & Butter? Pune's Benne Dosa Hotspots",
+          "summary": "Per search summary: Lakshmi Benne House (Erandwane) named for benne dosa.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-dvg-benne__south-indian",
+      "restaurantId": "pune-dvg-benne",
+      "dishId": "south-indian",
+      "cityId": "pune",
+      "signatureItem": "Benne (butter) dosa",
+      "why": "For butter-roasted benne dosa in Kothrud.",
+      "evidence": [
+        {
+          "id": "ev-20261205-93",
+          "type": "blog",
+          "url": "https://www.district.in/blog/benne-dosa-pune",
+          "title": "District: Craving Crisp & Butter? Pune's Benne Dosa Hotspots",
+          "summary": "Per search summary: DVG Benne Dosa (Kothrud) named for benne dosa.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "We Idliwale",
+      "area": "",
+      "note": "Known for idli with chicken curry; source page not pinned down.",
+      "source": "https://www.eazydiner.com/food-trends/5-best-places-for-south-indian-food-in-pune"
+    },
+    {
+      "name": "SA Dosa Cafe",
+      "area": "Erandwane / Pradhikaran",
+      "note": "Praised for dosa variety; listing.",
+      "source": "https://wanderlog.com/place/details/12671327/sa-dosa-cafe"
+    },
+    {
+      "name": "Madurai Tiffin",
+      "area": "Aundh",
+      "note": "Listing only.",
+      "source": "https://www.district.in/dining/pune/madurai-tiffin-aundh"
+    }
+  ]
+}

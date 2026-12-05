@@ -1,0 +1,240 @@
+{
+  "board": {
+    "cityId": "pune",
+    "dishId": "gelato"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "pune-gelato-italiano",
+      "name": "Gelato Italiano",
+      "cityId": "pune",
+      "area": "Multiple outlets (Raja Bahadur Mill Road, Kothrud, Phoenix Market City…)",
+      "mapsQuery": "Gelato Italiano, Multiple outlets, Pune",
+      "kind": "cafe",
+      "socials": [
+        {
+          "platform": "eazydiner",
+          "url": "https://www.eazydiner.com/pune/gelato-italiano-raja-bahadur-mill-road-pune-696268",
+          "official": false,
+          "label": "EazyDiner: Raja Bahadur Mill Road"
+        }
+      ],
+      "photos": [],
+      "tags": [
+        "gelato"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-de-roma",
+      "name": "De Roma Gelato d'Italia",
+      "cityId": "pune",
+      "area": "Kharadi",
+      "mapsQuery": "De Roma Gelato d'Italia, Kharadi, Pune",
+      "kind": "cafe",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "gelato"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-kawre",
+      "name": "Kawre Ice Cream",
+      "cityId": "pune",
+      "mapsQuery": "Kawre Ice Cream, Pune",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "ice-cream",
+        "legend"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-sujata-mastani",
+      "name": "Sujata Mastani",
+      "cityId": "pune",
+      "mapsQuery": "Sujata Mastani, Pune",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "ice-cream",
+        "legend"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-khatri-bandhu",
+      "name": "Khatri Bandhu",
+      "cityId": "pune",
+      "mapsQuery": "Khatri Bandhu, Pune",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "ice-cream",
+        "legend"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "pune-gelato-italiano__gelato",
+      "restaurantId": "pune-gelato-italiano",
+      "dishId": "gelato",
+      "cityId": "pune",
+      "signatureItem": "Gelato",
+      "why": "Several outlets; called a standout parlour.",
+      "evidence": [
+        {
+          "id": "ev-20261205-141",
+          "type": "blog",
+          "url": "https://www.magicpin.in/blog/india/pune/food-and-beverage/best-ice-creams-pune",
+          "title": "magicpin: Best Ice Creams In Pune",
+          "summary": "Per search summary: Gelato Italiano called a standout parlour whose ice creams leave diners happy after the first bite.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-de-roma__gelato",
+      "restaurantId": "pune-de-roma",
+      "dishId": "gelato",
+      "cityId": "pune",
+      "signatureItem": "Gelato (25+ flavours, some sugar-free)",
+      "why": "In a five-spot gelato round-up; 25+ flavours.",
+      "evidence": [
+        {
+          "id": "ev-20261205-142",
+          "type": "blog",
+          "url": "https://www.thebridgechronicle.com/lifestyle/best-gelato-spots-in-pune-satisfy-your-sweet-cravings-with-delicious-scoops",
+          "title": "The Bridge Chronicle: Best Gelato Spots In Pune",
+          "summary": "Per search summary: De Roma Gelato d'Italia (Kharadi) has more than 25 flavours, some sugar-free.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-kawre__gelato",
+      "restaurantId": "pune-kawre",
+      "dishId": "gelato",
+      "cityId": "pune",
+      "signatureItem": "Ice cream",
+      "why": "A beloved local brand.",
+      "evidence": [
+        {
+          "id": "ev-20261205-143",
+          "type": "blog",
+          "url": "https://www.freepressjournal.in/pune/pune-guide-10-best-ice-cream-places-in-the-city-videos",
+          "title": "Free Press Journal: Pune Guide, 10 Best Ice Cream Places",
+          "summary": "Per search summary: Kawre named among Pune's beloved local ice cream brands.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-sujata-mastani__gelato",
+      "restaurantId": "pune-sujata-mastani",
+      "dishId": "gelato",
+      "cityId": "pune",
+      "signatureItem": "Mastani",
+      "why": "A beloved local brand.",
+      "evidence": [
+        {
+          "id": "ev-20261205-144",
+          "type": "blog",
+          "url": "https://www.freepressjournal.in/pune/pune-guide-10-best-ice-cream-places-in-the-city-videos",
+          "title": "Free Press Journal: Pune Guide, 10 Best Ice Cream Places",
+          "summary": "Per search summary: Sujata Mastani named among Pune's beloved local ice cream brands.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-khatri-bandhu__gelato",
+      "restaurantId": "pune-khatri-bandhu",
+      "dishId": "gelato",
+      "cityId": "pune",
+      "signatureItem": "Ice cream / mastani",
+      "why": "A beloved local brand.",
+      "evidence": [
+        {
+          "id": "ev-20261205-145",
+          "type": "blog",
+          "url": "https://www.freepressjournal.in/pune/pune-guide-10-best-ice-cream-places-in-the-city-videos",
+          "title": "Free Press Journal: Pune Guide, 10 Best Ice Cream Places",
+          "summary": "Per search summary: Khatri Bandhu named among Pune's beloved local ice cream brands.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Ti-Amo Gelato Dessert Lounge",
+      "area": "Erandwane",
+      "note": "LBB place page only.",
+      "source": "https://lbb.in/places/Ti-Amo-Gelato-Dessert-erandwana-5c3ecf"
+    },
+    {
+      "name": "Alice in Gelatoland",
+      "area": "Shahi Durbar, Camp",
+      "note": "Listing; only the decor is described.",
+      "source": "https://www.district.in/dining/pune/alice-in-gelato-land-shahi-durbar-camp-area"
+    },
+    {
+      "name": "Frozen Fun",
+      "area": "Koregaon Park",
+      "note": "Opening news only, no opinion yet.",
+      "source": "https://www.restaurantindia.in/news/restaurant-india-news-frozen-fun-opens-in-pune-a-new-home-for-artisanal-italian-gelato-in-koregaon.n14639"
+    },
+    {
+      "name": "Mohan Ice Cream / Apsara Ice Cream (Camp) / Naturals",
+      "area": "",
+      "note": "Frequently named; pin down sources.",
+      "source": "https://www.freepressjournal.in/pune/pune-guide-10-best-ice-cream-places-in-the-city-videos"
+    }
+  ]
+}

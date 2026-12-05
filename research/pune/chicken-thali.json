@@ -1,0 +1,234 @@
+{
+  "board": {
+    "cityId": "pune",
+    "dishId": "chicken-thali"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "pune-sainath-khanaval",
+      "name": "Sainath Khanaval",
+      "cityId": "pune",
+      "area": "Sadashiv Peth",
+      "mapsQuery": "Sainath Khanaval, Sadashiv Peth, Pune",
+      "kind": "khanawal",
+      "socials": [
+        {
+          "platform": "other",
+          "url": "https://www.district.in/dining/pune/sainath-khanaval-sadashiv-peth",
+          "official": false,
+          "label": "District listing"
+        }
+      ],
+      "photos": [],
+      "tags": [
+        "maharashtrian",
+        "budget"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-sugrans-kolhapuri",
+      "name": "Sugran's Kolhapuri Non-Veg",
+      "cityId": "pune",
+      "area": "Sadashiv Peth",
+      "mapsQuery": "Sugran's Kolhapuri Non-Veg, Sadashiv Peth, Pune",
+      "kind": "khanawal",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "kolhapuri"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-maratha-kolhapur-darbar",
+      "name": "Maratha Kolhapur Darbar",
+      "cityId": "pune",
+      "mapsQuery": "Maratha Kolhapur Darbar, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "kolhapuri"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-hotel-kokan-kolhapuri",
+      "name": "Hotel Kokan Kolhapuri",
+      "cityId": "pune",
+      "area": "Chinchwad",
+      "mapsQuery": "Hotel Kokan Kolhapuri, Chinchwad, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "kolhapuri"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-thali-circle",
+      "name": "Thali Circle",
+      "cityId": "pune",
+      "area": "Baner Road",
+      "mapsQuery": "Thali Circle, Baner Road, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "maharashtrian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05",
+      "costForTwo": {
+        "min": 800,
+        "max": 800,
+        "currency": "INR",
+        "basis": "editorial-estimate"
+      }
+    }
+  ],
+  "listings": [
+    {
+      "id": "pune-sainath-khanaval__chicken-thali",
+      "restaurantId": "pune-sainath-khanaval",
+      "dishId": "chicken-thali",
+      "cityId": "pune",
+      "signatureItem": "Chicken thali",
+      "why": "Diners call it one of the best chicken thalis in Pune, and one thali nearly feeds two.",
+      "evidence": [
+        {
+          "id": "ev-20261205-45",
+          "type": "blog",
+          "url": "https://www.district.in/dining/pune/sainath-khanaval-sadashiv-peth",
+          "title": "District: Sainath Khanaval, Sadashiv Peth (diner reviews)",
+          "summary": "Per search summary: One diner calls it one of the best chicken thalis in Pune; another says portions are generous and one thali nearly feeds two.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-sugrans-kolhapuri__chicken-thali",
+      "restaurantId": "pune-sugrans-kolhapuri",
+      "dishId": "chicken-thali",
+      "cityId": "pune",
+      "signatureItem": "Chicken mini thali",
+      "why": "A Kolhapuri non-veg spot with a budget mini thali.",
+      "evidence": [
+        {
+          "id": "ev-20261205-46",
+          "type": "blog",
+          "url": "https://lbb.in/pune/best-kolhapuri-thalis-must-try-pune/",
+          "title": "LBB Pune: Satiate Your Inner Carnivore, Best Kolhapuri Thalis",
+          "summary": "Per search summary: Sugran's Kolhapuri Non-Veg (Sadashiv Peth) serves chicken and mutton thalis; chicken mini thali from INR 155. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-maratha-kolhapur-darbar__chicken-thali",
+      "restaurantId": "pune-maratha-kolhapur-darbar",
+      "dishId": "chicken-thali",
+      "cityId": "pune",
+      "signatureItem": "Kolhapuri chicken thali",
+      "why": "Kolhapuri-style chicken thali.",
+      "evidence": [
+        {
+          "id": "ev-20261205-47",
+          "type": "blog",
+          "url": "https://lbb.in/pune/best-kolhapuri-thalis-must-try-pune/",
+          "title": "LBB Pune: Satiate Your Inner Carnivore, Best Kolhapuri Thalis",
+          "summary": "Per search summary: Maratha Kolhapur Darbar: chicken thali from INR 350. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-hotel-kokan-kolhapuri__chicken-thali",
+      "restaurantId": "pune-hotel-kokan-kolhapuri",
+      "dishId": "chicken-thali",
+      "cityId": "pune",
+      "signatureItem": "Chicken thali (chicken sukka)",
+      "why": "One reviewer rates the chapati and chicken sukka as the best of the thali (but warns off the seafood thali).",
+      "evidence": [
+        {
+          "id": "ev-20261205-48",
+          "type": "blog",
+          "url": "https://www.district.in/dining/pune/hotel-kokan-kolhapuri-chinchwad",
+          "title": "District: Hotel Kokan Kolhapuri, Chinchwad (diner reviews)",
+          "summary": "Per search summary: A reviewer says the chapati and chicken sukka are two of the best items on the thali; also advises avoiding the seafood thali.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-thali-circle__chicken-thali",
+      "restaurantId": "pune-thali-circle",
+      "dishId": "chicken-thali",
+      "cityId": "pune",
+      "signatureItem": "Maharashtrian thali",
+      "why": "Highest-rated in EazyDiner's Maharashtrian round-up, though not chicken-specific.",
+      "evidence": [
+        {
+          "id": "ev-20261205-49",
+          "type": "blog",
+          "url": "https://www.eazydiner.com/food-trends/maharashtrian-food-in-pune-best-thali-misal-pav-and-traditional-dishes-to-try",
+          "title": "EazyDiner: Maharashtrian Food in Pune, Best Thali, Misal Pav and More",
+          "summary": "Per search summary: Thali Circle (Baner Road) rated highest among the Pune Maharashtrian picks; ₹800 for two.",
+          "sentiment": "positive",
+          "dishSpecific": false,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Hotel Panhalgad",
+      "area": "Chinchwad",
+      "note": "Conflicting reviews, including one 'would never recommend'.",
+      "source": "https://www.district.in/dining/pune/hotel-panhalgad-1-chinchwad"
+    },
+    {
+      "name": "Maratha Canteen",
+      "area": "Baner",
+      "note": "Described as average.",
+      "source": "https://www.district.in/dining/pune/maratha-canteen-baner"
+    }
+  ]
+}

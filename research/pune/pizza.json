@@ -1,0 +1,189 @@
+{
+  "board": {
+    "cityId": "pune",
+    "dishId": "pizza"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "pune-neapolian-pizzeria",
+      "name": "Neapolian Pizzeria",
+      "cityId": "pune",
+      "area": "Wakad",
+      "mapsQuery": "Neapolian Pizzeria, Wakad, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "pizza"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-le-ven",
+      "name": "Le Ven",
+      "cityId": "pune",
+      "area": "Prabhat Road",
+      "mapsQuery": "Le Ven, Prabhat Road, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "pizza",
+        "italian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05",
+      "costForTwo": {
+        "min": 1600,
+        "max": 1600,
+        "currency": "INR",
+        "basis": "editorial-estimate"
+      }
+    },
+    {
+      "id": "pune-1441-pizzeria",
+      "name": "1441 Pizzeria",
+      "cityId": "pune",
+      "mapsQuery": "1441 Pizzeria, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "pizza"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-da-nonna",
+      "name": "Da'nonna Pizzeria",
+      "cityId": "pune",
+      "area": "Near Kamla Nehru Park",
+      "mapsQuery": "Da'nonna Pizzeria, Near Kamla Nehru Park, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "pizza",
+        "italian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "pune-neapolian-pizzeria__pizza",
+      "restaurantId": "pune-neapolian-pizzeria",
+      "dishId": "pizza",
+      "cityId": "pune",
+      "signatureItem": "Margherita; gyro pizza",
+      "why": "Wood-fired; one diner calls it 'undoubtedly the best pizza in Pune'.",
+      "evidence": [
+        {
+          "id": "ev-20261205-126",
+          "type": "blog",
+          "url": "https://www.district.in/dining/pune/neapolian-pizzeria-wakad",
+          "title": "District: Neapolian Pizzeria, Wakad (diner reviews)",
+          "summary": "Per search summary: Reviewers rate the wood-fired pizza highly, one calling it 'undoubtedly the best pizza in Pune'; Margherita and gyro pizza most recommended.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-le-ven__pizza",
+      "restaurantId": "pune-le-ven",
+      "dishId": "pizza",
+      "cityId": "pune",
+      "signatureItem": "Neapolitan pizza",
+      "why": "LBB: 'some of the best Neapolitan pizzas in the city'.",
+      "evidence": [
+        {
+          "id": "ev-20261205-127",
+          "type": "blog",
+          "url": "https://lbb.in/pune/best-pizzas-in-pune",
+          "title": "LBB Pune: Best Pizzas In Pune, 10 Spots That Serve Slices Of Perfection",
+          "summary": "Per search summary: Le Ven (Prabhat Road), a pizzeria-bistro serving 'some of the best Neapolitan pizzas in the city'; about INR 1,600 for two.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-1441-pizzeria__pizza",
+      "restaurantId": "pune-1441-pizzeria",
+      "dishId": "pizza",
+      "cityId": "pune",
+      "signatureItem": "Wood-fired, build-your-own pizza",
+      "why": "Known for wood-fired pizzas you design yourself.",
+      "evidence": [
+        {
+          "id": "ev-20261205-128",
+          "type": "blog",
+          "url": "https://housing.com/news/pizza-shops-in-pune/",
+          "title": "Housing.com: Pune's top pizza shops to explore",
+          "summary": "Per search summary: '1441 Pizzeria is renowned for its wood-fired pizzas, with rich flavors'; customers choose crust and toppings.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-da-nonna__pizza",
+      "restaurantId": "pune-da-nonna",
+      "dishId": "pizza",
+      "cityId": "pune",
+      "signatureItem": "Neapolitan-style pizza",
+      "why": "A relaxed Neapolitan specialist near Kamla Nehru Park.",
+      "evidence": [
+        {
+          "id": "ev-20261205-129",
+          "type": "blog",
+          "url": "https://wanderlog.com/place/details/10500628/da-nonnas-pizzeria",
+          "title": "Wanderlog: Da'nonna Pizzeria",
+          "summary": "Per search summary: Described as a relaxed restaurant specialising in Neapolitan-style pizza, pasta, calzones and salads.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "SuBakes",
+      "area": "Sadashiv Peth",
+      "note": "One guide calls it a top pick for wood-fired Neapolitan pizza; source page not pinned down.",
+      "source": "https://lbb.in/pune/best-pizzas-in-pune"
+    },
+    {
+      "name": "Olio - The Wood Fired Pizzeria",
+      "area": "Kothrud; Hadapsar",
+      "note": "Chain; middling magicpin ratings.",
+      "source": "https://magicpin.in/Pune/Kothrud/Restaurant/Olio-The-Wood-Fired-Pizzeria/store/1664675/reviews"
+    }
+  ]
+}

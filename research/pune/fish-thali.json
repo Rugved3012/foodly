@@ -1,0 +1,181 @@
+{
+  "board": {
+    "cityId": "pune",
+    "dishId": "fish-thali"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "pune-satkar-rice-plate",
+      "name": "Satkar Rice Plate House",
+      "cityId": "pune",
+      "area": "Sinhgad Road",
+      "mapsQuery": "Satkar Rice Plate House, Sinhgad Road, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "malvani"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-the-fish-thali",
+      "name": "The Fish Thali",
+      "cityId": "pune",
+      "mapsQuery": "The Fish Thali, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "malvani"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-fish-curry-rice",
+      "name": "Fish Curry Rice",
+      "cityId": "pune",
+      "area": "Pashan (also Sadashiv Peth)",
+      "mapsQuery": "Fish Curry Rice, Pashan, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "konkani"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-guru-sawant",
+      "name": "Guru Sawant Malwan Katta",
+      "cityId": "pune",
+      "area": "Karve Nagar",
+      "mapsQuery": "Guru Sawant Malwan Katta, Karve Nagar, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "malvani"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "pune-satkar-rice-plate__fish-thali",
+      "restaurantId": "pune-satkar-rice-plate",
+      "dishId": "fish-thali",
+      "cityId": "pune",
+      "signatureItem": "Surmai / seafood thali",
+      "why": "Fresh fish, Malvani-Konkan style; 'best place for seafood thalis on Sinhagad Road'. Prices on the higher side.",
+      "evidence": [
+        {
+          "id": "ev-20261205-109",
+          "type": "blog",
+          "url": "https://www.district.in/dining/pune/satkar-rice-plate-house-sinhgad-road",
+          "title": "District: Satkar Rice Plate House, Sinhgad Road (diner reviews)",
+          "summary": "Per search summary: Reviewers praise fish freshness and authentic Malvani/Konkan style; one calls it the best place for seafood thalis on Sinhagad Road; a later review notes higher prices.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-the-fish-thali__fish-thali",
+      "restaurantId": "pune-the-fish-thali",
+      "dishId": "fish-thali",
+      "cityId": "pune",
+      "signatureItem": "Surmai, pomfret, bangda, bombil or prawn thali",
+      "why": "One reviewer: 'probably the best fish thali in the town'.",
+      "evidence": [
+        {
+          "id": "ev-20261205-110",
+          "type": "blog",
+          "url": "https://wanderlog.com/place/details/3453806/the-fish-thali",
+          "title": "Wanderlog: The Fish Thali (reviews)",
+          "summary": "Per search summary: A reviewer calls it 'probably the best fish thali in the town'; surmai, pomfret, bangda, bombil and prawn thalis.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-fish-curry-rice__fish-thali",
+      "restaurantId": "pune-fish-curry-rice",
+      "dishId": "fish-thali",
+      "cityId": "pune",
+      "signatureItem": "Fish thali",
+      "why": "'One of the best fish thalis I've had in Pune', says one reviewer.",
+      "evidence": [
+        {
+          "id": "ev-20261205-111",
+          "type": "blog",
+          "url": "https://magicpin.in/Pune/Pashan/Restaurant/Fish-Curry-Rice/store/154173c/",
+          "title": "magicpin: Fish Curry Rice, Pashan (reviews)",
+          "summary": "Per search summary: A reviewer calls it one of the best fish thalis they've had in Pune; another says all the thali items were delicious.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-guru-sawant__fish-thali",
+      "restaurantId": "pune-guru-sawant",
+      "dishId": "fish-thali",
+      "cityId": "pune",
+      "signatureItem": "Surmai thali",
+      "why": "Authentic Malvani flavours and fresh fish, but one diner found the portion small for the price.",
+      "evidence": [
+        {
+          "id": "ev-20261205-112",
+          "type": "blog",
+          "url": "https://www.district.in/dining/pune/guru-sawant-malwan-katta-karve-nagar",
+          "title": "District: Guru Sawant Malwan Katta, Karve Nagar (diner reviews)",
+          "summary": "Per search summary: Reviewers call the Malvani flavours authentic and fish fresh; another paid 600 for a surmai thali with a 'ridiculously small' portion. Listing showed it closed at snapshot time.",
+          "sentiment": "mixed",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Saguti Retreat",
+      "area": "Ravet",
+      "note": "EazyDiner 2026 says it is known for its surmai thali, but that is a listing line, not a review. Find a real review before ranking.",
+      "source": "https://www.eazydiner.com/food-trends/best-seafood-restaurants-in-pune-2026-fresh-fish-seafood-thali-goan-coastal-cuisine"
+    },
+    {
+      "name": "Fish on Dish",
+      "area": "Kothrud; Wakad",
+      "note": "Poor reviews: 'very average and very expensive', 'fish was not fresh'. Not ranked.",
+      "source": "https://www.district.in/dining/pune/fish-on-dish-kothrud"
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "board": {
+    "cityId": "pune",
+    "dishId": "vada-pav"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "pune-jj-garden-vada-pav",
+      "name": "JJ Garden Vada Pav",
+      "cityId": "pune",
+      "area": "MG Road (Camp)",
+      "mapsQuery": "JJ Garden Vada Pav, MG Road, Pune",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-rohit-wadewale",
+      "name": "Rohit Wadewale",
+      "cityId": "pune",
+      "mapsQuery": "Rohit Wadewale, Pune",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street",
+        "spicy"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-joshi-wadewale",
+      "area": "Congress House Road",
+      "mapsQuery": "Joshi Wadewale, Congress House Road, Pune",
+      "socials": [
+        {
+          "platform": "other",
+          "url": "https://wanderlog.com/place/details/1453740/joshi-wadewalebalgandharv-main-branch-best-vadapav-in-pune",
+          "official": false,
+          "label": "Wanderlog: Balgandharva main branch"
+        }
+      ]
+    }
+  ],
+  "listings": [
+    {
+      "id": "pune-garden-vada-pav__vada-pav",
+      "restaurantId": "pune-garden-vada-pav",
+      "dishId": "vada-pav",
+      "cityId": "pune",
+      "signatureItem": "Jumbo vada pav",
+      "why": "The name most Pune vada pav round-ups agree on: several outlets, and the jumbo vada pav is the famous order.",
+      "evidence": [
+        {
+          "id": "ev-20261205-1",
+          "type": "blog",
+          "url": "https://slurrp.com/food-trails/best-restaurants-to-try-puneri-vada-pav-at-1711625211467",
+          "title": "Slurrp: Best Restaurants To Try Puneri Vada Pav At",
+          "summary": "Per search summary: Garden Vada Pav described as perhaps the most popular vada pav spot in Pune, with several outlets; its jumbo vada pav is called famous. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-20261205-2",
+          "type": "blog",
+          "url": "https://curlytales.com/?p=517934",
+          "title": "Curly Tales: 8 Best Vada Pav Spots In Pune",
+          "summary": "Per search summary: Garden Vada Pav listed among Pune's best vada pav spots. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-20261205-3",
+          "type": "blog",
+          "url": "https://www.holidify.com/pages/pune-street-food-guide-1634.html",
+          "title": "Holidify: Pune Street Food, 15 Must-Visit Places",
+          "summary": "Per search summary: Garden Vada Pav named among the city's must-visit street food stops. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": false,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-jj-garden-vada-pav__vada-pav",
+      "restaurantId": "pune-jj-garden-vada-pav",
+      "dishId": "vada-pav",
+      "cityId": "pune",
+      "signatureItem": "Classic, cheese or masala vada pav",
+      "why": "Its fans call it the best in the city; offers cheese and masala versions alongside the classic.",
+      "evidence": [
+        {
+          "id": "ev-20261205-4",
+          "type": "blog",
+          "url": "https://www.mypunepulse.com/?p=184547",
+          "title": "My Pune Pulse: 13 Must-Try Vada Pav Spots Every Punekar Swears By",
+          "summary": "Per search summary: JJ Garden Vada Pav on MG Road: some fans call it the best vada pav in the city; cheese, masala and Mumbai-style options. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-20261205-5",
+          "type": "blog",
+          "url": "https://curlytales.com/?p=517934",
+          "title": "Curly Tales: 8 Best Vada Pav Spots In Pune",
+          "summary": "Per search summary: JJ Garden Vada Pav listed among Pune's best vada pav spots. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-rohit-wadewale__vada-pav",
+      "restaurantId": "pune-rohit-wadewale",
+      "dishId": "vada-pav",
+      "cityId": "pune",
+      "signatureItem": "Zatka vada pav",
+      "why": "The pick for people who want it properly spicy.",
+      "evidence": [
+        {
+          "id": "ev-20261205-6",
+          "type": "blog",
+          "url": "https://www.mypunepulse.com/?p=184547",
+          "title": "My Pune Pulse: 13 Must-Try Vada Pav Spots Every Punekar Swears By",
+          "summary": "Per search summary: Rohit Wadewale is known for its 'Zatka' vada pav, for those who like it spicy. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-joshi-wadewale__vada-pav",
+      "restaurantId": "pune-joshi-wadewale",
+      "dishId": "vada-pav",
+      "cityId": "pune",
+      "signatureItem": "Vada pav",
+      "why": "A go-to stall on Congress House Road in vada pav lists.",
+      "evidence": [
+        {
+          "id": "ev-20261205-7",
+          "type": "blog",
+          "url": "https://www.mypunepulse.com/?p=184547",
+          "title": "My Pune Pulse: 13 Must-Try Vada Pav Spots Every Punekar Swears By",
+          "summary": "Per search summary: Joshi Wadewale (Congress House Road) listed as a go-to vada pav stall. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Warje Vada Pav Centre",
+      "area": "Warje",
+      "note": "Described as one of the highest-rated vada pav spots in Warje; no dish write-up found.",
+      "source": "https://www.mypunepulse.com/?p=184547"
+    },
+    {
+      "name": "Shivshakti Vada Pav Stall",
+      "area": "Baif Road",
+      "note": "Mentioned in passing in one vada pav guide.",
+      "source": "https://www.mypunepulse.com/?p=184547"
+    },
+    {
+      "name": "Shri Sainath Vadapav Centre",
+      "area": "Chakrapani Vasahat",
+      "note": "Mentioned in passing in one vada pav guide.",
+      "source": "https://www.mypunepulse.com/?p=184547"
+    }
+  ]
+}

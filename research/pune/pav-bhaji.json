@@ -1,0 +1,283 @@
+{
+  "board": {
+    "cityId": "pune",
+    "dishId": "pav-bhaji"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "pune-mh12-pav-bhaji",
+      "name": "MH 12 Pav Bhaji",
+      "cityId": "pune",
+      "area": "Several outlets",
+      "mapsQuery": "MH 12 Pav Bhaji, Several outlets, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-siddharth-pav-bhaji",
+      "name": "Siddharth Pav Bhaji",
+      "cityId": "pune",
+      "area": "Laxman Nagar (Baner); Ambedkar Road branch",
+      "mapsQuery": "Siddharth Pav Bhaji, Laxman Nagar; Ambedkar Road branch, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-supreme-corner",
+      "name": "Supreme Corner",
+      "cityId": "pune",
+      "area": "JM Road",
+      "mapsQuery": "Supreme Corner, JM Road, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-kalyani-veg",
+      "name": "Kalyani Veg",
+      "cityId": "pune",
+      "mapsQuery": "Kalyani Veg, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "veg"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-kirti-juice",
+      "name": "Kirti Juice Center",
+      "cityId": "pune",
+      "mapsQuery": "Kirti Juice Center, Pune",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street",
+        "jain-options"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "pune-mh12-pav-bhaji__pav-bhaji",
+      "restaurantId": "pune-mh12-pav-bhaji",
+      "dishId": "pav-bhaji",
+      "cityId": "pune",
+      "signatureItem": "Pav bhaji",
+      "why": "Shows up in most Pune pav bhaji lists; started in 2012 and now has several outlets.",
+      "evidence": [
+        {
+          "id": "ev-20261205-14",
+          "type": "blog",
+          "url": "https://www.mypunepulse.com/?p=163044",
+          "title": "My Pune Pulse: 10 Best Pav Bhaji Spots in Pune You Must Try",
+          "summary": "Per search summary: MH 12 Pav Bhaji began operations in 2012 and has several outlets; called one of the best places to try pav bhaji. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-20261205-15",
+          "type": "blog",
+          "url": "https://theunstumbled.com/?p=25456",
+          "title": "The Unstumbled: 5 Best Pav Bhaji Places In Pune To Try In 2025",
+          "summary": "Per search summary: MH 12 Pav Bhaji appears in the list. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2025-01-01",
+          "verified": false
+        },
+        {
+          "id": "ev-20261205-16",
+          "type": "blog",
+          "url": "https://lbb.in/pune/best-pav-bhaji-in-pune",
+          "title": "LBB Pune: Utterly Butterly, Where You'll Get The Best Pav Bhaji",
+          "summary": "Per search summary: MH 12 Pav Bhaji appears in the list. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-siddharth-pav-bhaji__pav-bhaji",
+      "restaurantId": "pune-siddharth-pav-bhaji",
+      "dishId": "pav-bhaji",
+      "cityId": "pune",
+      "signatureItem": "Pav bhaji (creamy bhaji, big portions)",
+      "why": "Known for generous portions and a creamy bhaji.",
+      "evidence": [
+        {
+          "id": "ev-20261205-17",
+          "type": "blog",
+          "url": "https://theunstumbled.com/?p=25456",
+          "title": "The Unstumbled: 5 Best Pav Bhaji Places In Pune To Try In 2025",
+          "summary": "Per search summary: Siddharth Pav Bhaji described as famous for generous portions and creamy bhaji. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2025-01-01",
+          "verified": false
+        },
+        {
+          "id": "ev-20261205-18",
+          "type": "blog",
+          "url": "https://staybloom.com/chapters/best-pav-bhaji-in-pune",
+          "title": "Staybloom: Best Pav Bhaji In Pune",
+          "summary": "Per search summary: Siddharth Pav Bhaji listed, located at Laxman Nagar, Baner. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-supreme-corner__pav-bhaji",
+      "restaurantId": "pune-supreme-corner",
+      "dishId": "pav-bhaji",
+      "cityId": "pune",
+      "signatureItem": "Basic pav bhaji",
+      "why": "'Ask any foodie' territory on JM Road.",
+      "evidence": [
+        {
+          "id": "ev-20261205-19",
+          "type": "blog",
+          "url": "https://curlytales.com/best-pav-bhaji-places-in-pune/amp/",
+          "title": "Curly Tales: 13 Best Pav Bhaji Places In Pune (2020)",
+          "summary": "Per search summary: Supreme Corner on JM Road: 'ask any foodie worth his/her salt and they will direct you here'; basic pav bhaji INR 180 at the time. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2020-01-01",
+          "verified": false
+        },
+        {
+          "id": "ev-20261205-20",
+          "type": "blog",
+          "url": "https://lbb.in/pune/best-pav-bhaji-in-pune",
+          "title": "LBB Pune: Utterly Butterly, Where You'll Get The Best Pav Bhaji",
+          "summary": "Per search summary: Supreme Corner appears in the list. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-kalyani-veg__pav-bhaji",
+      "restaurantId": "pune-kalyani-veg",
+      "dishId": "pav-bhaji",
+      "cityId": "pune",
+      "signatureItem": "Special pav bhaji",
+      "why": "Described as one of Pune's most popular pav bhaji places, with a well-liked 'special'.",
+      "evidence": [
+        {
+          "id": "ev-20261205-21",
+          "type": "blog",
+          "url": "https://www.mypunepulse.com/?p=163044",
+          "title": "My Pune Pulse: 10 Best Pav Bhaji Spots in Pune You Must Try",
+          "summary": "Per search summary: Kalyani Veg called one of the most popular places in Pune; its special pav bhaji (INR 110 then) is widely liked. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-kirti-juice__pav-bhaji",
+      "restaurantId": "pune-kirti-juice",
+      "dishId": "pav-bhaji",
+      "cityId": "pune",
+      "signatureItem": "Classic, paneer, Jain or cheese pav bhaji",
+      "why": "Praised for range, including a Jain pav bhaji.",
+      "evidence": [
+        {
+          "id": "ev-20261205-22",
+          "type": "blog",
+          "url": "https://www.mypunepulse.com/?p=163044",
+          "title": "My Pune Pulse: 10 Best Pav Bhaji Spots in Pune You Must Try",
+          "summary": "Per search summary: Kirti Juice Center praised for classic, paneer, Jain and cheesy pav bhaji. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Shiv Sagar",
+      "area": "",
+      "note": "Recommended in one article for a buttery plate; chain.",
+      "source": "https://www.mypunepulse.com/?p=163044"
+    },
+    {
+      "name": "Geeta Fast Food",
+      "area": "Nigdi",
+      "note": "In a 2020 curated list only.",
+      "source": "https://curlytales.com/best-pav-bhaji-places-in-pune/amp/"
+    },
+    {
+      "name": "Relax Pure Veg",
+      "area": "Parvati",
+      "note": "In a 2020 curated list only.",
+      "source": "https://curlytales.com/best-pav-bhaji-places-in-pune/amp/"
+    },
+    {
+      "name": "Shree Krishna Pav Bhaji / Mayur Pav Bhaji (Karve Nagar) / Rajendra Pav Bhaji (Rasta Peth)",
+      "area": "",
+      "note": "Mentioned less often.",
+      "source": "https://lbb.in/pune/best-pav-bhaji-in-pune"
+    }
+  ]
+}

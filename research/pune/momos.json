@@ -1,0 +1,264 @@
+{
+  "board": {
+    "cityId": "pune",
+    "dishId": "momos"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "pune-kc-momos",
+      "name": "KC Momos Center",
+      "cityId": "pune",
+      "area": "Viman Nagar",
+      "mapsQuery": "KC Momos Center, Viman Nagar, Pune",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05",
+      "costForTwo": {
+        "min": 250,
+        "max": 250,
+        "currency": "INR",
+        "basis": "editorial-estimate"
+      }
+    },
+    {
+      "id": "pune-momo-bae",
+      "name": "Momo Bae",
+      "cityId": "pune",
+      "area": "Balewadi",
+      "mapsQuery": "Momo Bae, Balewadi, Pune",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-monkey-momo",
+      "name": "Monkey Momo",
+      "cityId": "pune",
+      "area": "B.T. Kawade Road (Hadapsar)",
+      "mapsQuery": "Monkey Momo, B.T. Kawade Road, Pune",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-yahoo-momos",
+      "name": "Yahoo!!! Momos",
+      "cityId": "pune",
+      "area": "Kothrud",
+      "mapsQuery": "Yahoo!!! Momos, Kothrud, Pune",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-yeti-and-the-monk",
+      "name": "Yeti And The Monk",
+      "cityId": "pune",
+      "mapsQuery": "Yeti And The Monk, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "himalayan"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-himalaya-momos",
+      "name": "Himalaya Momos",
+      "cityId": "pune",
+      "mapsQuery": "Himalaya Momos, Pune",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "pune-kc-momos__momos",
+      "restaurantId": "pune-kc-momos",
+      "dishId": "momos",
+      "cityId": "pune",
+      "signatureItem": "Tandoori momos",
+      "why": "A reviewer says the tandoori momos are the one thing not to miss.",
+      "evidence": [
+        {
+          "id": "ev-20261205-34",
+          "type": "blog",
+          "url": "https://www.district.in/dining/pune/kc-momos-center-viman-nagar",
+          "title": "District: KC Momos Center, Viman Nagar (diner reviews)",
+          "summary": "Per search summary: One reviewer says the tandoori momos 'should not be missed'; ₹250 for two.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-momo-bae__momos",
+      "restaurantId": "pune-momo-bae",
+      "dishId": "momos",
+      "cityId": "pune",
+      "signatureItem": "Tandoori momos",
+      "why": "Reviewers call it their favourite momo place in town.",
+      "evidence": [
+        {
+          "id": "ev-20261205-35",
+          "type": "blog",
+          "url": "https://www.district.in/dining/pune/momo-bae-balewadi",
+          "title": "District: Momo Bae, Balewadi (diner reviews)",
+          "summary": "Per search summary: Reviewers call the tandoori momos excellent; one says it is their 'favorite/best momo place in town'.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-monkey-momo__momos",
+      "restaurantId": "pune-monkey-momo",
+      "dishId": "momos",
+      "cityId": "pune",
+      "signatureItem": "Kurkure & tandoori chicken momos",
+      "why": "Customers praise taste, freshness and the unusual varieties.",
+      "evidence": [
+        {
+          "id": "ev-20261205-36",
+          "type": "blog",
+          "url": "https://magicpin.in/Pune/B.t.-Kawade-Road/Restaurant/Monkey-Momo/store/17535b2/menu",
+          "title": "magicpin: Monkey Momo, Hadapsar (reviews)",
+          "summary": "Per search summary: Customers praise taste, freshness and varieties like Kurkure and tandoori chicken momos.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-yahoo-momos__momos",
+      "restaurantId": "pune-yahoo-momos",
+      "dishId": "momos",
+      "cityId": "pune",
+      "signatureItem": "Steamed, fried & tandoori momos",
+      "why": "A momo-only spot in Kothrud picked by District's momo guide.",
+      "evidence": [
+        {
+          "id": "ev-20261205-37",
+          "type": "blog",
+          "url": "https://www.district.in/blog/momo-places-pune",
+          "title": "District: Got a Momo Plan in Pune?",
+          "summary": "Per search summary: Yahoo!!! Momos in Kothrud focuses on steamed, fried and tandoori momos.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-yeti-and-the-monk__momos",
+      "restaurantId": "pune-yeti-and-the-monk",
+      "dishId": "momos",
+      "cityId": "pune",
+      "signatureItem": "Tibetan / Himalayan-style momos",
+      "why": "The pick for Himalayan-style food.",
+      "evidence": [
+        {
+          "id": "ev-20261205-38",
+          "type": "blog",
+          "url": "https://www.district.in/blog/momo-places-pune",
+          "title": "District: Got a Momo Plan in Pune?",
+          "summary": "Per search summary: Yeti And The Monk listed for Tibetan and Himalayan-style food.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-himalaya-momos__momos",
+      "restaurantId": "pune-himalaya-momos",
+      "dishId": "momos",
+      "cityId": "pune",
+      "signatureItem": "Momos",
+      "why": "In LBB's editorial momo list.",
+      "evidence": [
+        {
+          "id": "ev-20261205-39",
+          "type": "blog",
+          "url": "https://lbb.in/pune/best-momos-in-pune",
+          "title": "LBB Pune: Extra Chutney, Please, The Best Momos In Pune",
+          "summary": "Per search summary: Himalaya Momos included in LBB's list.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Hot Momos & Burgers",
+      "area": "SB Road",
+      "note": "Reviewers praise tandoori momos with a Delhi-style flavour; source page not pinned down.",
+      "source": "https://magicpin.in/blog/best-momo-places-pune"
+    },
+    {
+      "name": "Momo's Station",
+      "area": "",
+      "note": "Listing with variety only.",
+      "source": "https://wanderlog.com/place/details/9993170/momos-station"
+    }
+  ]
+}

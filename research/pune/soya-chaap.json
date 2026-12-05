@@ -1,0 +1,201 @@
+{
+  "board": {
+    "cityId": "pune",
+    "dishId": "soya-chaap"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "pune-ultimate-chaap-house",
+      "name": "The Ultimate Chaap House",
+      "cityId": "pune",
+      "area": "Wanowrie",
+      "mapsQuery": "The Ultimate Chaap House, Wanowrie, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "veg"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-punjabi-chaap-corner",
+      "name": "Punjabi Chaap Corner",
+      "cityId": "pune",
+      "area": "Balewadi",
+      "mapsQuery": "Punjabi Chaap Corner, Balewadi, Pune",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "veg"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-24-soya-chaap",
+      "name": "24 Soya Chaap Junction",
+      "cityId": "pune",
+      "area": "Dhankawadi",
+      "mapsQuery": "24 Soya Chaap Junction, Dhankawadi, Pune",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "veg",
+        "street"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-chaap-de-phatte",
+      "name": "Chaap De Phatte",
+      "cityId": "pune",
+      "area": "Kondhwa",
+      "mapsQuery": "Chaap De Phatte, Kondhwa, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "veg"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "pune-ultimate-chaap-house__soya-chaap",
+      "restaurantId": "pune-ultimate-chaap-house",
+      "dishId": "soya-chaap",
+      "cityId": "pune",
+      "signatureItem": "Tandoori soya chaap (no heavy cream)",
+      "why": "Called THE destination for chaap in Pune, notable for tandoori chaap without heavy cream.",
+      "evidence": [
+        {
+          "id": "ev-20261205-73",
+          "type": "blog",
+          "url": "https://urbanly.in/pune/?p=12925",
+          "title": "Urbanly Pune: The Ultimate Chaap House, Wanowrie",
+          "summary": "Per search summary: The Ultimate Chaap House in Wanowrie 'is making waves as THE destination for the best chaap in Pune'; tandoori chaap made without heavy cream.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-punjabi-chaap-corner__soya-chaap",
+      "restaurantId": "pune-punjabi-chaap-corner",
+      "dishId": "soya-chaap",
+      "cityId": "pune",
+      "signatureItem": "Chaap platter (four kinds); malai soya chaap",
+      "why": "A sampler platter of four chaaps; one reviewer rated the malai chaap highly.",
+      "evidence": [
+        {
+          "id": "ev-20261205-74",
+          "type": "blog",
+          "url": "https://yappe.in/maharashtra/pune/punjabi-chaap-corner/1607176",
+          "title": "Yappe: Punjabi Chaap Corner (reviews)",
+          "summary": "Per search summary: Described as a good spot for chaap lovers; platter of four varieties; a reviewer rated the malai soya chaap highly.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-24-soya-chaap__soya-chaap",
+      "restaurantId": "pune-24-soya-chaap",
+      "dishId": "soya-chaap",
+      "cityId": "pune",
+      "signatureItem": "Tandoori & afghani soya chaap",
+      "why": "Highlighted in a street-food guide.",
+      "evidence": [
+        {
+          "id": "ev-20261205-75",
+          "type": "blog",
+          "url": "https://www.yukio.in/blog/?p=205",
+          "title": "Yukio: 10 Best Street Food Places in Pune",
+          "summary": "Per search summary: 24 Soya Chaap Junction (Dhankawadi) highlighted for its tandoori and afghani soya chaap.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-chaap-de-phatte__soya-chaap",
+      "restaurantId": "pune-chaap-de-phatte",
+      "dishId": "soya-chaap",
+      "cityId": "pune",
+      "signatureItem": "Soya chaap",
+      "why": "All-veg chaap house that EazyDiner reviewers recommend; no standout dish named.",
+      "evidence": [
+        {
+          "id": "ev-20261205-76",
+          "type": "blog",
+          "url": "https://www.eazydiner.com/pune/chaap-de-phatte-kondhwa-pune-684965",
+          "title": "EazyDiner: Chaap De Phatte, Kondhwa (reviews)",
+          "summary": "Per search summary: 100% vegetarian; reviewers recommend it, though no specific dish is singled out.",
+          "sentiment": "positive",
+          "dishSpecific": false,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Soyabites",
+      "area": "Vishrantwadi",
+      "note": "Irani chaap praised in one of only a couple of reviews.",
+      "source": "https://magicpin.in/Pune/Vishrantwadi/Restaurant/Soyabites/store/16a3275"
+    },
+    {
+      "name": "Chaap Sticks",
+      "area": "Baner",
+      "note": "Single 4.9 rating; too thin.",
+      "source": "https://magicpin.in/Pune/Baner/Restaurant/Chaap-Sticks/store/14bc366/menu"
+    },
+    {
+      "name": "Bombay Chaap Corner",
+      "area": "Wakad",
+      "note": "Swiggy ratings on small samples.",
+      "source": "https://www.swiggy.com/city/pune/bombay-chaap-corner-wakad-thergaon-rest579778"
+    },
+    {
+      "name": "Delhi Chaap Express",
+      "area": "Camp",
+      "note": "Listing only.",
+      "source": "https://www.district.in/dining/pune/delhi-chaap-express-camp-area"
+    },
+    {
+      "name": "LBB reader post on malai chaap",
+      "area": "",
+      "note": "Unknown place; open the post.",
+      "source": "https://lbb.in/pune/get-the-best-malai-chaap-2081d9"
+    }
+  ]
+}

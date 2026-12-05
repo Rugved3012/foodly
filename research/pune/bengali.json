@@ -1,0 +1,205 @@
+{
+  "board": {
+    "cityId": "pune",
+    "dishId": "bengali"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "pune-chilimili",
+      "name": "Chilimili",
+      "cityId": "pune",
+      "area": "Pimple Saudagar",
+      "mapsQuery": "Chilimili, Pimple Saudagar, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "bengali"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-aha-baangali",
+      "name": "Aha! Baangali",
+      "cityId": "pune",
+      "area": "Viman Nagar; Wakad; Kharadi; Hadapsar",
+      "mapsQuery": "Aha! Baangali, Viman Nagar; Wakad; Kharadi; Hadapsar, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "bengali"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05",
+      "costForTwo": {
+        "min": 1200,
+        "max": 1200,
+        "currency": "INR",
+        "basis": "editorial-estimate"
+      }
+    },
+    {
+      "id": "pune-apyayan",
+      "name": "Apyayan",
+      "cityId": "pune",
+      "mapsQuery": "Apyayan, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "bengali"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-just-bengali",
+      "name": "Just Bengali Restaurant",
+      "cityId": "pune",
+      "area": "Hadapsar",
+      "mapsQuery": "Just Bengali Restaurant, Hadapsar, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "bengali"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "pune-chilimili__bengali",
+      "restaurantId": "pune-chilimili",
+      "dishId": "bengali",
+      "cityId": "pune",
+      "signatureItem": "Kolkata-style biryani & fish",
+      "why": "The most consistently praised Bengali spot: famous among locals, reviewers single out the biryani and fish.",
+      "evidence": [
+        {
+          "id": "ev-20261205-94",
+          "type": "blog",
+          "url": "https://www.district.in/dining/pune/chilimili-pimple-saudagar",
+          "title": "District: Chilimili, Pimple Saudagar (diner reviews)",
+          "summary": "Per search summary: Reviewers single out its Kolkata-style biryani and fish dishes.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-20261205-95",
+          "type": "blog",
+          "url": "https://zeezest.com/food/best-bengali-restaurants-in-pune-authentic-bengali-cuisine-and-top-dining-spots-7084",
+          "title": "Zee Zest: From Kolkata, With Love, Best Bengali Restaurants In Pune",
+          "summary": "Per search summary: Chilimili called famous among locals for traditional Bengali food. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-aha-baangali__bengali",
+      "restaurantId": "pune-aha-baangali",
+      "dishId": "bengali",
+      "cityId": "pune",
+      "signatureItem": "Bengali thali / fish",
+      "why": "Several outlets; called one of the best Bengali restaurants in Pune.",
+      "evidence": [
+        {
+          "id": "ev-20261205-96",
+          "type": "blog",
+          "url": "https://lbb.in/delhi/aha-bengali-food-delivery-pune",
+          "title": "LBB: This Bengali Restaurant Will Make You Say Khub Bhalo With Every Bite",
+          "summary": "Per search summary: Aha! Baangali called one of the best Bengali restaurants in Pune.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-20261205-97",
+          "type": "blog",
+          "url": "https://lbb.in/pune/aha-baangali-1eb1a4/",
+          "title": "LBB Pune: Aha Baangali (reader post)",
+          "summary": "Per search summary: Aha! Baangali has multiple outlets in the city.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-apyayan__bengali",
+      "restaurantId": "pune-apyayan",
+      "dishId": "bengali",
+      "cityId": "pune",
+      "signatureItem": "Bengali meal",
+      "why": "'Pure Bengali cuisine filled with spice and flavours.'",
+      "evidence": [
+        {
+          "id": "ev-20261205-98",
+          "type": "blog",
+          "url": "https://curlytales.com/restaurants-in-pune-that-serve-authentic-bengali-meals/amp/",
+          "title": "Curly Tales: 5 Restaurants In Pune That Serve Authentic Bengali Meals",
+          "summary": "Per search summary: Apyayan serves 'pure Bengali cuisine filled with spice and flavours'.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-just-bengali__bengali",
+      "restaurantId": "pune-just-bengali",
+      "dishId": "bengali",
+      "cityId": "pune",
+      "signatureItem": "Bengali meal",
+      "why": "Good food ratings, but one diner found it lacking authenticity.",
+      "evidence": [
+        {
+          "id": "ev-20261205-99",
+          "type": "blog",
+          "url": "https://www.district.in/dining/pune/just-bengali-restaurant-hadapsar",
+          "title": "District: Just Bengali Restaurant, Hadapsar (diner reviews)",
+          "summary": "Per search summary: Food rated well overall, but one reviewer felt it lacked the authenticity and flavour expected.",
+          "sentiment": "mixed",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "The Bengal Kitchen",
+      "area": "Pimple Saudagar",
+      "note": "Mixed: one diner says taste declined and it isn't really Bengali.",
+      "source": "https://www.district.in/dining/pune/the-bengal-kitchen-pimple-saudagar"
+    }
+  ]
+}

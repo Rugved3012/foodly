@@ -1,0 +1,199 @@
+{
+  "board": {
+    "cityId": "pune",
+    "dishId": "mutton-specialties"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "pune-bagban",
+      "name": "Bagban Restaurant",
+      "cityId": "pune",
+      "area": "East Street (Camp)",
+      "mapsQuery": "Bagban Restaurant, East Street, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "mughlai"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-ahilyadevi",
+      "name": "Ahilyadevi's Mutton Shop",
+      "cityId": "pune",
+      "area": "Katraj",
+      "mapsQuery": "Ahilyadevi's Mutton Shop, Katraj, Pune",
+      "kind": "khanawal",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "solapuri"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-rahul-garden",
+      "name": "Hotel Rahul Garden",
+      "cityId": "pune",
+      "mapsQuery": "Hotel Rahul Garden, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "maharashtrian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-mutton-chawadi",
+      "name": "Mutton Chawadi",
+      "cityId": "pune",
+      "area": "Dattawadi",
+      "mapsQuery": "Mutton Chawadi, Dattawadi, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "maharashtrian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "pune-bagban__mutton-specialties",
+      "restaurantId": "pune-bagban",
+      "dishId": "mutton-specialties",
+      "cityId": "pune",
+      "signatureItem": "Raan biryani",
+      "why": "LBB's pick for the best raan biryani it had in Pune.",
+      "evidence": [
+        {
+          "id": "ev-20261205-58",
+          "type": "blog",
+          "url": "https://lbb.in/pune/dishes-to-order-on-ramzan",
+          "title": "LBB Pune: Order In For Iftar, 8 Restaurants Delivering Ramzan Delicacies",
+          "summary": "Per search summary: 'The best raan biryani we had in Pune was at Bagban Restaurant on East Street', INR 990, succulent meat and well-layered rice.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-ahilyadevi__mutton-specialties",
+      "restaurantId": "pune-ahilyadevi",
+      "dishId": "mutton-specialties",
+      "cityId": "pune",
+      "signatureItem": "Raan, kheema karanjee, paya soup",
+      "why": "Beyond the thali: raan, kheema karanjee, paya soup and loin chops.",
+      "evidence": [
+        {
+          "id": "ev-20261205-59",
+          "type": "blog",
+          "url": "https://lbb.in/pune/ahilyadevis-thali-restaurants-in-pune",
+          "title": "LBB Pune: Gorge On Solapuri Mutton Thali, One Of The Best In Pune",
+          "summary": "Per search summary: Ahilyadevi's also serves raan, kheema karanjee, paya soup and loin chops.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-rahul-garden__mutton-specialties",
+      "restaurantId": "pune-rahul-garden",
+      "dishId": "mutton-specialties",
+      "cityId": "pune",
+      "signatureItem": "Mutton raan & mutton bhakri",
+      "why": "Famous for mutton bhakri and its raans, per local foodies.",
+      "evidence": [
+        {
+          "id": "ev-20261205-60",
+          "type": "blog",
+          "url": "https://www.slurrp.com/article/punes-10-best-mutton-bhakri-places-according-to-true-blue-local-foodies-1679034762060",
+          "title": "Slurrp: Pune's 10 Best Mutton Bhakri Places, According To Local Foodies",
+          "summary": "Per search summary: Hotel Rahul Garden is famous for mutton bhakri, and also for chicken, mutton and fish raan (per a local food influencer).",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-cafe-goodluck__mutton-specialties",
+      "restaurantId": "pune-cafe-goodluck",
+      "dishId": "mutton-specialties",
+      "cityId": "pune",
+      "signatureItem": "Mutton kheema",
+      "why": "Since 1935, noted for its selection of mutton dishes.",
+      "evidence": [
+        {
+          "id": "ev-20261205-61",
+          "type": "blog",
+          "url": "https://lbb.in/pune/iconic-restaurants-in-pune",
+          "title": "LBB Pune: 24 Legendary Restaurants In Pune That Changed The Game",
+          "summary": "Per search summary: Cafe Goodluck, established in 1935, noted for its amazing selection of mutton dishes. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-mutton-chawadi__mutton-specialties",
+      "restaurantId": "pune-mutton-chawadi",
+      "dishId": "mutton-specialties",
+      "cityId": "pune",
+      "signatureItem": "Mutton kheema",
+      "why": "A mutton-only menu; lists kheema among its signatures.",
+      "evidence": [
+        {
+          "id": "ev-20261205-62",
+          "type": "blog",
+          "url": "https://magicpin.in/Pune/Dattawadi/Restaurant/Mutton-Chawadi/store/2794c7/",
+          "title": "magicpin: Mutton Chawadi, Dattawadi",
+          "summary": "Per search summary: Lists mutton kheema among signature dishes alongside thali, biryani and curry (listing, not a review).",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Lucknow Meri Jaan",
+      "area": "Pimple Nilakh",
+      "note": "Nihari praised by one reviewer, but a more recent one says quality dropped after reopening. Needs a fresh check.",
+      "source": "https://www.district.in/dining/pune/lucknow-meri-jaan-pimple-nilakh"
+    }
+  ]
+}

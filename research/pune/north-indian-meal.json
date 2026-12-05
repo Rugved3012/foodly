@@ -1,0 +1,211 @@
+{
+  "board": {
+    "cityId": "pune",
+    "dishId": "north-indian-meal"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "pune-great-punjab",
+      "name": "The Great Punjab",
+      "cityId": "pune",
+      "area": "Baner",
+      "mapsQuery": "The Great Punjab, Baner, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "punjabi"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-pind-punjab",
+      "name": "Pind Punjab",
+      "cityId": "pune",
+      "area": "Baner; Kharadi Road",
+      "mapsQuery": "Pind Punjab, Baner; Kharadi Road, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "punjabi"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-punjab-grill",
+      "name": "Punjab Grill",
+      "cityId": "pune",
+      "area": "Viman Nagar; Wakad",
+      "mapsQuery": "Punjab Grill, Viman Nagar; Wakad, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "north-indian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-satguru-panjabi-rasoi",
+      "name": "Satguru's Panjabi Rasoi",
+      "cityId": "pune",
+      "mapsQuery": "Satguru's Panjabi Rasoi, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "punjabi"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "pune-great-punjab__north-indian-meal",
+      "restaurantId": "pune-great-punjab",
+      "dishId": "north-indian-meal",
+      "cityId": "pune",
+      "signatureItem": "Dal makhani, butter chicken & naan",
+      "why": "LBB's Punjabi list: known for its dal makhani and butter chicken.",
+      "evidence": [
+        {
+          "id": "ev-20261205-77",
+          "type": "blog",
+          "url": "https://lbb.in/pune/best-punjabi-restaurants-in-pune",
+          "title": "LBB Pune: Have You Eaten At Any Of These Punjabi Restaurants?",
+          "summary": "Per search summary: The Great Punjab (Baner) known for its dal makhani, butter chicken and other Punjabi comfort food.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-pind-punjab__north-indian-meal",
+      "restaurantId": "pune-pind-punjab",
+      "dishId": "north-indian-meal",
+      "cityId": "pune",
+      "signatureItem": "Dal makhani & thali",
+      "why": "Called 'the benchmark for Indian food in Pune'; reviews of the dal makhani are mixed.",
+      "evidence": [
+        {
+          "id": "ev-20261205-78",
+          "type": "blog",
+          "url": "https://lbb.in/pune/pind-punjab-pune",
+          "title": "LBB Pune: This Restaurant Chain Is Serving The Authentic Taste Of Punjab",
+          "summary": "Per search summary: Pind Punjab called 'like the benchmark for Indian food in Pune'.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-20261205-79",
+          "type": "blog",
+          "url": "https://www.sluurpy.fr/pune/restaurant/4433575/pind-punjab",
+          "title": "Sluurpy: Pind Punjab (review aggregate)",
+          "summary": "Per search summary: Mixed marks for its dal makhani; butter chicken and thalis praised.",
+          "sentiment": "mixed",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-punjab-grill__north-indian-meal",
+      "restaurantId": "pune-punjab-grill",
+      "dishId": "north-indian-meal",
+      "cityId": "pune",
+      "signatureItem": "Dal makhani",
+      "why": "A diner liked the dal makhani at Wakad.",
+      "evidence": [
+        {
+          "id": "ev-20261205-80",
+          "type": "blog",
+          "url": "https://www.district.in/dining/pune/punjab-grill-wakad",
+          "title": "District: Punjab Grill, Wakad (diner reviews)",
+          "summary": "Per search summary: A reviewer says the dal makhani was nice; found the masala chaas expensive.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-satguru-panjabi-rasoi__north-indian-meal",
+      "restaurantId": "pune-satguru-panjabi-rasoi",
+      "dishId": "north-indian-meal",
+      "cityId": "pune",
+      "signatureItem": "Lassi, dal makhani, butter chicken",
+      "why": "Known for lassi, butter chicken, dal makhani and tandoori chicken.",
+      "evidence": [
+        {
+          "id": "ev-20261205-81",
+          "type": "blog",
+          "url": "https://lbb.in/pune/north-indian-restaurants-in-pune",
+          "title": "LBB Pune: Craving Murgh Or Parantha? The Best North Indian Restaurants",
+          "summary": "Per search summary: Satguru's Panjabi Rasoi known for its lassi, butter chicken, daal makhani and tandoori chicken. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-tawa-street__north-indian-meal",
+      "restaurantId": "pune-tawa-street",
+      "dishId": "north-indian-meal",
+      "cityId": "pune",
+      "signatureItem": "Naan with dal makhani",
+      "why": "Naans praised; one diner found the dal makhani less authentic than up north.",
+      "evidence": [
+        {
+          "id": "ev-20261205-82",
+          "type": "blog",
+          "url": "https://yappe.in/maharashtra/pune/tawa-street/354239",
+          "title": "Yappe: Tawa Street (reviews)",
+          "summary": "Per search summary: A reviewer found the naans good but the dal makhani 'not as authentic compared to the one we get in North'.",
+          "sentiment": "mixed",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Puran Da Dhaba (Pride Hotel)",
+      "area": "Shivajinagar",
+      "note": "Wanderlog reviewers highlight butter chicken and dal makhani; exact Wanderlog URL unconfirmed (1502417 or 1521688).",
+      "source": "https://wanderlog.com/place/details/1502417"
+    }
+  ]
+}

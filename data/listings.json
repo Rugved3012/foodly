@@ -4,18 +4,42 @@
     "restaurantId": "pune-garden-vada-pav",
     "dishId": "vada-pav",
     "cityId": "pune",
-    "signatureItem": "Vada pav",
-    "why": "A Camp institution for vada pav, often named when Punekars argue about the city's best.",
+    "signatureItem": "Jumbo vada pav",
+    "why": "The name most Pune vada pav round-ups agree on: several outlets, and the jumbo vada pav is the famous order.",
     "evidence": [
       {
-        "id": "pune-garden-vada-pav__vada-pav__editorial",
-        "type": "editorial",
-        "title": "FoOdLY editorial seed",
-        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "id": "ev-20261205-1",
+        "type": "blog",
+        "url": "https://slurrp.com/food-trails/best-restaurants-to-try-puneri-vada-pav-at-1711625211467",
+        "title": "Slurrp: Best Restaurants To Try Puneri Vada Pav At",
+        "summary": "Per search summary: Garden Vada Pav described as perhaps the most popular vada pav spot in Pune, with several outlets; its jumbo vada pav is called famous. (Page-level attribution unconfirmed: the summary drew on several pages.)",
         "sentiment": "positive",
         "dishSpecific": true,
-        "local": true,
-        "editorialStrength": 5,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-20261205-2",
+        "type": "blog",
+        "url": "https://curlytales.com/?p=517934",
+        "title": "Curly Tales: 8 Best Vada Pav Spots In Pune",
+        "summary": "Per search summary: Garden Vada Pav listed among Pune's best vada pav spots. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-20261205-3",
+        "type": "blog",
+        "url": "https://www.holidify.com/pages/pune-street-food-guide-1634.html",
+        "title": "Holidify: Pune Street Food, 15 Must-Visit Places",
+        "summary": "Per search summary: Garden Vada Pav named among the city's must-visit street food stops. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": false,
+        "local": false,
         "capturedOn": "2026-12-05",
         "verified": false
       }
@@ -29,17 +53,17 @@
     "dishId": "vada-pav",
     "cityId": "pune",
     "signatureItem": "Vada pav",
-    "why": "A long-running Pune vada pav name with multiple outlets; consistent and easy to find.",
+    "why": "A go-to stall on Congress House Road in vada pav lists.",
     "evidence": [
       {
-        "id": "pune-joshi-wadewale__vada-pav__editorial",
-        "type": "editorial",
-        "title": "FoOdLY editorial seed",
-        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "id": "ev-20261205-7",
+        "type": "blog",
+        "url": "https://www.mypunepulse.com/?p=184547",
+        "title": "My Pune Pulse: 13 Must-Try Vada Pav Spots Every Punekar Swears By",
+        "summary": "Per search summary: Joshi Wadewale (Congress House Road) listed as a go-to vada pav stall. (Page-level attribution unconfirmed: the summary drew on several pages.)",
         "sentiment": "positive",
         "dishSpecific": true,
-        "local": true,
-        "editorialStrength": 3,
+        "local": false,
         "capturedOn": "2026-12-05",
         "verified": false
       }
@@ -52,19 +76,44 @@
     "restaurantId": "pune-sp-biryani",
     "dishId": "biryani",
     "cityId": "pune",
-    "signatureItem": "Mutton biryani",
-    "why": "Old-Pune biryani house that comes up whenever Pune biryani is discussed.",
+    "signatureItem": "Sajuk ghee mutton dum biryani",
+    "why": "In nearly every Pune biryani list: 13+ styles, dark and spicy Maharashtrian, the ghee mutton dum is the famous one.",
     "evidence": [
       {
-        "id": "pune-sp-biryani__biryani__editorial",
-        "type": "editorial",
-        "title": "FoOdLY editorial seed",
-        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "id": "ev-20261205-63",
+        "type": "blog",
+        "url": "https://trip101.com/article/best-biryani-in-pune",
+        "title": "Trip101: 12 Best Spots For Biryani In Pune",
+        "summary": "Per search summary: SP's Biryani House has over 13 styles of biryani and is most famous for its Sajuk Ghee Mutton Dum Biryani. (Page-level attribution unconfirmed: the summary drew on several pages.)",
         "sentiment": "positive",
         "dishSpecific": true,
-        "local": true,
-        "editorialStrength": 5,
+        "local": false,
         "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-20261205-64",
+        "type": "blog",
+        "url": "https://lbb.in/pune/best-biryani-pune",
+        "title": "LBB Pune: Best Biryani In Pune",
+        "summary": "Per search summary: SP's style described as dark, spicy Maharashtrian biryani. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-20261205-65",
+        "type": "blog",
+        "url": "https://curlytales.com/5-restaurants-for-the-best-biryanis-in-pune/amp/",
+        "title": "Curly Tales: 13 Best Biryani Places In Pune (2020)",
+        "summary": "Per search summary: SP's Biryani House appears in the list. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2020-01-01",
         "verified": false
       }
     ],
@@ -124,18 +173,18 @@
     "restaurantId": "pune-blue-nile",
     "dishId": "biryani",
     "cityId": "pune",
-    "signatureItem": "Chicken biryani",
-    "why": "A Camp biryani stalwart with a loyal following.",
+    "signatureItem": "Irani-style biryani",
+    "why": "A landmark for Irani-style biryani.",
     "evidence": [
       {
-        "id": "pune-blue-nile__biryani__editorial",
-        "type": "editorial",
-        "title": "FoOdLY editorial seed",
-        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "id": "ev-20261205-66",
+        "type": "blog",
+        "url": "https://www.eazydiner.com/food-trends/top-6-biryani-places-in-pune",
+        "title": "EazyDiner: 6 Biryani Places in Pune",
+        "summary": "Per search summary: Blue Nile called a landmark establishment known for its Irani-style biryani. (Page-level attribution unconfirmed: the summary drew on several pages.)",
         "sentiment": "positive",
         "dishSpecific": true,
-        "local": true,
-        "editorialStrength": 4,
+        "local": false,
         "capturedOn": "2026-12-05",
         "verified": false
       }
@@ -149,17 +198,17 @@
     "dishId": "biryani",
     "cityId": "pune",
     "signatureItem": "Biryani",
-    "why": "Old Camp restaurant known for Mughlai food and biryani.",
+    "why": "Recurs in Pune biryani lists.",
     "evidence": [
       {
-        "id": "pune-george__biryani__editorial",
-        "type": "editorial",
-        "title": "FoOdLY editorial seed",
-        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "id": "ev-20261205-72",
+        "type": "blog",
+        "url": "https://trip101.com/article/best-biryani-in-pune",
+        "title": "Trip101: 12 Best Spots For Biryani In Pune",
+        "summary": "Per search summary: George Restaurant (near Camp) recurs among Pune biryani picks. (Page-level attribution unconfirmed: the summary drew on several pages.)",
         "sentiment": "positive",
         "dishSpecific": true,
-        "local": true,
-        "editorialStrength": 3,
+        "local": false,
         "capturedOn": "2026-12-05",
         "verified": false
       }
@@ -173,17 +222,17 @@
     "dishId": "cakes-desserts",
     "cityId": "pune",
     "signatureItem": "Mawa cake & Shrewsbury biscuits",
-    "why": "The bakery Punekars send boxes of to relatives abroad.",
+    "why": "The Camp landmark since 1955: mawa cake, Shrewsbury, Brazil nut and khari biscuits.",
     "evidence": [
       {
-        "id": "pune-kayani__cakes-desserts__editorial",
-        "type": "editorial",
-        "title": "FoOdLY editorial seed",
-        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "id": "ev-20261205-135",
+        "type": "blog",
+        "url": "https://lbb.in/pune/five-things-know-kayani-bakery",
+        "title": "LBB Pune: Kayani Bakery, Why You Must Visit This 70-Year-Old Iconic Bakery",
+        "summary": "Per search summary: Serving from East Street, Camp since August 1955; known for plain vanilla cake, mawa cake, Brazil nut, ginger and khari biscuits.",
         "sentiment": "positive",
         "dishSpecific": true,
-        "local": true,
-        "editorialStrength": 5,
+        "local": false,
         "capturedOn": "2026-12-05",
         "verified": false
       }
@@ -244,19 +293,32 @@
     "restaurantId": "pune-vaishali",
     "dishId": "south-indian",
     "cityId": "pune",
-    "signatureItem": "SPDP & dosa",
-    "why": "FC Road's breakfast address and a student rite of passage.",
+    "signatureItem": "Masala dosa, idli sambar, Mysore cheese masala dosa",
+    "why": "A long-standing FC Road institution for South Indian staples.",
     "evidence": [
       {
-        "id": "pune-vaishali__south-indian__editorial",
-        "type": "editorial",
-        "title": "FoOdLY editorial seed",
-        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "id": "ev-20261205-83",
+        "type": "blog",
+        "url": "https://www.happycow.net/reviews/vaishali-pune-13917",
+        "title": "HappyCow: Vaishali, Pune (reviews)",
+        "summary": "Per search summary: Reviewers call it a long-standing institution known for masala dosa, idli sambar and uttapam.",
         "sentiment": "positive",
         "dishSpecific": true,
-        "local": true,
-        "editorialStrength": 5,
+        "local": false,
         "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-20261205-84",
+        "type": "blog",
+        "url": "https://curlytales.com/best-dosa-places-in-pune/amp/",
+        "title": "Curly Tales: 8 Best Dosa Places In Pune (2019)",
+        "summary": "Per search summary: Vaishali's Mysore cheese masala dosa praised. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2019-01-01",
         "verified": false
       }
     ],
@@ -269,17 +331,17 @@
     "dishId": "south-indian",
     "cityId": "pune",
     "signatureItem": "Dosa & idli",
-    "why": "Vaishali's FC Road neighbour with its own loyal camp.",
+    "why": "Named alongside Vaishali as a long-time FC Road go-to.",
     "evidence": [
       {
-        "id": "pune-rupali__south-indian__editorial",
-        "type": "editorial",
-        "title": "FoOdLY editorial seed",
-        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "id": "ev-20261205-85",
+        "type": "blog",
+        "url": "https://lbb.in/pune/south-indian-restaurants",
+        "title": "LBB Pune: South Indian Restaurants",
+        "summary": "Per search summary: Vaishali and Roopali on FC Road named as long-time go-to spots. (Page-level attribution unconfirmed: the summary drew on several pages.)",
         "sentiment": "positive",
         "dishSpecific": true,
-        "local": true,
-        "editorialStrength": 4,
+        "local": false,
         "capturedOn": "2026-12-05",
         "verified": false
       }
@@ -292,19 +354,20 @@
     "restaurantId": "pune-wadeshwar",
     "dishId": "south-indian",
     "cityId": "pune",
-    "signatureItem": "Dosa",
-    "why": "FC Road South Indian spot often listed alongside Vaishali and Rupali.",
+    "signatureItem": "Ghee idli, Mysore dosa",
+    "why": "Ghee idli and Mysore dosa are the must-haves.",
     "evidence": [
       {
-        "id": "pune-wadeshwar__south-indian__editorial",
-        "type": "editorial",
-        "title": "FoOdLY editorial seed",
-        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
+        "id": "ev-20261205-86",
+        "type": "blog",
+        "url": "https://curlytales.com/best-dosa-places-in-pune/amp/",
+        "title": "Curly Tales: 8 Best Dosa Places In Pune (2019)",
+        "summary": "Per search summary: Wadeshwar recommended for ghee idli and Mysore dosa (also ghee dosa, pav bhaji). (Page-level attribution unconfirmed: the summary drew on several pages.)",
         "sentiment": "positive",
         "dishSpecific": true,
-        "local": true,
-        "editorialStrength": 3,
+        "local": false,
         "capturedOn": "2026-12-05",
+        "publishedOn": "2019-01-01",
         "verified": false
       }
     ],
@@ -316,18 +379,18 @@
     "restaurantId": "pune-shreyas",
     "dishId": "veg-thali",
     "cityId": "pune",
-    "signatureItem": "Maharashtrian veg thali",
-    "why": "Deccan's go-to Maharashtrian thali house.",
+    "signatureItem": "Konkanastha Maharashtrian thali",
+    "why": "Reviews conflict: one calls it the best Konkanastha thali, another says it lacked Maharashtrian taste.",
     "evidence": [
       {
-        "id": "pune-shreyas__veg-thali__editorial",
-        "type": "editorial",
-        "title": "FoOdLY editorial seed",
-        "summary": "Added by the FoOdLY team as a well-known starting point. No external sources have been attached and verified yet.",
-        "sentiment": "positive",
+        "id": "ev-20261205-108",
+        "type": "blog",
+        "url": "https://www.tripadvisor.in/Restaurant_Review-g297654-d3661975-Reviews-Shreyas-Pune_Pune_District_Maharashtra.html",
+        "title": "Tripadvisor: Shreyas, Pune (reviews)",
+        "summary": "Per search summary: One reviewer calls it the best Konkanastha Maharashtrian thali; another complained it lacked Maharashtrian taste.",
+        "sentiment": "mixed",
         "dishSpecific": true,
-        "local": true,
-        "editorialStrength": 4,
+        "local": false,
         "capturedOn": "2026-12-05",
         "verified": false
       }
@@ -792,6 +855,438 @@
     "updatedOn": "2026-12-05"
   },
   {
+    "id": "pune-chilimili__bengali",
+    "restaurantId": "pune-chilimili",
+    "dishId": "bengali",
+    "cityId": "pune",
+    "signatureItem": "Kolkata-style biryani & fish",
+    "why": "The most consistently praised Bengali spot: famous among locals, reviewers single out the biryani and fish.",
+    "evidence": [
+      {
+        "id": "ev-20261205-94",
+        "type": "blog",
+        "url": "https://www.district.in/dining/pune/chilimili-pimple-saudagar",
+        "title": "District: Chilimili, Pimple Saudagar (diner reviews)",
+        "summary": "Per search summary: Reviewers single out its Kolkata-style biryani and fish dishes.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-20261205-95",
+        "type": "blog",
+        "url": "https://zeezest.com/food/best-bengali-restaurants-in-pune-authentic-bengali-cuisine-and-top-dining-spots-7084",
+        "title": "Zee Zest: From Kolkata, With Love, Best Bengali Restaurants In Pune",
+        "summary": "Per search summary: Chilimili called famous among locals for traditional Bengali food. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-aha-baangali__bengali",
+    "restaurantId": "pune-aha-baangali",
+    "dishId": "bengali",
+    "cityId": "pune",
+    "signatureItem": "Bengali thali / fish",
+    "why": "Several outlets; called one of the best Bengali restaurants in Pune.",
+    "evidence": [
+      {
+        "id": "ev-20261205-96",
+        "type": "blog",
+        "url": "https://lbb.in/delhi/aha-bengali-food-delivery-pune",
+        "title": "LBB: This Bengali Restaurant Will Make You Say Khub Bhalo With Every Bite",
+        "summary": "Per search summary: Aha! Baangali called one of the best Bengali restaurants in Pune.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-20261205-97",
+        "type": "blog",
+        "url": "https://lbb.in/pune/aha-baangali-1eb1a4/",
+        "title": "LBB Pune: Aha Baangali (reader post)",
+        "summary": "Per search summary: Aha! Baangali has multiple outlets in the city.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-apyayan__bengali",
+    "restaurantId": "pune-apyayan",
+    "dishId": "bengali",
+    "cityId": "pune",
+    "signatureItem": "Bengali meal",
+    "why": "'Pure Bengali cuisine filled with spice and flavours.'",
+    "evidence": [
+      {
+        "id": "ev-20261205-98",
+        "type": "blog",
+        "url": "https://curlytales.com/restaurants-in-pune-that-serve-authentic-bengali-meals/amp/",
+        "title": "Curly Tales: 5 Restaurants In Pune That Serve Authentic Bengali Meals",
+        "summary": "Per search summary: Apyayan serves 'pure Bengali cuisine filled with spice and flavours'.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-just-bengali__bengali",
+    "restaurantId": "pune-just-bengali",
+    "dishId": "bengali",
+    "cityId": "pune",
+    "signatureItem": "Bengali meal",
+    "why": "Good food ratings, but one diner found it lacking authenticity.",
+    "evidence": [
+      {
+        "id": "ev-20261205-99",
+        "type": "blog",
+        "url": "https://www.district.in/dining/pune/just-bengali-restaurant-hadapsar",
+        "title": "District: Just Bengali Restaurant, Hadapsar (diner reviews)",
+        "summary": "Per search summary: Food rated well overall, but one reviewer felt it lacked the authenticity and flavour expected.",
+        "sentiment": "mixed",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-nawab-asia__biryani",
+    "restaurantId": "pune-nawab-asia",
+    "dishId": "biryani",
+    "cityId": "pune",
+    "signatureItem": "Biryani",
+    "why": "magicpin's guide rates it among the best places for biryani.",
+    "evidence": [
+      {
+        "id": "ev-20261205-67",
+        "type": "blog",
+        "url": "https://magicpin.in/blog/best-biryani-outlets-pune/",
+        "title": "magicpin: Best Biryani Outlets In Pune",
+        "summary": "Per search summary: Nawab Asia called among the best places in Pune to eat 'some awesome biryani'.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-khiva__biryani",
+    "restaurantId": "pune-khiva",
+    "dishId": "biryani",
+    "cityId": "pune",
+    "signatureItem": "Biryani",
+    "why": "In magicpin's biryani guide.",
+    "evidence": [
+      {
+        "id": "ev-20261205-68",
+        "type": "blog",
+        "url": "https://magicpin.in/blog/best-biryani-outlets-pune/",
+        "title": "magicpin: Best Biryani Outlets In Pune",
+        "summary": "Per search summary: Khiva appears in magicpin's biryani guide.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-zeeshan__biryani",
+    "restaurantId": "pune-zeeshan",
+    "dishId": "biryani",
+    "cityId": "pune",
+    "signatureItem": "Hyderabadi biryani",
+    "why": "The pick for Hyderabadi style.",
+    "evidence": [
+      {
+        "id": "ev-20261205-69",
+        "type": "blog",
+        "url": "https://lbb.in/delhi/hyderabadi-biryani-places-in-pune",
+        "title": "LBB: Ditch The Fork & Dig Into The Best Hyderabadi Biryani In Pune",
+        "summary": "Per search summary: Zeeshan (Pimple Nilakh, Hinjewadi) named the choice for Hyderabadi-style biryani. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-savya-rasa__biryani",
+    "restaurantId": "pune-savya-rasa",
+    "dishId": "biryani",
+    "cityId": "pune",
+    "signatureItem": "Kongu mutton biryani",
+    "why": "South Indian regional biryani.",
+    "evidence": [
+      {
+        "id": "ev-20261205-70",
+        "type": "blog",
+        "url": "https://www.eazydiner.com/food-trends/top-6-biryani-places-in-pune",
+        "title": "EazyDiner: 6 Biryani Places in Pune",
+        "summary": "Per search summary: Savya Rasa recommended for South Indian regional styles, naming its Kongu Mutton Biryani. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-charcoal-eats__biryani",
+    "restaurantId": "pune-charcoal-eats",
+    "dishId": "biryani",
+    "cityId": "pune",
+    "signatureItem": "Biryani (20+ varieties)",
+    "why": "Over 20 biryanis, veg and non-veg.",
+    "evidence": [
+      {
+        "id": "ev-20261205-71",
+        "type": "blog",
+        "url": "https://lbb.in/pune/best-biryani-pune",
+        "title": "LBB Pune: Best Biryani In Pune",
+        "summary": "Per search summary: Charcoal Eats has over 20 varieties of biryani, veg and non-veg. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-burger-craft__burgers",
+    "restaurantId": "pune-burger-craft",
+    "dishId": "burgers",
+    "cityId": "pune",
+    "signatureItem": "Burgers",
+    "why": "In District's guide to Pune burger spots.",
+    "evidence": [
+      {
+        "id": "ev-20261205-118",
+        "type": "blog",
+        "url": "https://www.district.in/blog/burgers-pune",
+        "title": "District: A Guide to Explore Burger Spots Across Pune",
+        "summary": "Per search summary: Burger Craft (Aundh) included.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-pavlovs__burgers",
+    "restaurantId": "pune-pavlovs",
+    "dishId": "burgers",
+    "cityId": "pune",
+    "signatureItem": "Burgers",
+    "why": "In District's guide to Pune burger spots.",
+    "evidence": [
+      {
+        "id": "ev-20261205-119",
+        "type": "blog",
+        "url": "https://www.district.in/blog/burgers-pune",
+        "title": "District: A Guide to Explore Burger Spots Across Pune",
+        "summary": "Per search summary: Pavlov's (Koregaon Park) included.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-pk-burger__burgers",
+    "restaurantId": "pune-pk-burger",
+    "dishId": "burgers",
+    "cityId": "pune",
+    "signatureItem": "Burgers",
+    "why": "A Camp street-side pick in District's burger guide.",
+    "evidence": [
+      {
+        "id": "ev-20261205-120",
+        "type": "blog",
+        "url": "https://www.district.in/blog/burgers-pune",
+        "title": "District: A Guide to Explore Burger Spots Across Pune",
+        "summary": "Per search summary: PK Burger & Kabab Point (Camp Area) included.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-burger-11__burgers",
+    "restaurantId": "pune-burger-11",
+    "dishId": "burgers",
+    "cityId": "pune",
+    "signatureItem": "Burgers (delivery)",
+    "why": "Delivery-only kitchen whose burgers 'no one can stop talking about'.",
+    "evidence": [
+      {
+        "id": "ev-20261205-121",
+        "type": "blog",
+        "url": "https://lbb.in/pune/best-burgers-pune",
+        "title": "LBB Pune: Bite Into 11 Of The Best Burgers In Pune",
+        "summary": "Per search summary: Burger 11, delivery-only, serves burgers 'that no one can stop talking about'.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-super-burgers__burgers",
+    "restaurantId": "pune-super-burgers",
+    "dishId": "burgers",
+    "cityId": "pune",
+    "signatureItem": "Burgers",
+    "why": "On Curly Tales' list of 10 burger places.",
+    "evidence": [
+      {
+        "id": "ev-20261205-122",
+        "type": "blog",
+        "url": "https://curlytales.com/?p=389227",
+        "title": "Curly Tales: 10 Burger Places In Pune",
+        "summary": "Per search summary: Super Burgers (Koregaon Park) included.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-hardyz__burgers",
+    "restaurantId": "pune-hardyz",
+    "dishId": "burgers",
+    "cityId": "pune",
+    "signatureItem": "Burgers (open 24 hours)",
+    "why": "Open 24 hours; on Curly Tales' list.",
+    "evidence": [
+      {
+        "id": "ev-20261205-123",
+        "type": "blog",
+        "url": "https://curlytales.com/?p=389227",
+        "title": "Curly Tales: 10 Burger Places In Pune",
+        "summary": "Per search summary: Hardyz Burger (Baner, open 24 hours) included.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-epic-burger__burgers",
+    "restaurantId": "pune-epic-burger",
+    "dishId": "burgers",
+    "cityId": "pune",
+    "signatureItem": "Smash burger",
+    "why": "A diner calls it one of the best smash burger spots in Pune.",
+    "evidence": [
+      {
+        "id": "ev-20261205-124",
+        "type": "blog",
+        "url": "https://www.district.in/dining/pune/the-epic-burger-kalyani-nagar",
+        "title": "District: The Epic Burger, Kalyani Nagar (diner reviews)",
+        "summary": "Per search summary: A reviewer calls it 'definitely one of the best spots for smash burgers in Pune'.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-rastaman__burgers",
+    "restaurantId": "pune-rastaman",
+    "dishId": "burgers",
+    "cityId": "pune",
+    "signatureItem": "Burgers",
+    "why": "In magicpin's burger guide.",
+    "evidence": [
+      {
+        "id": "ev-20261205-125",
+        "type": "blog",
+        "url": "https://magicpin.com/blog/india/pune/food-and-beverage/best-burger-in-pune",
+        "title": "magicpin: Best Burger In Pune",
+        "summary": "Per search summary: Rastaman Soul Food Kitchen, opposite Balewadi High Street, included.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
     "id": "pune-tawa-street__butter-chicken",
     "restaurantId": "pune-tawa-street",
     "dishId": "butter-chicken",
@@ -970,6 +1465,2552 @@
         "local": false,
         "capturedOn": "2026-12-05",
         "publishedOn": "2019-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-cake-n-counter__cakes-desserts",
+    "restaurantId": "pune-cake-n-counter",
+    "dishId": "cakes-desserts",
+    "cityId": "pune",
+    "signatureItem": "Square buttercream cakes",
+    "why": "Known for square cakes with thick buttercream icing.",
+    "evidence": [
+      {
+        "id": "ev-20261205-136",
+        "type": "blog",
+        "url": "https://www.indiacakes.com/blog/15-famous-bakeries-in-pune-local-secrets-for-custom-cakes.html",
+        "title": "IndiaCakes: 15 Famous Bakeries in Pune (2025)",
+        "summary": "Per search summary: Cake-N-Counter known for signature square cakes with thick buttercream icing; diners recommend it for birthday cakes. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2025-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-pasteur-bakery__cakes-desserts",
+    "restaurantId": "pune-pasteur-bakery",
+    "dishId": "cakes-desserts",
+    "cityId": "pune",
+    "signatureItem": "Cakes & ice cream",
+    "why": "'A delightful haven for dessert lovers.'",
+    "evidence": [
+      {
+        "id": "ev-20261205-137",
+        "type": "blog",
+        "url": "https://wanderlog.com/place/details/1515415/pasteur-bakery",
+        "title": "Wanderlog: Pasteur Bakery (reviews)",
+        "summary": "Per search summary: A reviewer calls it a delightful haven for dessert lovers; cakes and ice cream highlighted.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-persian-bakery__cakes-desserts",
+    "restaurantId": "pune-persian-bakery",
+    "dishId": "cakes-desserts",
+    "cityId": "pune",
+    "signatureItem": "Old-school bakes",
+    "why": "Founded 1921 in Kolsa Galli, Camp.",
+    "evidence": [
+      {
+        "id": "ev-20261205-138",
+        "type": "blog",
+        "url": "https://www.outlooktraveller.com/experiences/food-and-drink/five-old-bakeries-in-pune-you-must-visit",
+        "title": "Outlook Traveller: Visit Old Bakeries In Pune For A Taste of Nostalgia",
+        "summary": "Per search summary: Persian Bakery founded in 1921, main outlet in Kolsa Galli, Camp; newer branch in Kalyani Nagar. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": false,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-spicer-bakery__cakes-desserts",
+    "restaurantId": "pune-spicer-bakery",
+    "dishId": "cakes-desserts",
+    "cityId": "pune",
+    "signatureItem": "Brownies, lamingtons, doughnuts",
+    "why": "Chunky brownies and lamingtons at low prices.",
+    "evidence": [
+      {
+        "id": "ev-20261205-139",
+        "type": "blog",
+        "url": "https://lbb.in/pune/hidden-gems-old-school-bakeries-in-pune",
+        "title": "LBB Pune: Hidden Gems, Old-School Bakeries",
+        "summary": "Per search summary: Spicer College Bakery: chunky brownies, lamingtons, glazed doughnuts and old-school puffs, prices starting low. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-french-window__cakes-desserts",
+    "restaurantId": "pune-french-window",
+    "dishId": "cakes-desserts",
+    "cityId": "pune",
+    "signatureItem": "Patisserie",
+    "why": "An award-winning patisserie in Koregaon Park.",
+    "evidence": [
+      {
+        "id": "ev-20261205-140",
+        "type": "blog",
+        "url": "https://housing.com/news/bakeries-in-pune",
+        "title": "Housing.com: Famous bakeries in Pune",
+        "summary": "Per search summary: The French Window Patisserie described as an award-winning famous bakery in Pune. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-sainath-khanaval__chicken-thali",
+    "restaurantId": "pune-sainath-khanaval",
+    "dishId": "chicken-thali",
+    "cityId": "pune",
+    "signatureItem": "Chicken thali",
+    "why": "Diners call it one of the best chicken thalis in Pune, and one thali nearly feeds two.",
+    "evidence": [
+      {
+        "id": "ev-20261205-45",
+        "type": "blog",
+        "url": "https://www.district.in/dining/pune/sainath-khanaval-sadashiv-peth",
+        "title": "District: Sainath Khanaval, Sadashiv Peth (diner reviews)",
+        "summary": "Per search summary: One diner calls it one of the best chicken thalis in Pune; another says portions are generous and one thali nearly feeds two.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-sugrans-kolhapuri__chicken-thali",
+    "restaurantId": "pune-sugrans-kolhapuri",
+    "dishId": "chicken-thali",
+    "cityId": "pune",
+    "signatureItem": "Chicken mini thali",
+    "why": "A Kolhapuri non-veg spot with a budget mini thali.",
+    "evidence": [
+      {
+        "id": "ev-20261205-46",
+        "type": "blog",
+        "url": "https://lbb.in/pune/best-kolhapuri-thalis-must-try-pune/",
+        "title": "LBB Pune: Satiate Your Inner Carnivore, Best Kolhapuri Thalis",
+        "summary": "Per search summary: Sugran's Kolhapuri Non-Veg (Sadashiv Peth) serves chicken and mutton thalis; chicken mini thali from INR 155. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-maratha-kolhapur-darbar__chicken-thali",
+    "restaurantId": "pune-maratha-kolhapur-darbar",
+    "dishId": "chicken-thali",
+    "cityId": "pune",
+    "signatureItem": "Kolhapuri chicken thali",
+    "why": "Kolhapuri-style chicken thali.",
+    "evidence": [
+      {
+        "id": "ev-20261205-47",
+        "type": "blog",
+        "url": "https://lbb.in/pune/best-kolhapuri-thalis-must-try-pune/",
+        "title": "LBB Pune: Satiate Your Inner Carnivore, Best Kolhapuri Thalis",
+        "summary": "Per search summary: Maratha Kolhapur Darbar: chicken thali from INR 350. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-hotel-kokan-kolhapuri__chicken-thali",
+    "restaurantId": "pune-hotel-kokan-kolhapuri",
+    "dishId": "chicken-thali",
+    "cityId": "pune",
+    "signatureItem": "Chicken thali (chicken sukka)",
+    "why": "One reviewer rates the chapati and chicken sukka as the best of the thali (but warns off the seafood thali).",
+    "evidence": [
+      {
+        "id": "ev-20261205-48",
+        "type": "blog",
+        "url": "https://www.district.in/dining/pune/hotel-kokan-kolhapuri-chinchwad",
+        "title": "District: Hotel Kokan Kolhapuri, Chinchwad (diner reviews)",
+        "summary": "Per search summary: A reviewer says the chapati and chicken sukka are two of the best items on the thali; also advises avoiding the seafood thali.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-thali-circle__chicken-thali",
+    "restaurantId": "pune-thali-circle",
+    "dishId": "chicken-thali",
+    "cityId": "pune",
+    "signatureItem": "Maharashtrian thali",
+    "why": "Highest-rated in EazyDiner's Maharashtrian round-up, though not chicken-specific.",
+    "evidence": [
+      {
+        "id": "ev-20261205-49",
+        "type": "blog",
+        "url": "https://www.eazydiner.com/food-trends/maharashtrian-food-in-pune-best-thali-misal-pav-and-traditional-dishes-to-try",
+        "title": "EazyDiner: Maharashtrian Food in Pune, Best Thali, Misal Pav and More",
+        "summary": "Per search summary: Thali Circle (Baner Road) rated highest among the Pune Maharashtrian picks; ₹800 for two.",
+        "sentiment": "positive",
+        "dishSpecific": false,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-mona-foods__chole-bhature",
+    "restaurantId": "pune-mona-foods",
+    "dishId": "chole-bhature",
+    "cityId": "pune",
+    "signatureItem": "Classic chole bhature",
+    "why": "One of Pune's oldest spots for it, cheap and long-loved.",
+    "evidence": [
+      {
+        "id": "ev-20261205-23",
+        "type": "blog",
+        "url": "https://curlytales.com/best-chole-bhature-places-in-pune/amp/",
+        "title": "Curly Tales: 10 Best Chole Bhature Places In Pune (2020)",
+        "summary": "Per search summary: Mona Foods (Camp, MG Road) 'is famous for its delicious classic chole bhaturas which has bewitched Pune since ages'. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2020-01-01",
+        "verified": false
+      },
+      {
+        "id": "ev-20261205-24",
+        "type": "blog",
+        "url": "https://lbb.in/pune/best-chole-bhature-pune",
+        "title": "LBB Pune: Breakfast Or A Snack? The Best Chole Bhature In Pune",
+        "summary": "Per search summary: Mona Foods named as a long-standing favourite. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-cream-centre__chole-bhature",
+    "restaurantId": "pune-cream-centre",
+    "dishId": "chole-bhature",
+    "cityId": "pune",
+    "signatureItem": "Chole bhature",
+    "why": "One list puts it at the top: the dish most of its customers order.",
+    "evidence": [
+      {
+        "id": "ev-20261205-25",
+        "type": "blog",
+        "url": "https://curlytales.com/best-chole-bhature-places-in-pune-2/amp/",
+        "title": "Curly Tales: 8 Best Chole Bhature Places In Pune (2020)",
+        "summary": "Per search summary: Cream Centre (Phoenix Market City): 'their chole bhature is the best and is ordered by a majority of their customers'. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2020-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-wadeshwar__chole-bhature",
+    "restaurantId": "pune-wadeshwar",
+    "dishId": "chole-bhature",
+    "cityId": "pune",
+    "signatureItem": "Chole bhature",
+    "why": "Better known for South Indian, but its chole bhature is called 'a class apart'.",
+    "evidence": [
+      {
+        "id": "ev-20261205-26",
+        "type": "blog",
+        "url": "https://curlytales.com/best-chole-bhature-places-in-pune/amp/",
+        "title": "Curly Tales: 10 Best Chole Bhature Places In Pune (2020)",
+        "summary": "Per search summary: Wadeshwar's chole bhature described as 'a class apart'. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2020-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-pink-turbann__chole-bhature",
+    "restaurantId": "pune-pink-turbann",
+    "dishId": "chole-bhature",
+    "cityId": "pune",
+    "signatureItem": "Chole bhature",
+    "why": "Fluffy bhatura, flavourful chole.",
+    "evidence": [
+      {
+        "id": "ev-20261205-27",
+        "type": "blog",
+        "url": "https://lbb.in/pune/best-chole-bhature-pune",
+        "title": "LBB Pune: Breakfast Or A Snack? The Best Chole Bhature In Pune",
+        "summary": "Per search summary: Pink Turbann (Aundh): 'the Bhatura is fluffy and the Chole is really flavoursome'. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-haryana-handi__chole-bhature",
+    "restaurantId": "pune-haryana-handi",
+    "dishId": "chole-bhature",
+    "cityId": "pune",
+    "signatureItem": "Paneer chole bhature",
+    "why": "LBB's write-up puts its paneer chole bhature at the top of its order list.",
+    "evidence": [
+      {
+        "id": "ev-20261205-28",
+        "type": "blog",
+        "url": "https://lbb.in/pune/haryana-handi-viman-nagar",
+        "title": "LBB Pune: Chole Bhature, Bedmi Puri & More at Haryana Handi",
+        "summary": "Per search summary: 'At the top of our recommendation is Paneer Chole Bhature.'",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-satkar-rice-plate__fish-thali",
+    "restaurantId": "pune-satkar-rice-plate",
+    "dishId": "fish-thali",
+    "cityId": "pune",
+    "signatureItem": "Surmai / seafood thali",
+    "why": "Fresh fish, Malvani-Konkan style; 'best place for seafood thalis on Sinhagad Road'. Prices on the higher side.",
+    "evidence": [
+      {
+        "id": "ev-20261205-109",
+        "type": "blog",
+        "url": "https://www.district.in/dining/pune/satkar-rice-plate-house-sinhgad-road",
+        "title": "District: Satkar Rice Plate House, Sinhgad Road (diner reviews)",
+        "summary": "Per search summary: Reviewers praise fish freshness and authentic Malvani/Konkan style; one calls it the best place for seafood thalis on Sinhagad Road; a later review notes higher prices.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-the-fish-thali__fish-thali",
+    "restaurantId": "pune-the-fish-thali",
+    "dishId": "fish-thali",
+    "cityId": "pune",
+    "signatureItem": "Surmai, pomfret, bangda, bombil or prawn thali",
+    "why": "One reviewer: 'probably the best fish thali in the town'.",
+    "evidence": [
+      {
+        "id": "ev-20261205-110",
+        "type": "blog",
+        "url": "https://wanderlog.com/place/details/3453806/the-fish-thali",
+        "title": "Wanderlog: The Fish Thali (reviews)",
+        "summary": "Per search summary: A reviewer calls it 'probably the best fish thali in the town'; surmai, pomfret, bangda, bombil and prawn thalis.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-fish-curry-rice__fish-thali",
+    "restaurantId": "pune-fish-curry-rice",
+    "dishId": "fish-thali",
+    "cityId": "pune",
+    "signatureItem": "Fish thali",
+    "why": "'One of the best fish thalis I've had in Pune', says one reviewer.",
+    "evidence": [
+      {
+        "id": "ev-20261205-111",
+        "type": "blog",
+        "url": "https://magicpin.in/Pune/Pashan/Restaurant/Fish-Curry-Rice/store/154173c/",
+        "title": "magicpin: Fish Curry Rice, Pashan (reviews)",
+        "summary": "Per search summary: A reviewer calls it one of the best fish thalis they've had in Pune; another says all the thali items were delicious.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-guru-sawant__fish-thali",
+    "restaurantId": "pune-guru-sawant",
+    "dishId": "fish-thali",
+    "cityId": "pune",
+    "signatureItem": "Surmai thali",
+    "why": "Authentic Malvani flavours and fresh fish, but one diner found the portion small for the price.",
+    "evidence": [
+      {
+        "id": "ev-20261205-112",
+        "type": "blog",
+        "url": "https://www.district.in/dining/pune/guru-sawant-malwan-katta-karve-nagar",
+        "title": "District: Guru Sawant Malwan Katta, Karve Nagar (diner reviews)",
+        "summary": "Per search summary: Reviewers call the Malvani flavours authentic and fish fresh; another paid 600 for a surmai thali with a 'ridiculously small' portion. Listing showed it closed at snapshot time.",
+        "sentiment": "mixed",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-gelato-italiano__gelato",
+    "restaurantId": "pune-gelato-italiano",
+    "dishId": "gelato",
+    "cityId": "pune",
+    "signatureItem": "Gelato",
+    "why": "Several outlets; called a standout parlour.",
+    "evidence": [
+      {
+        "id": "ev-20261205-141",
+        "type": "blog",
+        "url": "https://www.magicpin.in/blog/india/pune/food-and-beverage/best-ice-creams-pune",
+        "title": "magicpin: Best Ice Creams In Pune",
+        "summary": "Per search summary: Gelato Italiano called a standout parlour whose ice creams leave diners happy after the first bite.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-de-roma__gelato",
+    "restaurantId": "pune-de-roma",
+    "dishId": "gelato",
+    "cityId": "pune",
+    "signatureItem": "Gelato (25+ flavours, some sugar-free)",
+    "why": "In a five-spot gelato round-up; 25+ flavours.",
+    "evidence": [
+      {
+        "id": "ev-20261205-142",
+        "type": "blog",
+        "url": "https://www.thebridgechronicle.com/lifestyle/best-gelato-spots-in-pune-satisfy-your-sweet-cravings-with-delicious-scoops",
+        "title": "The Bridge Chronicle: Best Gelato Spots In Pune",
+        "summary": "Per search summary: De Roma Gelato d'Italia (Kharadi) has more than 25 flavours, some sugar-free.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-kawre__gelato",
+    "restaurantId": "pune-kawre",
+    "dishId": "gelato",
+    "cityId": "pune",
+    "signatureItem": "Ice cream",
+    "why": "A beloved local brand.",
+    "evidence": [
+      {
+        "id": "ev-20261205-143",
+        "type": "blog",
+        "url": "https://www.freepressjournal.in/pune/pune-guide-10-best-ice-cream-places-in-the-city-videos",
+        "title": "Free Press Journal: Pune Guide, 10 Best Ice Cream Places",
+        "summary": "Per search summary: Kawre named among Pune's beloved local ice cream brands.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-sujata-mastani__gelato",
+    "restaurantId": "pune-sujata-mastani",
+    "dishId": "gelato",
+    "cityId": "pune",
+    "signatureItem": "Mastani",
+    "why": "A beloved local brand.",
+    "evidence": [
+      {
+        "id": "ev-20261205-144",
+        "type": "blog",
+        "url": "https://www.freepressjournal.in/pune/pune-guide-10-best-ice-cream-places-in-the-city-videos",
+        "title": "Free Press Journal: Pune Guide, 10 Best Ice Cream Places",
+        "summary": "Per search summary: Sujata Mastani named among Pune's beloved local ice cream brands.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-khatri-bandhu__gelato",
+    "restaurantId": "pune-khatri-bandhu",
+    "dishId": "gelato",
+    "cityId": "pune",
+    "signatureItem": "Ice cream / mastani",
+    "why": "A beloved local brand.",
+    "evidence": [
+      {
+        "id": "ev-20261205-145",
+        "type": "blog",
+        "url": "https://www.freepressjournal.in/pune/pune-guide-10-best-ice-cream-places-in-the-city-videos",
+        "title": "Free Press Journal: Pune Guide, 10 Best Ice Cream Places",
+        "summary": "Per search summary: Khatri Bandhu named among Pune's beloved local ice cream brands.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-bhagat-tarachand__jain-food",
+    "restaurantId": "pune-bhagat-tarachand",
+    "dishId": "jain-food",
+    "cityId": "pune",
+    "signatureItem": "Jain thali / Jain versions of the menu",
+    "why": "LBB calls it the best destination for Jain foodies.",
+    "evidence": [
+      {
+        "id": "ev-20261205-100",
+        "type": "blog",
+        "url": "https://lbb.in/pune/date-night-jain-food-options-well-help-make-picking-place-easier",
+        "title": "LBB Pune: Date Night But Only A Few Jain Food Options?",
+        "summary": "Per search summary: Bhagat Tarachand called 'the best destination for all Jain foodies'.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-himmat-jain-bhojanshala__jain-food",
+    "restaurantId": "pune-himmat-jain-bhojanshala",
+    "dishId": "jain-food",
+    "cityId": "pune",
+    "signatureItem": "Unlimited Jain meal",
+    "why": "Flat charge, unlimited homely Jain food.",
+    "evidence": [
+      {
+        "id": "ev-20261205-101",
+        "type": "blog",
+        "url": "https://yappe.in/maharashtra/pune/himmat-jain-bhojanshala/313630",
+        "title": "Yappe: Himmat Jain Bhojanshala (reviews)",
+        "summary": "Per search summary: Praised as affordable; a reviewer notes a flat charge for unlimited homely food.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-aura-cafe__jain-food",
+    "restaurantId": "pune-aura-cafe",
+    "dishId": "jain-food",
+    "cityId": "pune",
+    "signatureItem": "Jain cafe food",
+    "why": "A cafe built around veg and Jain options.",
+    "evidence": [
+      {
+        "id": "ev-20261205-102",
+        "type": "blog",
+        "url": "https://www.district.in/dining/pune/aura-cafe-eatery-boba-bibvewadi",
+        "title": "District: Aura Cafe, Bibvewadi",
+        "summary": "Per search summary: Described as 'a delightful heaven' for vegetarian and Jain culinary experiences.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-jagruti-dining-hall__jain-food",
+    "restaurantId": "pune-jagruti-dining-hall",
+    "dishId": "jain-food",
+    "cityId": "pune",
+    "signatureItem": "Jain thali on request",
+    "why": "Gujarati/Rajasthani dining hall with Jain options.",
+    "evidence": [
+      {
+        "id": "ev-20261205-103",
+        "type": "blog",
+        "url": "https://magicpin.in/Pune/Budhwar-Peth/Restaurant/Jagruti-Dining-Hall/store/83288",
+        "title": "magicpin: Jagruti Dining Hall, Budhwar Peth",
+        "summary": "Per search summary: Listed with Jain options (listing).",
+        "sentiment": "positive",
+        "dishSpecific": false,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-kc-momos__momos",
+    "restaurantId": "pune-kc-momos",
+    "dishId": "momos",
+    "cityId": "pune",
+    "signatureItem": "Tandoori momos",
+    "why": "A reviewer says the tandoori momos are the one thing not to miss.",
+    "evidence": [
+      {
+        "id": "ev-20261205-34",
+        "type": "blog",
+        "url": "https://www.district.in/dining/pune/kc-momos-center-viman-nagar",
+        "title": "District: KC Momos Center, Viman Nagar (diner reviews)",
+        "summary": "Per search summary: One reviewer says the tandoori momos 'should not be missed'; ₹250 for two.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-momo-bae__momos",
+    "restaurantId": "pune-momo-bae",
+    "dishId": "momos",
+    "cityId": "pune",
+    "signatureItem": "Tandoori momos",
+    "why": "Reviewers call it their favourite momo place in town.",
+    "evidence": [
+      {
+        "id": "ev-20261205-35",
+        "type": "blog",
+        "url": "https://www.district.in/dining/pune/momo-bae-balewadi",
+        "title": "District: Momo Bae, Balewadi (diner reviews)",
+        "summary": "Per search summary: Reviewers call the tandoori momos excellent; one says it is their 'favorite/best momo place in town'.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-monkey-momo__momos",
+    "restaurantId": "pune-monkey-momo",
+    "dishId": "momos",
+    "cityId": "pune",
+    "signatureItem": "Kurkure & tandoori chicken momos",
+    "why": "Customers praise taste, freshness and the unusual varieties.",
+    "evidence": [
+      {
+        "id": "ev-20261205-36",
+        "type": "blog",
+        "url": "https://magicpin.in/Pune/B.t.-Kawade-Road/Restaurant/Monkey-Momo/store/17535b2/menu",
+        "title": "magicpin: Monkey Momo, Hadapsar (reviews)",
+        "summary": "Per search summary: Customers praise taste, freshness and varieties like Kurkure and tandoori chicken momos.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-yahoo-momos__momos",
+    "restaurantId": "pune-yahoo-momos",
+    "dishId": "momos",
+    "cityId": "pune",
+    "signatureItem": "Steamed, fried & tandoori momos",
+    "why": "A momo-only spot in Kothrud picked by District's momo guide.",
+    "evidence": [
+      {
+        "id": "ev-20261205-37",
+        "type": "blog",
+        "url": "https://www.district.in/blog/momo-places-pune",
+        "title": "District: Got a Momo Plan in Pune?",
+        "summary": "Per search summary: Yahoo!!! Momos in Kothrud focuses on steamed, fried and tandoori momos.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-yeti-and-the-monk__momos",
+    "restaurantId": "pune-yeti-and-the-monk",
+    "dishId": "momos",
+    "cityId": "pune",
+    "signatureItem": "Tibetan / Himalayan-style momos",
+    "why": "The pick for Himalayan-style food.",
+    "evidence": [
+      {
+        "id": "ev-20261205-38",
+        "type": "blog",
+        "url": "https://www.district.in/blog/momo-places-pune",
+        "title": "District: Got a Momo Plan in Pune?",
+        "summary": "Per search summary: Yeti And The Monk listed for Tibetan and Himalayan-style food.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-himalaya-momos__momos",
+    "restaurantId": "pune-himalaya-momos",
+    "dishId": "momos",
+    "cityId": "pune",
+    "signatureItem": "Momos",
+    "why": "In LBB's editorial momo list.",
+    "evidence": [
+      {
+        "id": "ev-20261205-39",
+        "type": "blog",
+        "url": "https://lbb.in/pune/best-momos-in-pune",
+        "title": "LBB Pune: Extra Chutney, Please, The Best Momos In Pune",
+        "summary": "Per search summary: Himalaya Momos included in LBB's list.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-bagban__mutton-specialties",
+    "restaurantId": "pune-bagban",
+    "dishId": "mutton-specialties",
+    "cityId": "pune",
+    "signatureItem": "Raan biryani",
+    "why": "LBB's pick for the best raan biryani it had in Pune.",
+    "evidence": [
+      {
+        "id": "ev-20261205-58",
+        "type": "blog",
+        "url": "https://lbb.in/pune/dishes-to-order-on-ramzan",
+        "title": "LBB Pune: Order In For Iftar, 8 Restaurants Delivering Ramzan Delicacies",
+        "summary": "Per search summary: 'The best raan biryani we had in Pune was at Bagban Restaurant on East Street', INR 990, succulent meat and well-layered rice.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-ahilyadevi__mutton-specialties",
+    "restaurantId": "pune-ahilyadevi",
+    "dishId": "mutton-specialties",
+    "cityId": "pune",
+    "signatureItem": "Raan, kheema karanjee, paya soup",
+    "why": "Beyond the thali: raan, kheema karanjee, paya soup and loin chops.",
+    "evidence": [
+      {
+        "id": "ev-20261205-59",
+        "type": "blog",
+        "url": "https://lbb.in/pune/ahilyadevis-thali-restaurants-in-pune",
+        "title": "LBB Pune: Gorge On Solapuri Mutton Thali, One Of The Best In Pune",
+        "summary": "Per search summary: Ahilyadevi's also serves raan, kheema karanjee, paya soup and loin chops.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-rahul-garden__mutton-specialties",
+    "restaurantId": "pune-rahul-garden",
+    "dishId": "mutton-specialties",
+    "cityId": "pune",
+    "signatureItem": "Mutton raan & mutton bhakri",
+    "why": "Famous for mutton bhakri and its raans, per local foodies.",
+    "evidence": [
+      {
+        "id": "ev-20261205-60",
+        "type": "blog",
+        "url": "https://www.slurrp.com/article/punes-10-best-mutton-bhakri-places-according-to-true-blue-local-foodies-1679034762060",
+        "title": "Slurrp: Pune's 10 Best Mutton Bhakri Places, According To Local Foodies",
+        "summary": "Per search summary: Hotel Rahul Garden is famous for mutton bhakri, and also for chicken, mutton and fish raan (per a local food influencer).",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-cafe-goodluck__mutton-specialties",
+    "restaurantId": "pune-cafe-goodluck",
+    "dishId": "mutton-specialties",
+    "cityId": "pune",
+    "signatureItem": "Mutton kheema",
+    "why": "Since 1935, noted for its selection of mutton dishes.",
+    "evidence": [
+      {
+        "id": "ev-20261205-61",
+        "type": "blog",
+        "url": "https://lbb.in/pune/iconic-restaurants-in-pune",
+        "title": "LBB Pune: 24 Legendary Restaurants In Pune That Changed The Game",
+        "summary": "Per search summary: Cafe Goodluck, established in 1935, noted for its amazing selection of mutton dishes. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-mutton-chawadi__mutton-specialties",
+    "restaurantId": "pune-mutton-chawadi",
+    "dishId": "mutton-specialties",
+    "cityId": "pune",
+    "signatureItem": "Mutton kheema",
+    "why": "A mutton-only menu; lists kheema among its signatures.",
+    "evidence": [
+      {
+        "id": "ev-20261205-62",
+        "type": "blog",
+        "url": "https://magicpin.in/Pune/Dattawadi/Restaurant/Mutton-Chawadi/store/2794c7/",
+        "title": "magicpin: Mutton Chawadi, Dattawadi",
+        "summary": "Per search summary: Lists mutton kheema among signature dishes alongside thali, biryani and curry (listing, not a review).",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-umber__mutton-thali",
+    "restaurantId": "pune-umber",
+    "dishId": "mutton-thali",
+    "cityId": "pune",
+    "signatureItem": "Mutton thali",
+    "why": "Several guides call it the best mutton thali in the city: slow-cooked mutton with a Marathi touch.",
+    "evidence": [
+      {
+        "id": "ev-20261205-50",
+        "type": "blog",
+        "url": "https://curlytales.com/an-insider-guide-to-punes-best-mutton-thalis/amp/",
+        "title": "Curly Tales: An Insider Guide To Pune's Best Mutton Thalis",
+        "summary": "Per search summary: Umber (Karve Nagar) called the best mutton thali in the city; slow-cooked mutton in a flavourful gravy with a Marathi touch. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-20261205-51",
+        "type": "blog",
+        "url": "https://www.eazydiner.com/food-trends/the-best-5-places-to-gorge-on-fiery-mutton-thalis-in-pune",
+        "title": "EazyDiner: Best Places to Gorge on Fiery Mutton Thalis in Pune",
+        "summary": "Per search summary: Umber listed among Pune's best mutton thalis. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-maratha-samrat__mutton-thali",
+    "restaurantId": "pune-maratha-samrat",
+    "dishId": "mutton-thali",
+    "cityId": "pune",
+    "signatureItem": "Mutton chops thali",
+    "why": "Known for its mutton chops thali.",
+    "evidence": [
+      {
+        "id": "ev-20261205-52",
+        "type": "blog",
+        "url": "https://curlytales.com/an-insider-guide-to-punes-best-mutton-thalis/amp/",
+        "title": "Curly Tales: An Insider Guide To Pune's Best Mutton Thalis",
+        "summary": "Per search summary: Maratha Samrat (Kothrud and other branches) known for its mutton chops thali; a reviewer calls it one of the best places for Maharashtrian food in Pune. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-im-lion__mutton-thali",
+    "restaurantId": "pune-im-lion",
+    "dishId": "mutton-thali",
+    "cityId": "pune",
+    "signatureItem": "Mutton vade thali",
+    "why": "Ragi vade dunked in thick mutton gravy.",
+    "evidence": [
+      {
+        "id": "ev-20261205-53",
+        "type": "blog",
+        "url": "https://www.eazydiner.com/food-trends/the-best-5-places-to-gorge-on-fiery-mutton-thalis-in-pune",
+        "title": "EazyDiner: Best Places to Gorge on Fiery Mutton Thalis in Pune",
+        "summary": "Per search summary: IM Lion (Bavdhan) known for its mutton vade thali, ragi vade dipped in thick mutton gravy. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-ahilyadevi__mutton-thali",
+    "restaurantId": "pune-ahilyadevi",
+    "dishId": "mutton-thali",
+    "cityId": "pune",
+    "signatureItem": "Solapuri mutton thali",
+    "why": "A local favourite for rustic Solapuri-style mutton.",
+    "evidence": [
+      {
+        "id": "ev-20261205-54",
+        "type": "blog",
+        "url": "https://lbb.in/pune/ahilyadevis-thali-restaurants-in-pune",
+        "title": "LBB Pune: Gorge On Solapuri Mutton Thali, One Of The Best In Pune",
+        "summary": "Per search summary: Ahilyadevi's (Katraj) is a local favourite for a Solapuri mutton thali with traditional rustic cooking.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-jai-bhawani__mutton-thali",
+    "restaurantId": "pune-jai-bhawani",
+    "dishId": "mutton-thali",
+    "cityId": "pune",
+    "signatureItem": "Unlimited mutton thali with bhakri & Indrayani rice",
+    "why": "The highway stop: all-you-can-eat mutton thalis on the way out of Pune.",
+    "evidence": [
+      {
+        "id": "ev-20261205-55",
+        "type": "blog",
+        "url": "https://www.district.in/dining/pune/hotel-jai-bhawani-shivapur",
+        "title": "District: Hotel Jai Bhawani, Shivapur",
+        "summary": "Per search summary: All-you-can-eat chicken and mutton thalis with bhakri and Indrayani rice; a popular highway stop.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-sugrans-kolhapuri__mutton-thali",
+    "restaurantId": "pune-sugrans-kolhapuri",
+    "dishId": "mutton-thali",
+    "cityId": "pune",
+    "signatureItem": "Kolhapuri mutton thali",
+    "why": "One of the 'non-veg galli' Kolhapuri spots named the best of the lot.",
+    "evidence": [
+      {
+        "id": "ev-20261205-56",
+        "type": "blog",
+        "url": "https://curlytales.com/an-insider-guide-to-punes-best-mutton-thalis/amp/",
+        "title": "Curly Tales: An Insider Guide To Pune's Best Mutton Thalis",
+        "summary": "Per search summary: Sugran's Kolhapuri, Gopi, Milan and Ashirwad described as the best of the lot, each serving flavourful mutton meals. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-sainath-khanaval__mutton-thali",
+    "restaurantId": "pune-sainath-khanaval",
+    "dishId": "mutton-thali",
+    "cityId": "pune",
+    "signatureItem": "Mutton thali",
+    "why": "Budget non-veg thalis with generous portions.",
+    "evidence": [
+      {
+        "id": "ev-20261205-57",
+        "type": "blog",
+        "url": "https://www.district.in/dining/pune/sainath-khanaval-sadashiv-peth",
+        "title": "District: Sainath Khanaval, Sadashiv Peth (diner reviews)",
+        "summary": "Per search summary: Budget-friendly non-veg thali place; reviewers say portions are generous.",
+        "sentiment": "positive",
+        "dishSpecific": false,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-great-punjab__north-indian-meal",
+    "restaurantId": "pune-great-punjab",
+    "dishId": "north-indian-meal",
+    "cityId": "pune",
+    "signatureItem": "Dal makhani, butter chicken & naan",
+    "why": "LBB's Punjabi list: known for its dal makhani and butter chicken.",
+    "evidence": [
+      {
+        "id": "ev-20261205-77",
+        "type": "blog",
+        "url": "https://lbb.in/pune/best-punjabi-restaurants-in-pune",
+        "title": "LBB Pune: Have You Eaten At Any Of These Punjabi Restaurants?",
+        "summary": "Per search summary: The Great Punjab (Baner) known for its dal makhani, butter chicken and other Punjabi comfort food.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-pind-punjab__north-indian-meal",
+    "restaurantId": "pune-pind-punjab",
+    "dishId": "north-indian-meal",
+    "cityId": "pune",
+    "signatureItem": "Dal makhani & thali",
+    "why": "Called 'the benchmark for Indian food in Pune'; reviews of the dal makhani are mixed.",
+    "evidence": [
+      {
+        "id": "ev-20261205-78",
+        "type": "blog",
+        "url": "https://lbb.in/pune/pind-punjab-pune",
+        "title": "LBB Pune: This Restaurant Chain Is Serving The Authentic Taste Of Punjab",
+        "summary": "Per search summary: Pind Punjab called 'like the benchmark for Indian food in Pune'.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-20261205-79",
+        "type": "blog",
+        "url": "https://www.sluurpy.fr/pune/restaurant/4433575/pind-punjab",
+        "title": "Sluurpy: Pind Punjab (review aggregate)",
+        "summary": "Per search summary: Mixed marks for its dal makhani; butter chicken and thalis praised.",
+        "sentiment": "mixed",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-punjab-grill__north-indian-meal",
+    "restaurantId": "pune-punjab-grill",
+    "dishId": "north-indian-meal",
+    "cityId": "pune",
+    "signatureItem": "Dal makhani",
+    "why": "A diner liked the dal makhani at Wakad.",
+    "evidence": [
+      {
+        "id": "ev-20261205-80",
+        "type": "blog",
+        "url": "https://www.district.in/dining/pune/punjab-grill-wakad",
+        "title": "District: Punjab Grill, Wakad (diner reviews)",
+        "summary": "Per search summary: A reviewer says the dal makhani was nice; found the masala chaas expensive.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-satguru-panjabi-rasoi__north-indian-meal",
+    "restaurantId": "pune-satguru-panjabi-rasoi",
+    "dishId": "north-indian-meal",
+    "cityId": "pune",
+    "signatureItem": "Lassi, dal makhani, butter chicken",
+    "why": "Known for lassi, butter chicken, dal makhani and tandoori chicken.",
+    "evidence": [
+      {
+        "id": "ev-20261205-81",
+        "type": "blog",
+        "url": "https://lbb.in/pune/north-indian-restaurants-in-pune",
+        "title": "LBB Pune: Craving Murgh Or Parantha? The Best North Indian Restaurants",
+        "summary": "Per search summary: Satguru's Panjabi Rasoi known for its lassi, butter chicken, daal makhani and tandoori chicken. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-tawa-street__north-indian-meal",
+    "restaurantId": "pune-tawa-street",
+    "dishId": "north-indian-meal",
+    "cityId": "pune",
+    "signatureItem": "Naan with dal makhani",
+    "why": "Naans praised; one diner found the dal makhani less authentic than up north.",
+    "evidence": [
+      {
+        "id": "ev-20261205-82",
+        "type": "blog",
+        "url": "https://yappe.in/maharashtra/pune/tawa-street/354239",
+        "title": "Yappe: Tawa Street (reviews)",
+        "summary": "Per search summary: A reviewer found the naans good but the dal makhani 'not as authentic compared to the one we get in North'.",
+        "sentiment": "mixed",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-jaishankar-pani-puri__pani-puri",
+    "restaurantId": "pune-jaishankar-pani-puri",
+    "dishId": "pani-puri",
+    "cityId": "pune",
+    "signatureItem": "Pani puri",
+    "why": "Called the consensus best pani puri in Pune, and still a favourite after about six decades.",
+    "evidence": [
+      {
+        "id": "ev-20261205-8",
+        "type": "blog",
+        "url": "https://lbb.in/pune/best-pani-puris-in-pune/",
+        "title": "LBB Pune: It's Snack Time, We've Found The Best Pani Puri In Pune",
+        "summary": "Per search summary: Jaishankar Pani Puriwala at Babajan Chowk, Camp, serves the best pani puri in Pune 'according to popular consensus'; an all-time Puneri favourite after six decades. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-20261205-9",
+        "type": "blog",
+        "url": "https://holidify.com/blog/pune-street-food-guide",
+        "title": "Holidify: Pune Street Food, 15 Must-Visit Places",
+        "summary": "Per search summary: Jaishankar Pani Puriwala (Camp) named for pani puri. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-murli-pani-puri__pani-puri",
+    "restaurantId": "pune-murli-pani-puri",
+    "dishId": "pani-puri",
+    "cityId": "pune",
+    "signatureItem": "Teekha pani puri with potato or ragda",
+    "why": "Small thela plus a shop in Camp, recommended for people who like it spicy.",
+    "evidence": [
+      {
+        "id": "ev-20261205-10",
+        "type": "blog",
+        "url": "https://lbb.in/pune/best-pani-puris-in-pune/",
+        "title": "LBB Pune: It's Snack Time, We've Found The Best Pani Puri In Pune",
+        "summary": "Per search summary: Murli in Camp serves from a thela and a shop next to Dadu's Sweet Emporio; potato and/or ragda filling; recommended for a spicier flavour. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-new-bombay-pani-puri__pani-puri",
+    "restaurantId": "pune-new-bombay-pani-puri",
+    "dishId": "pani-puri",
+    "cityId": "pune",
+    "signatureItem": "Pani puri with six flavoured waters",
+    "why": "The place for flavoured waters: jeera, lahsun, pudina, nimbu and more.",
+    "evidence": [
+      {
+        "id": "ev-20261205-11",
+        "type": "blog",
+        "url": "https://lbb.in/pune/flavoured-pani-puri-in-pune",
+        "title": "LBB Pune: Chocolate, Chicken & Kairi, Try Different Kinds Of Pani Puri",
+        "summary": "Per search summary: New Bombay Pani Puri in Aundh offers six flavoured waters including jeera, lahsun, pudina and nimbu.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-natraj-bhel__pani-puri",
+    "restaurantId": "pune-natraj-bhel",
+    "dishId": "pani-puri",
+    "cityId": "pune",
+    "signatureItem": "Ragda pani puri",
+    "why": "Said to do some of the best ragda pani puri in the city.",
+    "evidence": [
+      {
+        "id": "ev-20261205-12",
+        "type": "blog",
+        "url": "https://lbb.in/pune/best-pani-puris-in-pune/",
+        "title": "LBB Pune: It's Snack Time, We've Found The Best Pani Puri In Pune",
+        "summary": "Per search summary: Natraj Bhel & Chaat House, Viman Nagar, said to serve some of the best ragda pani puri in Pune. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-kalyan-bhel__pani-puri",
+    "restaurantId": "pune-kalyan-bhel",
+    "dishId": "pani-puri",
+    "cityId": "pune",
+    "signatureItem": "Pani puri",
+    "why": "An old favourite; one visitor put its pani puri first on their list.",
+    "evidence": [
+      {
+        "id": "ev-20261205-13",
+        "type": "blog",
+        "url": "https://lbb.in/delhi/craving-for-some-best-dosas-and-panipuris-kalyan-bhel-is-the-place-to-head-to-15db81",
+        "title": "LBB: Dosas, Pani Puri And More, Kalyan Bhel Is The Old Favourite",
+        "summary": "Per search summary: A visitor found Kalyan Bhel's pani puris excellent and put them first on their list.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-toscano__pasta",
+    "restaurantId": "pune-toscano",
+    "dishId": "pasta",
+    "cityId": "pune",
+    "signatureItem": "Hand-made ravioli, beetroot gnocchi",
+    "why": "A reviewer calls it 'the best best pasta'; guides list the ravioli and gnocchi as must-haves.",
+    "evidence": [
+      {
+        "id": "ev-20261205-130",
+        "type": "blog",
+        "url": "https://wanderlog.com/place/details/6614588/toscano",
+        "title": "Wanderlog: Toscano (reviews)",
+        "summary": "Per search summary: One reviewer says they have 'the Best Best Pasta'.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-20261205-131",
+        "type": "blog",
+        "url": "https://eazydiner.com/food-trends/5-best-italian-restaurants-in-pune",
+        "title": "EazyDiner: 5 Best Italian Restaurants in Pune",
+        "summary": "Per search summary: Must-haves listed include hand-made ravioli and beetroot-stuffed gnocchi. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-squisito__pasta",
+    "restaurantId": "pune-squisito",
+    "dishId": "pasta",
+    "cityId": "pune",
+    "signatureItem": "Pasta",
+    "why": "One reviewer: 'possibly the finest in Pune'.",
+    "evidence": [
+      {
+        "id": "ev-20261205-132",
+        "type": "blog",
+        "url": "https://wanderlog.com/list/geoCategory/52592/best-italian-restaurants-in-pune",
+        "title": "Wanderlog: Best Italian restaurants in Pune",
+        "summary": "Per search summary: A reviewer says Squisito's pasta is 'truly exceptional, possibly the finest in Pune'. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-alto-vino__pasta",
+    "restaurantId": "pune-alto-vino",
+    "dishId": "pasta",
+    "cityId": "pune",
+    "signatureItem": "Pasta",
+    "why": "Called the best pasta choice in one guide.",
+    "evidence": [
+      {
+        "id": "ev-20261205-133",
+        "type": "blog",
+        "url": "https://eazydiner.com/food-trends/5-best-italian-restaurants-in-pune",
+        "title": "EazyDiner: 5 Best Italian Restaurants in Pune",
+        "summary": "Per search summary: Alto Vino's menu called simple yet artistic, with 'the best pasta to choose from'. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-darios__pasta",
+    "restaurantId": "pune-darios",
+    "dishId": "pasta",
+    "cityId": "pune",
+    "signatureItem": "Pumpkin ravioli in sage butter",
+    "why": "Italian with vegan options; pumpkin ravioli named.",
+    "evidence": [
+      {
+        "id": "ev-20261205-134",
+        "type": "blog",
+        "url": "https://lbb.in/pune/best-italian-restaurants-in-pune",
+        "title": "LBB Pune: Best Italian Restaurants In Pune",
+        "summary": "Per search summary: Dario's (Koregaon Park) listed for Italian and vegan dishes, including pumpkin ravioli in sage butter. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-mh12-pav-bhaji__pav-bhaji",
+    "restaurantId": "pune-mh12-pav-bhaji",
+    "dishId": "pav-bhaji",
+    "cityId": "pune",
+    "signatureItem": "Pav bhaji",
+    "why": "Shows up in most Pune pav bhaji lists; started in 2012 and now has several outlets.",
+    "evidence": [
+      {
+        "id": "ev-20261205-14",
+        "type": "blog",
+        "url": "https://www.mypunepulse.com/?p=163044",
+        "title": "My Pune Pulse: 10 Best Pav Bhaji Spots in Pune You Must Try",
+        "summary": "Per search summary: MH 12 Pav Bhaji began operations in 2012 and has several outlets; called one of the best places to try pav bhaji. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-20261205-15",
+        "type": "blog",
+        "url": "https://theunstumbled.com/?p=25456",
+        "title": "The Unstumbled: 5 Best Pav Bhaji Places In Pune To Try In 2025",
+        "summary": "Per search summary: MH 12 Pav Bhaji appears in the list. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2025-01-01",
+        "verified": false
+      },
+      {
+        "id": "ev-20261205-16",
+        "type": "blog",
+        "url": "https://lbb.in/pune/best-pav-bhaji-in-pune",
+        "title": "LBB Pune: Utterly Butterly, Where You'll Get The Best Pav Bhaji",
+        "summary": "Per search summary: MH 12 Pav Bhaji appears in the list. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-siddharth-pav-bhaji__pav-bhaji",
+    "restaurantId": "pune-siddharth-pav-bhaji",
+    "dishId": "pav-bhaji",
+    "cityId": "pune",
+    "signatureItem": "Pav bhaji (creamy bhaji, big portions)",
+    "why": "Known for generous portions and a creamy bhaji.",
+    "evidence": [
+      {
+        "id": "ev-20261205-17",
+        "type": "blog",
+        "url": "https://theunstumbled.com/?p=25456",
+        "title": "The Unstumbled: 5 Best Pav Bhaji Places In Pune To Try In 2025",
+        "summary": "Per search summary: Siddharth Pav Bhaji described as famous for generous portions and creamy bhaji. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2025-01-01",
+        "verified": false
+      },
+      {
+        "id": "ev-20261205-18",
+        "type": "blog",
+        "url": "https://staybloom.com/chapters/best-pav-bhaji-in-pune",
+        "title": "Staybloom: Best Pav Bhaji In Pune",
+        "summary": "Per search summary: Siddharth Pav Bhaji listed, located at Laxman Nagar, Baner. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-supreme-corner__pav-bhaji",
+    "restaurantId": "pune-supreme-corner",
+    "dishId": "pav-bhaji",
+    "cityId": "pune",
+    "signatureItem": "Basic pav bhaji",
+    "why": "'Ask any foodie' territory on JM Road.",
+    "evidence": [
+      {
+        "id": "ev-20261205-19",
+        "type": "blog",
+        "url": "https://curlytales.com/best-pav-bhaji-places-in-pune/amp/",
+        "title": "Curly Tales: 13 Best Pav Bhaji Places In Pune (2020)",
+        "summary": "Per search summary: Supreme Corner on JM Road: 'ask any foodie worth his/her salt and they will direct you here'; basic pav bhaji INR 180 at the time. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2020-01-01",
+        "verified": false
+      },
+      {
+        "id": "ev-20261205-20",
+        "type": "blog",
+        "url": "https://lbb.in/pune/best-pav-bhaji-in-pune",
+        "title": "LBB Pune: Utterly Butterly, Where You'll Get The Best Pav Bhaji",
+        "summary": "Per search summary: Supreme Corner appears in the list. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-kalyani-veg__pav-bhaji",
+    "restaurantId": "pune-kalyani-veg",
+    "dishId": "pav-bhaji",
+    "cityId": "pune",
+    "signatureItem": "Special pav bhaji",
+    "why": "Described as one of Pune's most popular pav bhaji places, with a well-liked 'special'.",
+    "evidence": [
+      {
+        "id": "ev-20261205-21",
+        "type": "blog",
+        "url": "https://www.mypunepulse.com/?p=163044",
+        "title": "My Pune Pulse: 10 Best Pav Bhaji Spots in Pune You Must Try",
+        "summary": "Per search summary: Kalyani Veg called one of the most popular places in Pune; its special pav bhaji (INR 110 then) is widely liked. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-kirti-juice__pav-bhaji",
+    "restaurantId": "pune-kirti-juice",
+    "dishId": "pav-bhaji",
+    "cityId": "pune",
+    "signatureItem": "Classic, paneer, Jain or cheese pav bhaji",
+    "why": "Praised for range, including a Jain pav bhaji.",
+    "evidence": [
+      {
+        "id": "ev-20261205-22",
+        "type": "blog",
+        "url": "https://www.mypunepulse.com/?p=163044",
+        "title": "My Pune Pulse: 10 Best Pav Bhaji Spots in Pune You Must Try",
+        "summary": "Per search summary: Kirti Juice Center praised for classic, paneer, Jain and cheesy pav bhaji. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-neapolian-pizzeria__pizza",
+    "restaurantId": "pune-neapolian-pizzeria",
+    "dishId": "pizza",
+    "cityId": "pune",
+    "signatureItem": "Margherita; gyro pizza",
+    "why": "Wood-fired; one diner calls it 'undoubtedly the best pizza in Pune'.",
+    "evidence": [
+      {
+        "id": "ev-20261205-126",
+        "type": "blog",
+        "url": "https://www.district.in/dining/pune/neapolian-pizzeria-wakad",
+        "title": "District: Neapolian Pizzeria, Wakad (diner reviews)",
+        "summary": "Per search summary: Reviewers rate the wood-fired pizza highly, one calling it 'undoubtedly the best pizza in Pune'; Margherita and gyro pizza most recommended.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-le-ven__pizza",
+    "restaurantId": "pune-le-ven",
+    "dishId": "pizza",
+    "cityId": "pune",
+    "signatureItem": "Neapolitan pizza",
+    "why": "LBB: 'some of the best Neapolitan pizzas in the city'.",
+    "evidence": [
+      {
+        "id": "ev-20261205-127",
+        "type": "blog",
+        "url": "https://lbb.in/pune/best-pizzas-in-pune",
+        "title": "LBB Pune: Best Pizzas In Pune, 10 Spots That Serve Slices Of Perfection",
+        "summary": "Per search summary: Le Ven (Prabhat Road), a pizzeria-bistro serving 'some of the best Neapolitan pizzas in the city'; about INR 1,600 for two.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-1441-pizzeria__pizza",
+    "restaurantId": "pune-1441-pizzeria",
+    "dishId": "pizza",
+    "cityId": "pune",
+    "signatureItem": "Wood-fired, build-your-own pizza",
+    "why": "Known for wood-fired pizzas you design yourself.",
+    "evidence": [
+      {
+        "id": "ev-20261205-128",
+        "type": "blog",
+        "url": "https://housing.com/news/pizza-shops-in-pune/",
+        "title": "Housing.com: Pune's top pizza shops to explore",
+        "summary": "Per search summary: '1441 Pizzeria is renowned for its wood-fired pizzas, with rich flavors'; customers choose crust and toppings.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-da-nonna__pizza",
+    "restaurantId": "pune-da-nonna",
+    "dishId": "pizza",
+    "cityId": "pune",
+    "signatureItem": "Neapolitan-style pizza",
+    "why": "A relaxed Neapolitan specialist near Kamla Nehru Park.",
+    "evidence": [
+      {
+        "id": "ev-20261205-129",
+        "type": "blog",
+        "url": "https://wanderlog.com/place/details/10500628/da-nonnas-pizzeria",
+        "title": "Wanderlog: Da'nonna Pizzeria",
+        "summary": "Per search summary: Described as a relaxed restaurant specialising in Neapolitan-style pizza, pasta, calzones and salads.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-mahesh-lunch-home__seafood",
+    "restaurantId": "pune-mahesh-lunch-home",
+    "dishId": "seafood",
+    "cityId": "pune",
+    "signatureItem": "Butter garlic crab, prawns gassi",
+    "why": "Known for butter garlic crab and prawns gassi.",
+    "evidence": [
+      {
+        "id": "ev-20261205-113",
+        "type": "blog",
+        "url": "https://www.eazydiner.com/food-trends/punes-coastal-delights-6-best-seafood-restaurants-in-town",
+        "title": "EazyDiner: Pune's Coastal Delights, 6 Best Seafood Restaurants",
+        "summary": "Per search summary: Mahesh Lunch Home (Camp) known for Butter Garlic Crab and Prawns Gassi; about ₹1,300 for two. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-chimbori__seafood",
+    "restaurantId": "pune-chimbori",
+    "dishId": "seafood",
+    "cityId": "pune",
+    "signatureItem": "Crab masala, prawn masala",
+    "why": "Signature crab and prawn masala.",
+    "evidence": [
+      {
+        "id": "ev-20261205-114",
+        "type": "blog",
+        "url": "https://www.eazydiner.com/food-trends/best-seafood-restaurants-in-pune-2026-fresh-fish-seafood-thali-goan-coastal-cuisine",
+        "title": "EazyDiner: Best Seafood Restaurants in Pune (2026)",
+        "summary": "Per search summary: The Chimbori Seafood Kitchen (Balewadi): signature Crab Masala and Prawn Masala; around ₹1,800 for two. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2026-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-coast-and-co__seafood",
+    "restaurantId": "pune-coast-and-co",
+    "dishId": "seafood",
+    "cityId": "pune",
+    "signatureItem": "Prawns rawa fry, prawn curry",
+    "why": "Prawns rawa fry and prawn curry.",
+    "evidence": [
+      {
+        "id": "ev-20261205-115",
+        "type": "blog",
+        "url": "https://www.eazydiner.com/food-trends/best-seafood-restaurants-in-pune-2026-fresh-fish-seafood-thali-goan-coastal-cuisine",
+        "title": "EazyDiner: Best Seafood Restaurants in Pune (2026)",
+        "summary": "Per search summary: Coast & Co. (Aundh) noted for Prawns Rawa Fry and Prawn Curry. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2026-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-malvan-samudraa__seafood",
+    "restaurantId": "pune-malvan-samudraa",
+    "dishId": "seafood",
+    "cityId": "pune",
+    "signatureItem": "Malvani prawns biryani",
+    "why": "Small place; a reviewer says the prawns were perfectly cooked.",
+    "evidence": [
+      {
+        "id": "ev-20261205-116",
+        "type": "blog",
+        "url": "https://www.district.in/dining/pune/malvan-samudraa-4-chinchwad",
+        "title": "District: Malvan Samudraa, Chinchwad (diner reviews)",
+        "summary": "Per search summary: A reviewer praises the Malvani prawns biryani, prawns perfectly cooked; small place.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-guru-sawant__seafood",
+    "restaurantId": "pune-guru-sawant",
+    "dishId": "seafood",
+    "cityId": "pune",
+    "signatureItem": "Prawns, surmai, bangda, crab (Malvani)",
+    "why": "The most Malvani-focused option, but reviews conflict on value and it may be closed.",
+    "evidence": [
+      {
+        "id": "ev-20261205-117",
+        "type": "blog",
+        "url": "https://www.district.in/dining/pune/guru-sawant-malwan-katta-karve-nagar",
+        "title": "District: Guru Sawant Malwan Katta, Karve Nagar",
+        "summary": "Per search summary: Prawns, surmai, bangda and crab 'in a truly authentic Malvani style'; one review praises it, another calls it poor value; listing showed it closed at snapshot time.",
+        "sentiment": "mixed",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-marrakesh__shawarma",
+    "restaurantId": "pune-marrakesh",
+    "dishId": "shawarma",
+    "cityId": "pune",
+    "signatureItem": "Chicken shawarma",
+    "why": "Tops one '8 best shawarma' list, and diners at the Dhankawadi outlet back it up.",
+    "evidence": [
+      {
+        "id": "ev-20261205-29",
+        "type": "blog",
+        "url": "https://curlytales.com/?p=547997",
+        "title": "Curly Tales: 8 Best Shawarma Spots In Pune",
+        "summary": "Per search summary: Marrakesh ranked at the top of the list; multiple outlets, approx ₹900 for two.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-20261205-30",
+        "type": "blog",
+        "url": "https://www.district.in/dining/pune/marrakesh-dhankawadi",
+        "title": "District: Marrakesh, Dhankawadi (diner reviews)",
+        "summary": "Per search summary: Reviewers praise the shawarma and quick service; one writes it 'serves the best Shawarma'.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-shandaar-shawarma__shawarma",
+    "restaurantId": "pune-shandaar-shawarma",
+    "dishId": "shawarma",
+    "cityId": "pune",
+    "signatureItem": "Shawarma",
+    "why": "Reviewers call it one of the most consistent in Balewadi, with generous portions.",
+    "evidence": [
+      {
+        "id": "ev-20261205-31",
+        "type": "blog",
+        "url": "https://www.district.in/dining/pune/shandaar-shawarma-balewadi",
+        "title": "District: Shandaar Shawarma, Balewadi (diner reviews)",
+        "summary": "Per search summary: Reviewers call it one of the most consistent shawarma places in Balewadi; portions generous, prices reasonable.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-arabian-bites__shawarma",
+    "restaurantId": "pune-arabian-bites",
+    "dishId": "shawarma",
+    "cityId": "pune",
+    "signatureItem": "Shawarma",
+    "why": "Reviewers recommend the shawarma as one of the best in Pune.",
+    "evidence": [
+      {
+        "id": "ev-20261205-32",
+        "type": "blog",
+        "url": "https://wanderlog.com/place/details/1991097/arabian-bites",
+        "title": "Wanderlog: Arabian Bites (reviews)",
+        "summary": "Per search summary: Customers recommend the shawarma, considered one of the best in Pune.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-seven-shawarma__shawarma",
+    "restaurantId": "pune-seven-shawarma",
+    "dishId": "shawarma",
+    "cityId": "pune",
+    "signatureItem": "Shawarma",
+    "why": "On LBB's short list of top shawarma places.",
+    "evidence": [
+      {
+        "id": "ev-20261205-33",
+        "type": "blog",
+        "url": "https://lbb.in/pune/explore-love-lebanese-flavors-best-places-shawarma-starting-inr-40",
+        "title": "LBB Pune: 4 Best Places To Have Shawarma",
+        "summary": "Per search summary: Seven-Shawarma House included in LBB's list of four top shawarma places.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-anna-idli__south-indian",
+    "restaurantId": "pune-anna-idli",
+    "dishId": "south-indian",
+    "cityId": "pune",
+    "signatureItem": "Loni dosa, ragi dosa",
+    "why": "Budget chain with sada, loni and ragi dosas.",
+    "evidence": [
+      {
+        "id": "ev-20261205-87",
+        "type": "blog",
+        "url": "https://lbb.in/pune/best-dosa-in-pune",
+        "title": "LBB Pune: These Are The Best Dosas In Town",
+        "summary": "Per search summary: Anna Idli: multiple outlets, budget menu; sada dosa, loni dosa and ragi dosa. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-bangalore-canteen__south-indian",
+    "restaurantId": "pune-bangalore-canteen",
+    "dishId": "south-indian",
+    "cityId": "pune",
+    "signatureItem": "Ghee masala dosa, ghee podi thatte idli",
+    "why": "A reviewer calls the ghee masala dosa and podi thatte idli must-tries; one recent review complained about the batter.",
+    "evidence": [
+      {
+        "id": "ev-20261205-88",
+        "type": "blog",
+        "url": "https://www.district.in/dining/pune/bangalore-canteen-1-karve-nagar",
+        "title": "District: Bangalore Canteen, Karve Nagar (diner reviews)",
+        "summary": "Per search summary: 'The Ghee Masala Dosa and Ghee Podi Thatte Idli are absolute must-tries'; one recent review complained of over-fermented batter.",
+        "sentiment": "mixed",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-yenna-dosa__south-indian",
+    "restaurantId": "pune-yenna-dosa",
+    "dishId": "south-indian",
+    "cityId": "pune",
+    "signatureItem": "Masala dosa & filter coffee",
+    "why": "Chutneys praised; one reviewer found the sambar weak.",
+    "evidence": [
+      {
+        "id": "ev-20261205-89",
+        "type": "blog",
+        "url": "https://www.district.in/dining/pune/yenna-dosa-bibvewadi",
+        "title": "District: Yenna Dosa, Bibvewadi (diner reviews)",
+        "summary": "Per search summary: Coconut and tomato chutneys praised; masala dosa and filter coffee mentioned; another review found the sambar weak.",
+        "sentiment": "mixed",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-mutuswami__south-indian",
+    "restaurantId": "pune-mutuswami",
+    "dishId": "south-indian",
+    "cityId": "pune",
+    "signatureItem": "Masala dosa, idli sambar",
+    "why": "Udupi staples with a loyal, low-key following.",
+    "evidence": [
+      {
+        "id": "ev-20261205-90",
+        "type": "blog",
+        "url": "https://www.district.in/blog/south-indian-breakfast-pune",
+        "title": "District: South Indian Breakfast Spots That Make Mornings Better in Pune",
+        "summary": "Per search summary: Mutuswami (Shivaji Nagar) listed for Udupi staples; described as having a loyal, low-key following.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-cafe-udupi__south-indian",
+    "restaurantId": "pune-cafe-udupi",
+    "dishId": "south-indian",
+    "cityId": "pune",
+    "signatureItem": "Masala dosa, idli sambar",
+    "why": "Udupi staples in Viman Nagar.",
+    "evidence": [
+      {
+        "id": "ev-20261205-91",
+        "type": "blog",
+        "url": "https://www.district.in/blog/south-indian-breakfast-pune",
+        "title": "District: South Indian Breakfast Spots That Make Mornings Better in Pune",
+        "summary": "Per search summary: Cafe Udupi (Viman Nagar) listed for masala dosa and idli sambar.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-lakshmi-benne__south-indian",
+    "restaurantId": "pune-lakshmi-benne",
+    "dishId": "south-indian",
+    "cityId": "pune",
+    "signatureItem": "Benne (butter) dosa",
+    "why": "For butter-roasted benne dosa.",
+    "evidence": [
+      {
+        "id": "ev-20261205-92",
+        "type": "blog",
+        "url": "https://www.district.in/blog/benne-dosa-pune",
+        "title": "District: Craving Crisp & Butter? Pune's Benne Dosa Hotspots",
+        "summary": "Per search summary: Lakshmi Benne House (Erandwane) named for benne dosa.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-dvg-benne__south-indian",
+    "restaurantId": "pune-dvg-benne",
+    "dishId": "south-indian",
+    "cityId": "pune",
+    "signatureItem": "Benne (butter) dosa",
+    "why": "For butter-roasted benne dosa in Kothrud.",
+    "evidence": [
+      {
+        "id": "ev-20261205-93",
+        "type": "blog",
+        "url": "https://www.district.in/blog/benne-dosa-pune",
+        "title": "District: Craving Crisp & Butter? Pune's Benne Dosa Hotspots",
+        "summary": "Per search summary: DVG Benne Dosa (Kothrud) named for benne dosa.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-ultimate-chaap-house__soya-chaap",
+    "restaurantId": "pune-ultimate-chaap-house",
+    "dishId": "soya-chaap",
+    "cityId": "pune",
+    "signatureItem": "Tandoori soya chaap (no heavy cream)",
+    "why": "Called THE destination for chaap in Pune, notable for tandoori chaap without heavy cream.",
+    "evidence": [
+      {
+        "id": "ev-20261205-73",
+        "type": "blog",
+        "url": "https://urbanly.in/pune/?p=12925",
+        "title": "Urbanly Pune: The Ultimate Chaap House, Wanowrie",
+        "summary": "Per search summary: The Ultimate Chaap House in Wanowrie 'is making waves as THE destination for the best chaap in Pune'; tandoori chaap made without heavy cream.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-punjabi-chaap-corner__soya-chaap",
+    "restaurantId": "pune-punjabi-chaap-corner",
+    "dishId": "soya-chaap",
+    "cityId": "pune",
+    "signatureItem": "Chaap platter (four kinds); malai soya chaap",
+    "why": "A sampler platter of four chaaps; one reviewer rated the malai chaap highly.",
+    "evidence": [
+      {
+        "id": "ev-20261205-74",
+        "type": "blog",
+        "url": "https://yappe.in/maharashtra/pune/punjabi-chaap-corner/1607176",
+        "title": "Yappe: Punjabi Chaap Corner (reviews)",
+        "summary": "Per search summary: Described as a good spot for chaap lovers; platter of four varieties; a reviewer rated the malai soya chaap highly.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-24-soya-chaap__soya-chaap",
+    "restaurantId": "pune-24-soya-chaap",
+    "dishId": "soya-chaap",
+    "cityId": "pune",
+    "signatureItem": "Tandoori & afghani soya chaap",
+    "why": "Highlighted in a street-food guide.",
+    "evidence": [
+      {
+        "id": "ev-20261205-75",
+        "type": "blog",
+        "url": "https://www.yukio.in/blog/?p=205",
+        "title": "Yukio: 10 Best Street Food Places in Pune",
+        "summary": "Per search summary: 24 Soya Chaap Junction (Dhankawadi) highlighted for its tandoori and afghani soya chaap.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-chaap-de-phatte__soya-chaap",
+    "restaurantId": "pune-chaap-de-phatte",
+    "dishId": "soya-chaap",
+    "cityId": "pune",
+    "signatureItem": "Soya chaap",
+    "why": "All-veg chaap house that EazyDiner reviewers recommend; no standout dish named.",
+    "evidence": [
+      {
+        "id": "ev-20261205-76",
+        "type": "blog",
+        "url": "https://www.eazydiner.com/pune/chaap-de-phatte-kondhwa-pune-684965",
+        "title": "EazyDiner: Chaap De Phatte, Kondhwa (reviews)",
+        "summary": "Per search summary: 100% vegetarian; reviewers recommend it, though no specific dish is singled out.",
+        "sentiment": "positive",
+        "dishSpecific": false,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-george__tandoori-chicken",
+    "restaurantId": "pune-george",
+    "dishId": "tandoori-chicken",
+    "cityId": "pune",
+    "signatureItem": "Tandoori chicken (half or full)",
+    "why": "A Camp institution whose tandoori chicken uses an 'age-old homemade masala'.",
+    "evidence": [
+      {
+        "id": "ev-20261205-40",
+        "type": "blog",
+        "url": "https://curlytales.com/best-tandoori-chicken-places-in-pune/amp/",
+        "title": "Curly Tales: 12 Best Tandoori Chicken Places In Pune (2020)",
+        "summary": "Per search summary: George Restaurant (Camp): tandoori chicken in full and half portions, made with their 'special age-old homemade masala'; Mughlai tandoori chicken also noted.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2020-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-taaareef__tandoori-chicken",
+    "restaurantId": "pune-taaareef",
+    "dishId": "tandoori-chicken",
+    "cityId": "pune",
+    "signatureItem": "Tandoori chicken",
+    "why": "Curly Tales' pick in Aundh.",
+    "evidence": [
+      {
+        "id": "ev-20261205-41",
+        "type": "blog",
+        "url": "https://curlytales.com/best-tandoori-chicken-places-in-pune/amp/",
+        "title": "Curly Tales: 12 Best Tandoori Chicken Places In Pune (2020)",
+        "summary": "Per search summary: Taaareef in Aundh recommended as a strong tandoori chicken pick.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2020-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-kgn-xprs__tandoori-chicken",
+    "restaurantId": "pune-kgn-xprs",
+    "dishId": "tandoori-chicken",
+    "cityId": "pune",
+    "signatureItem": "Tandoori chicken",
+    "why": "A reviewer calls it the best tandoori chicken in the city, and cheap.",
+    "evidence": [
+      {
+        "id": "ev-20261205-42",
+        "type": "blog",
+        "url": "https://lbb.in/pune/kgn-exprs-fc-road-to-31eff9/",
+        "title": "LBB Pune: KGN Xprs, FC Road (reader post)",
+        "summary": "Per search summary: Reviewer calls it the best tandoori chicken in the city, hardly ₹300 for two; another says the chicken is not dry.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-desi-aroma__tandoori-chicken",
+    "restaurantId": "pune-desi-aroma",
+    "dishId": "tandoori-chicken",
+    "cityId": "pune",
+    "signatureItem": "Tandoori chicken & kebabs",
+    "why": "In a kebab list as a place for tandoori chicken fans.",
+    "evidence": [
+      {
+        "id": "ev-20261205-43",
+        "type": "blog",
+        "url": "https://curlytales.com/best-kebab-places-in-pune/amp/",
+        "title": "Curly Tales: 13 Best Kebab Places In Pune (2019)",
+        "summary": "Per search summary: Desi Aroma featured as a place for tandoori chicken fans.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2019-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-punjab-grill__tandoori-chicken",
+    "restaurantId": "pune-punjab-grill",
+    "dishId": "tandoori-chicken",
+    "cityId": "pune",
+    "signatureItem": "Tandoori platters",
+    "why": "Included for tandoori dishes and kebabs.",
+    "evidence": [
+      {
+        "id": "ev-20261205-44",
+        "type": "blog",
+        "url": "https://curlytales.com/best-tandoori-chicken-places-in-pune/amp/",
+        "title": "Curly Tales: 12 Best Tandoori Chicken Places In Pune (2020)",
+        "summary": "Per search summary: Punjab Grill (Viman Nagar) included for tandoori dishes. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2020-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-jj-garden-vada-pav__vada-pav",
+    "restaurantId": "pune-jj-garden-vada-pav",
+    "dishId": "vada-pav",
+    "cityId": "pune",
+    "signatureItem": "Classic, cheese or masala vada pav",
+    "why": "Its fans call it the best in the city; offers cheese and masala versions alongside the classic.",
+    "evidence": [
+      {
+        "id": "ev-20261205-4",
+        "type": "blog",
+        "url": "https://www.mypunepulse.com/?p=184547",
+        "title": "My Pune Pulse: 13 Must-Try Vada Pav Spots Every Punekar Swears By",
+        "summary": "Per search summary: JJ Garden Vada Pav on MG Road: some fans call it the best vada pav in the city; cheese, masala and Mumbai-style options. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "ev-20261205-5",
+        "type": "blog",
+        "url": "https://curlytales.com/?p=517934",
+        "title": "Curly Tales: 8 Best Vada Pav Spots In Pune",
+        "summary": "Per search summary: JJ Garden Vada Pav listed among Pune's best vada pav spots. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-rohit-wadewale__vada-pav",
+    "restaurantId": "pune-rohit-wadewale",
+    "dishId": "vada-pav",
+    "cityId": "pune",
+    "signatureItem": "Zatka vada pav",
+    "why": "The pick for people who want it properly spicy.",
+    "evidence": [
+      {
+        "id": "ev-20261205-6",
+        "type": "blog",
+        "url": "https://www.mypunepulse.com/?p=184547",
+        "title": "My Pune Pulse: 13 Must-Try Vada Pav Spots Every Punekar Swears By",
+        "summary": "Per search summary: Rohit Wadewale is known for its 'Zatka' vada pav, for those who like it spicy. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-poona-guest-house__veg-thali",
+    "restaurantId": "pune-poona-guest-house",
+    "dishId": "veg-thali",
+    "cityId": "pune",
+    "signatureItem": "Homely Maharashtrian thali; thalipeeth, puran poli",
+    "why": "Rotating thali blending Maharashtrian, Gujarati and Rajasthani; LBB's pick for a homely Maharashtrian thali.",
+    "evidence": [
+      {
+        "id": "ev-20261205-104",
+        "type": "blog",
+        "url": "https://lbb.in/pune/authentic-veg-maharashtrian-thali-in-pune/",
+        "title": "LBB Pune: Maharashtrian Veg Thalis In Pune Serving Usal, Thalipeet & More",
+        "summary": "Per search summary: Poona Guest House (Nana Peth), known for thalipeeth and puran poli, called the best place for a homely Maharashtrian thali; menu rotates.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-maharaja-bhog__veg-thali",
+    "restaurantId": "pune-maharaja-bhog",
+    "dishId": "veg-thali",
+    "cityId": "pune",
+    "signatureItem": "Rajasthani thali",
+    "why": "EazyDiner's best Rajasthani thali in Pune for 2026.",
+    "evidence": [
+      {
+        "id": "ev-20261205-105",
+        "type": "blog",
+        "url": "https://www.eazydiner.com/food-trends/best-rajasthani-thali-in-pune-2026-top-rajasthani-restaurants-must-try-dishes-prices-what-to-order",
+        "title": "EazyDiner: Best Rajasthani Thali in Pune 2026",
+        "summary": "Per search summary: Maharaja Bhog (Senapati Bapat Road) named the best Rajasthani thali in Pune; the premium thali 'rarely repeats itself'.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2026-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-sahare-dining-hall__veg-thali",
+    "restaurantId": "pune-sahare-dining-hall",
+    "dishId": "veg-thali",
+    "cityId": "pune",
+    "signatureItem": "Unlimited Gujarati/Rajasthani thali",
+    "why": "Unlimited thali, no cap on items.",
+    "evidence": [
+      {
+        "id": "ev-20261205-106",
+        "type": "blog",
+        "url": "https://wanderlog.com/place/details/9979091/sahare-dining-hall",
+        "title": "Wanderlog: Sahare Dining Hall (reviews)",
+        "summary": "Per search summary: Gujarati/Rajasthani unlimited thali; one diner paid 380 per person; 'no limit for items'.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-jagruti-dining-hall__veg-thali",
+    "restaurantId": "pune-jagruti-dining-hall",
+    "dishId": "veg-thali",
+    "cityId": "pune",
+    "signatureItem": "Unlimited Gujarati/Rajasthani thali",
+    "why": "Guests mention unlimited servings.",
+    "evidence": [
+      {
+        "id": "ev-20261205-107",
+        "type": "blog",
+        "url": "https://magicpin.in/Pune/Budhwar-Peth/Restaurant/Jagruti-Dining-Hall/store/83288",
+        "title": "magicpin: Jagruti Dining Hall (reviews)",
+        "summary": "Per search summary: Gujarati and Rajasthani thalis; several guests mention unlimited servings.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
         "verified": false
       }
     ],

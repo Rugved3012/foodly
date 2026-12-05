@@ -1,0 +1,223 @@
+{
+  "board": {
+    "cityId": "pune",
+    "dishId": "veg-thali"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "pune-poona-guest-house",
+      "name": "Poona Guest House",
+      "cityId": "pune",
+      "area": "Nana Peth",
+      "mapsQuery": "Poona Guest House, Nana Peth, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "maharashtrian",
+        "legend"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-maharaja-bhog",
+      "name": "Maharaja Bhog",
+      "cityId": "pune",
+      "area": "Senapati Bapat Road",
+      "mapsQuery": "Maharaja Bhog, Senapati Bapat Road, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "rajasthani"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-sahare-dining-hall",
+      "name": "Sahare Dining Hall",
+      "cityId": "pune",
+      "area": "Camp",
+      "mapsQuery": "Sahare Dining Hall, Camp, Pune",
+      "kind": "dining-hall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "gujarati",
+        "unlimited"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-jagruti-dining-hall",
+      "name": "Jagruti Dining Hall",
+      "cityId": "pune",
+      "area": "Budhwar Peth",
+      "mapsQuery": "Jagruti Dining Hall, Budhwar Peth, Pune",
+      "kind": "dining-hall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "veg",
+        "unlimited",
+        "jain-options"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "pune-poona-guest-house__veg-thali",
+      "restaurantId": "pune-poona-guest-house",
+      "dishId": "veg-thali",
+      "cityId": "pune",
+      "signatureItem": "Homely Maharashtrian thali; thalipeeth, puran poli",
+      "why": "Rotating thali blending Maharashtrian, Gujarati and Rajasthani; LBB's pick for a homely Maharashtrian thali.",
+      "evidence": [
+        {
+          "id": "ev-20261205-104",
+          "type": "blog",
+          "url": "https://lbb.in/pune/authentic-veg-maharashtrian-thali-in-pune/",
+          "title": "LBB Pune: Maharashtrian Veg Thalis In Pune Serving Usal, Thalipeet & More",
+          "summary": "Per search summary: Poona Guest House (Nana Peth), known for thalipeeth and puran poli, called the best place for a homely Maharashtrian thali; menu rotates.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-maharaja-bhog__veg-thali",
+      "restaurantId": "pune-maharaja-bhog",
+      "dishId": "veg-thali",
+      "cityId": "pune",
+      "signatureItem": "Rajasthani thali",
+      "why": "EazyDiner's best Rajasthani thali in Pune for 2026.",
+      "evidence": [
+        {
+          "id": "ev-20261205-105",
+          "type": "blog",
+          "url": "https://www.eazydiner.com/food-trends/best-rajasthani-thali-in-pune-2026-top-rajasthani-restaurants-must-try-dishes-prices-what-to-order",
+          "title": "EazyDiner: Best Rajasthani Thali in Pune 2026",
+          "summary": "Per search summary: Maharaja Bhog (Senapati Bapat Road) named the best Rajasthani thali in Pune; the premium thali 'rarely repeats itself'.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2026-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-sahare-dining-hall__veg-thali",
+      "restaurantId": "pune-sahare-dining-hall",
+      "dishId": "veg-thali",
+      "cityId": "pune",
+      "signatureItem": "Unlimited Gujarati/Rajasthani thali",
+      "why": "Unlimited thali, no cap on items.",
+      "evidence": [
+        {
+          "id": "ev-20261205-106",
+          "type": "blog",
+          "url": "https://wanderlog.com/place/details/9979091/sahare-dining-hall",
+          "title": "Wanderlog: Sahare Dining Hall (reviews)",
+          "summary": "Per search summary: Gujarati/Rajasthani unlimited thali; one diner paid 380 per person; 'no limit for items'.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-jagruti-dining-hall__veg-thali",
+      "restaurantId": "pune-jagruti-dining-hall",
+      "dishId": "veg-thali",
+      "cityId": "pune",
+      "signatureItem": "Unlimited Gujarati/Rajasthani thali",
+      "why": "Guests mention unlimited servings.",
+      "evidence": [
+        {
+          "id": "ev-20261205-107",
+          "type": "blog",
+          "url": "https://magicpin.in/Pune/Budhwar-Peth/Restaurant/Jagruti-Dining-Hall/store/83288",
+          "title": "magicpin: Jagruti Dining Hall (reviews)",
+          "summary": "Per search summary: Gujarati and Rajasthani thalis; several guests mention unlimited servings.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-shreyas__veg-thali",
+      "restaurantId": "pune-shreyas",
+      "dishId": "veg-thali",
+      "cityId": "pune",
+      "signatureItem": "Konkanastha Maharashtrian thali",
+      "why": "Reviews conflict: one calls it the best Konkanastha thali, another says it lacked Maharashtrian taste.",
+      "evidence": [
+        {
+          "id": "ev-20261205-108",
+          "type": "blog",
+          "url": "https://www.tripadvisor.in/Restaurant_Review-g297654-d3661975-Reviews-Shreyas-Pune_Pune_District_Maharashtra.html",
+          "title": "Tripadvisor: Shreyas, Pune (reviews)",
+          "summary": "Per search summary: One reviewer calls it the best Konkanastha Maharashtrian thali; another complained it lacked Maharashtrian taste.",
+          "sentiment": "mixed",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Naivedya Thali",
+      "area": "JM Road",
+      "note": "Unlimited aamras thali in mango season; the 'best' claim is the restaurant's own.",
+      "source": "https://magicpin.in/Pune/Jm-Road/Restaurant/Naivedya-Thali-Restaurant/store/416bc5"
+    },
+    {
+      "name": "Paramhans Pure Veg",
+      "area": "",
+      "note": "Rajasthani thalis up to unlimited; source page not pinned down.",
+      "source": "https://www.district.in/blog/vegetarian-thali-restaurants-pune"
+    },
+    {
+      "name": "Ghevar Thali",
+      "area": "Katraj",
+      "note": "District lists it as closed. Confirm.",
+      "source": "https://www.district.in/dining/pune/ghevar-thali-katraj"
+    },
+    {
+      "name": "Mayur Thali",
+      "area": "",
+      "note": "One review: overpriced for the items.",
+      "source": "https://www.tripadvisor.in/Restaurant_Review-g297654-d3293764-Reviews-Mayur_Thali-Pune_Pune_District_Maharashtra.html"
+    }
+  ]
+}

@@ -30,7 +30,7 @@
     "id": "pune-joshi-wadewale",
     "name": "Joshi Wadewale",
     "cityId": "pune",
-    "mapsQuery": "Joshi Wadewale, Pune",
+    "mapsQuery": "Joshi Wadewale, Congress House Road, Pune",
     "kind": "stall",
     "costForTwo": {
       "min": 60,
@@ -42,14 +42,22 @@
       "level": "moderate",
       "basis": "editorial-estimate"
     },
-    "socials": [],
+    "socials": [
+      {
+        "platform": "other",
+        "url": "https://wanderlog.com/place/details/1453740/joshi-wadewalebalgandharv-main-branch-best-vadapav-in-pune",
+        "official": false,
+        "label": "Wanderlog: Balgandharva main branch"
+      }
+    ],
     "photos": [],
     "tags": [
       "street",
       "chain"
     ],
     "researchStatus": "needs-research",
-    "updatedOn": "2026-12-05"
+    "updatedOn": "2026-12-05",
+    "area": "Congress House Road"
   },
   {
     "id": "pune-sp-biryani",
@@ -741,6 +749,250 @@
     "updatedOn": "2026-12-05"
   },
   {
+    "id": "pune-chilimili",
+    "name": "Chilimili",
+    "cityId": "pune",
+    "area": "Pimple Saudagar",
+    "mapsQuery": "Chilimili, Pimple Saudagar, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "bengali"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-aha-baangali",
+    "name": "Aha! Baangali",
+    "cityId": "pune",
+    "area": "Viman Nagar; Wakad; Kharadi; Hadapsar",
+    "mapsQuery": "Aha! Baangali, Viman Nagar; Wakad; Kharadi; Hadapsar, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "bengali"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05",
+    "costForTwo": {
+      "min": 1200,
+      "max": 1200,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    }
+  },
+  {
+    "id": "pune-apyayan",
+    "name": "Apyayan",
+    "cityId": "pune",
+    "mapsQuery": "Apyayan, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "bengali"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-just-bengali",
+    "name": "Just Bengali Restaurant",
+    "cityId": "pune",
+    "area": "Hadapsar",
+    "mapsQuery": "Just Bengali Restaurant, Hadapsar, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "bengali"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-khiva",
+    "name": "Khiva",
+    "cityId": "pune",
+    "mapsQuery": "Khiva, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "mughlai"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-zeeshan",
+    "name": "Zeeshan Restaurant",
+    "cityId": "pune",
+    "area": "Pimple Nilakh; Hinjewadi",
+    "mapsQuery": "Zeeshan Restaurant, Pimple Nilakh; Hinjewadi, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "hyderabadi"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-savya-rasa",
+    "name": "Savya Rasa",
+    "cityId": "pune",
+    "mapsQuery": "Savya Rasa, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "south-indian"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-charcoal-eats",
+    "name": "Charcoal Eats",
+    "cityId": "pune",
+    "mapsQuery": "Charcoal Eats, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "biryani"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-burger-craft",
+    "name": "Burger Craft",
+    "cityId": "pune",
+    "area": "Aundh",
+    "mapsQuery": "Burger Craft, Aundh, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "burgers"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-pavlovs",
+    "name": "Pavlov's",
+    "cityId": "pune",
+    "area": "Koregaon Park",
+    "mapsQuery": "Pavlov's, Koregaon Park, Pune",
+    "kind": "cafe",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "burgers"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-pk-burger",
+    "name": "PK Burger & Kabab Point",
+    "cityId": "pune",
+    "area": "Camp",
+    "mapsQuery": "PK Burger & Kabab Point, Camp, Pune",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "burgers",
+      "street"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-burger-11",
+    "name": "Burger 11",
+    "cityId": "pune",
+    "area": "Delivery only",
+    "mapsQuery": "Burger 11, Delivery only, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "burgers"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-super-burgers",
+    "name": "Super Burgers",
+    "cityId": "pune",
+    "area": "Koregaon Park",
+    "mapsQuery": "Super Burgers, Koregaon Park, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "burgers"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-hardyz",
+    "name": "Hardyz Burger",
+    "cityId": "pune",
+    "area": "Baner",
+    "mapsQuery": "Hardyz Burger, Baner, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "burgers",
+      "late-night"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-epic-burger",
+    "name": "The Epic Burger",
+    "cityId": "pune",
+    "area": "Kalyani Nagar",
+    "mapsQuery": "The Epic Burger, Kalyani Nagar, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "burgers"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-rastaman",
+    "name": "Rastaman Soul Food Kitchen",
+    "cityId": "pune",
+    "area": "Opp. Balewadi High Street",
+    "mapsQuery": "Rastaman Soul Food Kitchen, Opp. Balewadi High Street, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "burgers"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
     "id": "pune-tawa-street",
     "name": "Tawa Street",
     "cityId": "pune",
@@ -893,6 +1145,1432 @@
     "photos": [],
     "tags": [
       "mughlai"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-cake-n-counter",
+    "name": "Cake-N-Counter",
+    "cityId": "pune",
+    "area": "Camp",
+    "mapsQuery": "Cake-N-Counter, Camp, Pune",
+    "kind": "bakery",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "cakes"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-pasteur-bakery",
+    "name": "Pasteur Bakery",
+    "cityId": "pune",
+    "area": "Camp",
+    "mapsQuery": "Pasteur Bakery, Camp, Pune",
+    "kind": "bakery",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "cakes",
+      "old-school"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-persian-bakery",
+    "name": "Persian Bakery",
+    "cityId": "pune",
+    "area": "Kolsa Galli (Camp); Kalyani Nagar",
+    "mapsQuery": "Persian Bakery, Kolsa Galli; Kalyani Nagar, Pune",
+    "kind": "bakery",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "old-school"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-spicer-bakery",
+    "name": "Spicer College Bakery & Confectionery",
+    "cityId": "pune",
+    "mapsQuery": "Spicer College Bakery & Confectionery, Pune",
+    "kind": "bakery",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "old-school",
+      "budget"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-french-window",
+    "name": "The French Window Patisserie",
+    "cityId": "pune",
+    "area": "Koregaon Park",
+    "mapsQuery": "The French Window Patisserie, Koregaon Park, Pune",
+    "kind": "bakery",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "patisserie"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-sainath-khanaval",
+    "name": "Sainath Khanaval",
+    "cityId": "pune",
+    "area": "Sadashiv Peth",
+    "mapsQuery": "Sainath Khanaval, Sadashiv Peth, Pune",
+    "kind": "khanawal",
+    "socials": [
+      {
+        "platform": "other",
+        "url": "https://www.district.in/dining/pune/sainath-khanaval-sadashiv-peth",
+        "official": false,
+        "label": "District listing"
+      }
+    ],
+    "photos": [],
+    "tags": [
+      "maharashtrian",
+      "budget"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-sugrans-kolhapuri",
+    "name": "Sugran's Kolhapuri Non-Veg",
+    "cityId": "pune",
+    "area": "Sadashiv Peth",
+    "mapsQuery": "Sugran's Kolhapuri Non-Veg, Sadashiv Peth, Pune",
+    "kind": "khanawal",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "kolhapuri"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-maratha-kolhapur-darbar",
+    "name": "Maratha Kolhapur Darbar",
+    "cityId": "pune",
+    "mapsQuery": "Maratha Kolhapur Darbar, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "kolhapuri"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-hotel-kokan-kolhapuri",
+    "name": "Hotel Kokan Kolhapuri",
+    "cityId": "pune",
+    "area": "Chinchwad",
+    "mapsQuery": "Hotel Kokan Kolhapuri, Chinchwad, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "kolhapuri"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-thali-circle",
+    "name": "Thali Circle",
+    "cityId": "pune",
+    "area": "Baner Road",
+    "mapsQuery": "Thali Circle, Baner Road, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "maharashtrian"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05",
+    "costForTwo": {
+      "min": 800,
+      "max": 800,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    }
+  },
+  {
+    "id": "pune-mona-foods",
+    "name": "Mona Foods",
+    "cityId": "pune",
+    "area": "MG Road (Camp)",
+    "mapsQuery": "Mona Foods, MG Road, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "legend"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-cream-centre",
+    "name": "Cream Centre",
+    "cityId": "pune",
+    "area": "Phoenix Market City (Viman Nagar)",
+    "mapsQuery": "Cream Centre, Phoenix Market City, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "veg"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-pink-turbann",
+    "name": "Pink Turbann",
+    "cityId": "pune",
+    "area": "Aundh",
+    "mapsQuery": "Pink Turbann, Aundh, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "north-indian"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-haryana-handi",
+    "name": "Haryana Handi",
+    "cityId": "pune",
+    "area": "Viman Nagar",
+    "mapsQuery": "Haryana Handi, Viman Nagar, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "north-indian"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-satkar-rice-plate",
+    "name": "Satkar Rice Plate House",
+    "cityId": "pune",
+    "area": "Sinhgad Road",
+    "mapsQuery": "Satkar Rice Plate House, Sinhgad Road, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "malvani"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-the-fish-thali",
+    "name": "The Fish Thali",
+    "cityId": "pune",
+    "mapsQuery": "The Fish Thali, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "malvani"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-fish-curry-rice",
+    "name": "Fish Curry Rice",
+    "cityId": "pune",
+    "area": "Pashan (also Sadashiv Peth)",
+    "mapsQuery": "Fish Curry Rice, Pashan, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "konkani"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-guru-sawant",
+    "name": "Guru Sawant Malwan Katta",
+    "cityId": "pune",
+    "area": "Karve Nagar",
+    "mapsQuery": "Guru Sawant Malwan Katta, Karve Nagar, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "malvani"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-gelato-italiano",
+    "name": "Gelato Italiano",
+    "cityId": "pune",
+    "area": "Multiple outlets (Raja Bahadur Mill Road, Kothrud, Phoenix Market City…)",
+    "mapsQuery": "Gelato Italiano, Multiple outlets, Pune",
+    "kind": "cafe",
+    "socials": [
+      {
+        "platform": "eazydiner",
+        "url": "https://www.eazydiner.com/pune/gelato-italiano-raja-bahadur-mill-road-pune-696268",
+        "official": false,
+        "label": "EazyDiner: Raja Bahadur Mill Road"
+      }
+    ],
+    "photos": [],
+    "tags": [
+      "gelato"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-de-roma",
+    "name": "De Roma Gelato d'Italia",
+    "cityId": "pune",
+    "area": "Kharadi",
+    "mapsQuery": "De Roma Gelato d'Italia, Kharadi, Pune",
+    "kind": "cafe",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "gelato"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-kawre",
+    "name": "Kawre Ice Cream",
+    "cityId": "pune",
+    "mapsQuery": "Kawre Ice Cream, Pune",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "ice-cream",
+      "legend"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-sujata-mastani",
+    "name": "Sujata Mastani",
+    "cityId": "pune",
+    "mapsQuery": "Sujata Mastani, Pune",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "ice-cream",
+      "legend"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-khatri-bandhu",
+    "name": "Khatri Bandhu",
+    "cityId": "pune",
+    "mapsQuery": "Khatri Bandhu, Pune",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "ice-cream",
+      "legend"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-bhagat-tarachand",
+    "name": "Bhagat Tarachand",
+    "cityId": "pune",
+    "mapsQuery": "Bhagat Tarachand, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "veg",
+      "jain-options"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-himmat-jain-bhojanshala",
+    "name": "Himmat Jain Bhojanshala",
+    "cityId": "pune",
+    "area": "Raviwar Peth",
+    "mapsQuery": "Himmat Jain Bhojanshala, Raviwar Peth, Pune",
+    "kind": "dining-hall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "jain",
+      "budget",
+      "unlimited"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-aura-cafe",
+    "name": "Aura Cafe",
+    "cityId": "pune",
+    "area": "Bibvewadi",
+    "mapsQuery": "Aura Cafe, Bibvewadi, Pune",
+    "kind": "cafe",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "veg",
+      "jain-options"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-jagruti-dining-hall",
+    "name": "Jagruti Dining Hall",
+    "cityId": "pune",
+    "area": "Budhwar Peth",
+    "mapsQuery": "Jagruti Dining Hall, Budhwar Peth, Pune",
+    "kind": "dining-hall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "veg",
+      "unlimited",
+      "jain-options"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-kc-momos",
+    "name": "KC Momos Center",
+    "cityId": "pune",
+    "area": "Viman Nagar",
+    "mapsQuery": "KC Momos Center, Viman Nagar, Pune",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05",
+    "costForTwo": {
+      "min": 250,
+      "max": 250,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    }
+  },
+  {
+    "id": "pune-momo-bae",
+    "name": "Momo Bae",
+    "cityId": "pune",
+    "area": "Balewadi",
+    "mapsQuery": "Momo Bae, Balewadi, Pune",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-monkey-momo",
+    "name": "Monkey Momo",
+    "cityId": "pune",
+    "area": "B.T. Kawade Road (Hadapsar)",
+    "mapsQuery": "Monkey Momo, B.T. Kawade Road, Pune",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-yahoo-momos",
+    "name": "Yahoo!!! Momos",
+    "cityId": "pune",
+    "area": "Kothrud",
+    "mapsQuery": "Yahoo!!! Momos, Kothrud, Pune",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-yeti-and-the-monk",
+    "name": "Yeti And The Monk",
+    "cityId": "pune",
+    "mapsQuery": "Yeti And The Monk, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "himalayan"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-himalaya-momos",
+    "name": "Himalaya Momos",
+    "cityId": "pune",
+    "mapsQuery": "Himalaya Momos, Pune",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-bagban",
+    "name": "Bagban Restaurant",
+    "cityId": "pune",
+    "area": "East Street (Camp)",
+    "mapsQuery": "Bagban Restaurant, East Street, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "mughlai"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-ahilyadevi",
+    "name": "Ahilyadevi's Mutton Shop",
+    "cityId": "pune",
+    "area": "Katraj",
+    "mapsQuery": "Ahilyadevi's Mutton Shop, Katraj, Pune",
+    "kind": "khanawal",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "solapuri"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-rahul-garden",
+    "name": "Hotel Rahul Garden",
+    "cityId": "pune",
+    "mapsQuery": "Hotel Rahul Garden, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "maharashtrian"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-mutton-chawadi",
+    "name": "Mutton Chawadi",
+    "cityId": "pune",
+    "area": "Dattawadi",
+    "mapsQuery": "Mutton Chawadi, Dattawadi, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "maharashtrian"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-umber",
+    "name": "Umber",
+    "cityId": "pune",
+    "area": "Karve Nagar",
+    "mapsQuery": "Umber, Karve Nagar, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "maharashtrian"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-maratha-samrat",
+    "name": "Maratha Samrat",
+    "cityId": "pune",
+    "area": "Kothrud (and other branches)",
+    "mapsQuery": "Maratha Samrat, Kothrud, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "maharashtrian"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-im-lion",
+    "name": "IM Lion",
+    "cityId": "pune",
+    "area": "Bavdhan",
+    "mapsQuery": "IM Lion, Bavdhan, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "maharashtrian"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-jai-bhawani",
+    "name": "Hotel Jai Bhawani",
+    "cityId": "pune",
+    "area": "Khed Shivapur (highway)",
+    "mapsQuery": "Hotel Jai Bhawani, Khed Shivapur, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "maharashtrian",
+      "unlimited"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-great-punjab",
+    "name": "The Great Punjab",
+    "cityId": "pune",
+    "area": "Baner",
+    "mapsQuery": "The Great Punjab, Baner, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "punjabi"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-pind-punjab",
+    "name": "Pind Punjab",
+    "cityId": "pune",
+    "area": "Baner; Kharadi Road",
+    "mapsQuery": "Pind Punjab, Baner; Kharadi Road, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "punjabi"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-punjab-grill",
+    "name": "Punjab Grill",
+    "cityId": "pune",
+    "area": "Viman Nagar; Wakad",
+    "mapsQuery": "Punjab Grill, Viman Nagar; Wakad, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "north-indian"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-satguru-panjabi-rasoi",
+    "name": "Satguru's Panjabi Rasoi",
+    "cityId": "pune",
+    "mapsQuery": "Satguru's Panjabi Rasoi, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "punjabi"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-jaishankar-pani-puri",
+    "name": "Jaishankar Pani Puriwala",
+    "cityId": "pune",
+    "area": "Babajan Chowk (Camp)",
+    "mapsQuery": "Jaishankar Pani Puriwala, Babajan Chowk, Pune",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street",
+      "legend"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-murli-pani-puri",
+    "name": "Murli Pani Puri",
+    "cityId": "pune",
+    "area": "Camp (next to Dadu's Sweet Emporio)",
+    "mapsQuery": "Murli Pani Puri, Camp, Pune",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street",
+      "spicy"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-new-bombay-pani-puri",
+    "name": "New Bombay Pani Puri",
+    "cityId": "pune",
+    "area": "Aundh",
+    "mapsQuery": "New Bombay Pani Puri, Aundh, Pune",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-natraj-bhel",
+    "name": "Natraj Bhel & Chaat House",
+    "cityId": "pune",
+    "area": "Viman Nagar",
+    "mapsQuery": "Natraj Bhel & Chaat House, Viman Nagar, Pune",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street",
+      "chaat"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-kalyan-bhel",
+    "name": "Kalyan Bhel",
+    "cityId": "pune",
+    "mapsQuery": "Kalyan Bhel, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "chaat"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-toscano",
+    "name": "Toscano",
+    "cityId": "pune",
+    "area": "Koregaon Park",
+    "mapsQuery": "Toscano, Koregaon Park, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "italian"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-squisito",
+    "name": "Squisito",
+    "cityId": "pune",
+    "area": "Koregaon Park",
+    "mapsQuery": "Squisito, Koregaon Park, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "italian"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-alto-vino",
+    "name": "Alto Vino (JW Marriott)",
+    "cityId": "pune",
+    "area": "Senapati Bapat Road",
+    "mapsQuery": "Alto Vino (JW Marriott), Senapati Bapat Road, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "italian",
+      "fine-dining"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-darios",
+    "name": "Dario's",
+    "cityId": "pune",
+    "area": "Koregaon Park",
+    "mapsQuery": "Dario's, Koregaon Park, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "italian",
+      "veg"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-mh12-pav-bhaji",
+    "name": "MH 12 Pav Bhaji",
+    "cityId": "pune",
+    "area": "Several outlets",
+    "mapsQuery": "MH 12 Pav Bhaji, Several outlets, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-siddharth-pav-bhaji",
+    "name": "Siddharth Pav Bhaji",
+    "cityId": "pune",
+    "area": "Laxman Nagar (Baner); Ambedkar Road branch",
+    "mapsQuery": "Siddharth Pav Bhaji, Laxman Nagar; Ambedkar Road branch, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-supreme-corner",
+    "name": "Supreme Corner",
+    "cityId": "pune",
+    "area": "JM Road",
+    "mapsQuery": "Supreme Corner, JM Road, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-kalyani-veg",
+    "name": "Kalyani Veg",
+    "cityId": "pune",
+    "mapsQuery": "Kalyani Veg, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "veg"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-kirti-juice",
+    "name": "Kirti Juice Center",
+    "cityId": "pune",
+    "mapsQuery": "Kirti Juice Center, Pune",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street",
+      "jain-options"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-neapolian-pizzeria",
+    "name": "Neapolian Pizzeria",
+    "cityId": "pune",
+    "area": "Wakad",
+    "mapsQuery": "Neapolian Pizzeria, Wakad, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "pizza"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-le-ven",
+    "name": "Le Ven",
+    "cityId": "pune",
+    "area": "Prabhat Road",
+    "mapsQuery": "Le Ven, Prabhat Road, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "pizza",
+      "italian"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05",
+    "costForTwo": {
+      "min": 1600,
+      "max": 1600,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    }
+  },
+  {
+    "id": "pune-1441-pizzeria",
+    "name": "1441 Pizzeria",
+    "cityId": "pune",
+    "mapsQuery": "1441 Pizzeria, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "pizza"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-da-nonna",
+    "name": "Da'nonna Pizzeria",
+    "cityId": "pune",
+    "area": "Near Kamla Nehru Park",
+    "mapsQuery": "Da'nonna Pizzeria, Near Kamla Nehru Park, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "pizza",
+      "italian"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-mahesh-lunch-home",
+    "name": "Mahesh Lunch Home",
+    "cityId": "pune",
+    "area": "Camp",
+    "mapsQuery": "Mahesh Lunch Home, Camp, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "mangalorean",
+      "seafood"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05",
+    "costForTwo": {
+      "min": 1300,
+      "max": 1300,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    }
+  },
+  {
+    "id": "pune-chimbori",
+    "name": "The Chimbori Seafood Kitchen",
+    "cityId": "pune",
+    "area": "Balewadi",
+    "mapsQuery": "The Chimbori Seafood Kitchen, Balewadi, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "seafood"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05",
+    "costForTwo": {
+      "min": 1800,
+      "max": 1800,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    }
+  },
+  {
+    "id": "pune-coast-and-co",
+    "name": "Coast & Co.",
+    "cityId": "pune",
+    "area": "Aundh",
+    "mapsQuery": "Coast & Co., Aundh, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "seafood"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-malvan-samudraa",
+    "name": "Malvan Samudraa",
+    "cityId": "pune",
+    "area": "Chinchwad",
+    "mapsQuery": "Malvan Samudraa, Chinchwad, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "malvani"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-marrakesh",
+    "name": "Marrakesh",
+    "cityId": "pune",
+    "area": "Multiple outlets (incl. Dhankawadi)",
+    "mapsQuery": "Marrakesh, Multiple outlets, Pune",
+    "kind": "restaurant",
+    "socials": [
+      {
+        "platform": "other",
+        "url": "https://www.district.in/dining/pune/marrakesh-dhankawadi",
+        "official": false,
+        "label": "District: Dhankawadi outlet"
+      }
+    ],
+    "photos": [],
+    "tags": [
+      "lebanese"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05",
+    "costForTwo": {
+      "min": 900,
+      "max": 900,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    }
+  },
+  {
+    "id": "pune-shandaar-shawarma",
+    "name": "Shandaar Shawarma",
+    "cityId": "pune",
+    "area": "Balewadi",
+    "mapsQuery": "Shandaar Shawarma, Balewadi, Pune",
+    "kind": "stall",
+    "socials": [
+      {
+        "platform": "other",
+        "url": "https://www.district.in/dining/pune/shandaar-shawarma-balewadi",
+        "official": false,
+        "label": "District listing"
+      }
+    ],
+    "photos": [],
+    "tags": [
+      "street"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-arabian-bites",
+    "name": "Arabian Bites",
+    "cityId": "pune",
+    "mapsQuery": "Arabian Bites, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "lebanese"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-seven-shawarma",
+    "name": "Seven-Shawarma House",
+    "cityId": "pune",
+    "mapsQuery": "Seven-Shawarma House, Pune",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-anna-idli",
+    "name": "Anna Idli",
+    "cityId": "pune",
+    "area": "Multiple outlets",
+    "mapsQuery": "Anna Idli, Multiple outlets, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "budget"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-bangalore-canteen",
+    "name": "Bangalore Canteen",
+    "cityId": "pune",
+    "area": "Karve Nagar",
+    "mapsQuery": "Bangalore Canteen, Karve Nagar, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "udupi"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-yenna-dosa",
+    "name": "Yenna Dosa",
+    "cityId": "pune",
+    "area": "Bibvewadi",
+    "mapsQuery": "Yenna Dosa, Bibvewadi, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-mutuswami",
+    "name": "Mutuswami",
+    "cityId": "pune",
+    "area": "Shivaji Nagar",
+    "mapsQuery": "Mutuswami, Shivaji Nagar, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "udupi"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-cafe-udupi",
+    "name": "Cafe Udupi",
+    "cityId": "pune",
+    "area": "Viman Nagar",
+    "mapsQuery": "Cafe Udupi, Viman Nagar, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "udupi"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-lakshmi-benne",
+    "name": "Lakshmi Benne House",
+    "cityId": "pune",
+    "area": "Erandwane",
+    "mapsQuery": "Lakshmi Benne House, Erandwane, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "benne-dosa"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-dvg-benne",
+    "name": "DVG Benne Dosa",
+    "cityId": "pune",
+    "area": "Kothrud",
+    "mapsQuery": "DVG Benne Dosa, Kothrud, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "benne-dosa"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-ultimate-chaap-house",
+    "name": "The Ultimate Chaap House",
+    "cityId": "pune",
+    "area": "Wanowrie",
+    "mapsQuery": "The Ultimate Chaap House, Wanowrie, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "veg"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-punjabi-chaap-corner",
+    "name": "Punjabi Chaap Corner",
+    "cityId": "pune",
+    "area": "Balewadi",
+    "mapsQuery": "Punjabi Chaap Corner, Balewadi, Pune",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "veg"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-24-soya-chaap",
+    "name": "24 Soya Chaap Junction",
+    "cityId": "pune",
+    "area": "Dhankawadi",
+    "mapsQuery": "24 Soya Chaap Junction, Dhankawadi, Pune",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "veg",
+      "street"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-chaap-de-phatte",
+    "name": "Chaap De Phatte",
+    "cityId": "pune",
+    "area": "Kondhwa",
+    "mapsQuery": "Chaap De Phatte, Kondhwa, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "veg"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-taaareef",
+    "name": "Taaareef",
+    "cityId": "pune",
+    "area": "Aundh",
+    "mapsQuery": "Taaareef, Aundh, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "mughlai"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-kgn-xprs",
+    "name": "KGN Xprs",
+    "cityId": "pune",
+    "area": "FC Road (and other branches)",
+    "mapsQuery": "KGN Xprs, FC Road, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "mughlai"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05",
+    "costForTwo": {
+      "min": 300,
+      "max": 300,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    }
+  },
+  {
+    "id": "pune-desi-aroma",
+    "name": "Desi Aroma",
+    "cityId": "pune",
+    "area": "Multiple outlets",
+    "mapsQuery": "Desi Aroma, Multiple outlets, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "kebabs"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-jj-garden-vada-pav",
+    "name": "JJ Garden Vada Pav",
+    "cityId": "pune",
+    "area": "MG Road (Camp)",
+    "mapsQuery": "JJ Garden Vada Pav, MG Road, Pune",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-rohit-wadewale",
+    "name": "Rohit Wadewale",
+    "cityId": "pune",
+    "mapsQuery": "Rohit Wadewale, Pune",
+    "kind": "stall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "street",
+      "spicy"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-poona-guest-house",
+    "name": "Poona Guest House",
+    "cityId": "pune",
+    "area": "Nana Peth",
+    "mapsQuery": "Poona Guest House, Nana Peth, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "maharashtrian",
+      "legend"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-maharaja-bhog",
+    "name": "Maharaja Bhog",
+    "cityId": "pune",
+    "area": "Senapati Bapat Road",
+    "mapsQuery": "Maharaja Bhog, Senapati Bapat Road, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "rajasthani"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-sahare-dining-hall",
+    "name": "Sahare Dining Hall",
+    "cityId": "pune",
+    "area": "Camp",
+    "mapsQuery": "Sahare Dining Hall, Camp, Pune",
+    "kind": "dining-hall",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "gujarati",
+      "unlimited"
     ],
     "researchStatus": "needs-research",
     "updatedOn": "2026-12-05"

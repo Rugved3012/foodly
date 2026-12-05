@@ -1,0 +1,241 @@
+{
+  "board": {
+    "cityId": "pune",
+    "dishId": "cakes-desserts"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "pune-cake-n-counter",
+      "name": "Cake-N-Counter",
+      "cityId": "pune",
+      "area": "Camp",
+      "mapsQuery": "Cake-N-Counter, Camp, Pune",
+      "kind": "bakery",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "cakes"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-pasteur-bakery",
+      "name": "Pasteur Bakery",
+      "cityId": "pune",
+      "area": "Camp",
+      "mapsQuery": "Pasteur Bakery, Camp, Pune",
+      "kind": "bakery",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "cakes",
+        "old-school"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-persian-bakery",
+      "name": "Persian Bakery",
+      "cityId": "pune",
+      "area": "Kolsa Galli (Camp); Kalyani Nagar",
+      "mapsQuery": "Persian Bakery, Kolsa Galli; Kalyani Nagar, Pune",
+      "kind": "bakery",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "old-school"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-spicer-bakery",
+      "name": "Spicer College Bakery & Confectionery",
+      "cityId": "pune",
+      "mapsQuery": "Spicer College Bakery & Confectionery, Pune",
+      "kind": "bakery",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "old-school",
+        "budget"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-french-window",
+      "name": "The French Window Patisserie",
+      "cityId": "pune",
+      "area": "Koregaon Park",
+      "mapsQuery": "The French Window Patisserie, Koregaon Park, Pune",
+      "kind": "bakery",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "patisserie"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "pune-kayani__cakes-desserts",
+      "restaurantId": "pune-kayani",
+      "dishId": "cakes-desserts",
+      "cityId": "pune",
+      "signatureItem": "Mawa cake & Shrewsbury biscuits",
+      "why": "The Camp landmark since 1955: mawa cake, Shrewsbury, Brazil nut and khari biscuits.",
+      "evidence": [
+        {
+          "id": "ev-20261205-135",
+          "type": "blog",
+          "url": "https://lbb.in/pune/five-things-know-kayani-bakery",
+          "title": "LBB Pune: Kayani Bakery, Why You Must Visit This 70-Year-Old Iconic Bakery",
+          "summary": "Per search summary: Serving from East Street, Camp since August 1955; known for plain vanilla cake, mawa cake, Brazil nut, ginger and khari biscuits.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-cake-n-counter__cakes-desserts",
+      "restaurantId": "pune-cake-n-counter",
+      "dishId": "cakes-desserts",
+      "cityId": "pune",
+      "signatureItem": "Square buttercream cakes",
+      "why": "Known for square cakes with thick buttercream icing.",
+      "evidence": [
+        {
+          "id": "ev-20261205-136",
+          "type": "blog",
+          "url": "https://www.indiacakes.com/blog/15-famous-bakeries-in-pune-local-secrets-for-custom-cakes.html",
+          "title": "IndiaCakes: 15 Famous Bakeries in Pune (2025)",
+          "summary": "Per search summary: Cake-N-Counter known for signature square cakes with thick buttercream icing; diners recommend it for birthday cakes. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2025-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-pasteur-bakery__cakes-desserts",
+      "restaurantId": "pune-pasteur-bakery",
+      "dishId": "cakes-desserts",
+      "cityId": "pune",
+      "signatureItem": "Cakes & ice cream",
+      "why": "'A delightful haven for dessert lovers.'",
+      "evidence": [
+        {
+          "id": "ev-20261205-137",
+          "type": "blog",
+          "url": "https://wanderlog.com/place/details/1515415/pasteur-bakery",
+          "title": "Wanderlog: Pasteur Bakery (reviews)",
+          "summary": "Per search summary: A reviewer calls it a delightful haven for dessert lovers; cakes and ice cream highlighted.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-persian-bakery__cakes-desserts",
+      "restaurantId": "pune-persian-bakery",
+      "dishId": "cakes-desserts",
+      "cityId": "pune",
+      "signatureItem": "Old-school bakes",
+      "why": "Founded 1921 in Kolsa Galli, Camp.",
+      "evidence": [
+        {
+          "id": "ev-20261205-138",
+          "type": "blog",
+          "url": "https://www.outlooktraveller.com/experiences/food-and-drink/five-old-bakeries-in-pune-you-must-visit",
+          "title": "Outlook Traveller: Visit Old Bakeries In Pune For A Taste of Nostalgia",
+          "summary": "Per search summary: Persian Bakery founded in 1921, main outlet in Kolsa Galli, Camp; newer branch in Kalyani Nagar. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": false,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-spicer-bakery__cakes-desserts",
+      "restaurantId": "pune-spicer-bakery",
+      "dishId": "cakes-desserts",
+      "cityId": "pune",
+      "signatureItem": "Brownies, lamingtons, doughnuts",
+      "why": "Chunky brownies and lamingtons at low prices.",
+      "evidence": [
+        {
+          "id": "ev-20261205-139",
+          "type": "blog",
+          "url": "https://lbb.in/pune/hidden-gems-old-school-bakeries-in-pune",
+          "title": "LBB Pune: Hidden Gems, Old-School Bakeries",
+          "summary": "Per search summary: Spicer College Bakery: chunky brownies, lamingtons, glazed doughnuts and old-school puffs, prices starting low. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-french-window__cakes-desserts",
+      "restaurantId": "pune-french-window",
+      "dishId": "cakes-desserts",
+      "cityId": "pune",
+      "signatureItem": "Patisserie",
+      "why": "An award-winning patisserie in Koregaon Park.",
+      "evidence": [
+        {
+          "id": "ev-20261205-140",
+          "type": "blog",
+          "url": "https://housing.com/news/bakeries-in-pune",
+          "title": "Housing.com: Famous bakeries in Pune",
+          "summary": "Per search summary: The French Window Patisserie described as an award-winning famous bakery in Pune. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Emmer Bakery",
+      "area": "",
+      "note": "Known for cruffins and berry chocolate cakes; source page not pinned down.",
+      "source": "https://housing.com/news/bakeries-in-pune"
+    }
+  ]
+}

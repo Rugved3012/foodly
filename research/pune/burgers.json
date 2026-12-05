@@ -1,0 +1,346 @@
+{
+  "board": {
+    "cityId": "pune",
+    "dishId": "burgers"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "pune-burger-craft",
+      "name": "Burger Craft",
+      "cityId": "pune",
+      "area": "Aundh",
+      "mapsQuery": "Burger Craft, Aundh, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "burgers"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-pavlovs",
+      "name": "Pavlov's",
+      "cityId": "pune",
+      "area": "Koregaon Park",
+      "mapsQuery": "Pavlov's, Koregaon Park, Pune",
+      "kind": "cafe",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "burgers"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-pk-burger",
+      "name": "PK Burger & Kabab Point",
+      "cityId": "pune",
+      "area": "Camp",
+      "mapsQuery": "PK Burger & Kabab Point, Camp, Pune",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "burgers",
+        "street"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-burger-11",
+      "name": "Burger 11",
+      "cityId": "pune",
+      "area": "Delivery only",
+      "mapsQuery": "Burger 11, Delivery only, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "burgers"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-super-burgers",
+      "name": "Super Burgers",
+      "cityId": "pune",
+      "area": "Koregaon Park",
+      "mapsQuery": "Super Burgers, Koregaon Park, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "burgers"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-hardyz",
+      "name": "Hardyz Burger",
+      "cityId": "pune",
+      "area": "Baner",
+      "mapsQuery": "Hardyz Burger, Baner, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "burgers",
+        "late-night"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-epic-burger",
+      "name": "The Epic Burger",
+      "cityId": "pune",
+      "area": "Kalyani Nagar",
+      "mapsQuery": "The Epic Burger, Kalyani Nagar, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "burgers"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-rastaman",
+      "name": "Rastaman Soul Food Kitchen",
+      "cityId": "pune",
+      "area": "Opp. Balewadi High Street",
+      "mapsQuery": "Rastaman Soul Food Kitchen, Opp. Balewadi High Street, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "burgers"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "pune-burger-craft__burgers",
+      "restaurantId": "pune-burger-craft",
+      "dishId": "burgers",
+      "cityId": "pune",
+      "signatureItem": "Burgers",
+      "why": "In District's guide to Pune burger spots.",
+      "evidence": [
+        {
+          "id": "ev-20261205-118",
+          "type": "blog",
+          "url": "https://www.district.in/blog/burgers-pune",
+          "title": "District: A Guide to Explore Burger Spots Across Pune",
+          "summary": "Per search summary: Burger Craft (Aundh) included.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-pavlovs__burgers",
+      "restaurantId": "pune-pavlovs",
+      "dishId": "burgers",
+      "cityId": "pune",
+      "signatureItem": "Burgers",
+      "why": "In District's guide to Pune burger spots.",
+      "evidence": [
+        {
+          "id": "ev-20261205-119",
+          "type": "blog",
+          "url": "https://www.district.in/blog/burgers-pune",
+          "title": "District: A Guide to Explore Burger Spots Across Pune",
+          "summary": "Per search summary: Pavlov's (Koregaon Park) included.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-pk-burger__burgers",
+      "restaurantId": "pune-pk-burger",
+      "dishId": "burgers",
+      "cityId": "pune",
+      "signatureItem": "Burgers",
+      "why": "A Camp street-side pick in District's burger guide.",
+      "evidence": [
+        {
+          "id": "ev-20261205-120",
+          "type": "blog",
+          "url": "https://www.district.in/blog/burgers-pune",
+          "title": "District: A Guide to Explore Burger Spots Across Pune",
+          "summary": "Per search summary: PK Burger & Kabab Point (Camp Area) included.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-burger-11__burgers",
+      "restaurantId": "pune-burger-11",
+      "dishId": "burgers",
+      "cityId": "pune",
+      "signatureItem": "Burgers (delivery)",
+      "why": "Delivery-only kitchen whose burgers 'no one can stop talking about'.",
+      "evidence": [
+        {
+          "id": "ev-20261205-121",
+          "type": "blog",
+          "url": "https://lbb.in/pune/best-burgers-pune",
+          "title": "LBB Pune: Bite Into 11 Of The Best Burgers In Pune",
+          "summary": "Per search summary: Burger 11, delivery-only, serves burgers 'that no one can stop talking about'.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-super-burgers__burgers",
+      "restaurantId": "pune-super-burgers",
+      "dishId": "burgers",
+      "cityId": "pune",
+      "signatureItem": "Burgers",
+      "why": "On Curly Tales' list of 10 burger places.",
+      "evidence": [
+        {
+          "id": "ev-20261205-122",
+          "type": "blog",
+          "url": "https://curlytales.com/?p=389227",
+          "title": "Curly Tales: 10 Burger Places In Pune",
+          "summary": "Per search summary: Super Burgers (Koregaon Park) included.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-hardyz__burgers",
+      "restaurantId": "pune-hardyz",
+      "dishId": "burgers",
+      "cityId": "pune",
+      "signatureItem": "Burgers (open 24 hours)",
+      "why": "Open 24 hours; on Curly Tales' list.",
+      "evidence": [
+        {
+          "id": "ev-20261205-123",
+          "type": "blog",
+          "url": "https://curlytales.com/?p=389227",
+          "title": "Curly Tales: 10 Burger Places In Pune",
+          "summary": "Per search summary: Hardyz Burger (Baner, open 24 hours) included.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-epic-burger__burgers",
+      "restaurantId": "pune-epic-burger",
+      "dishId": "burgers",
+      "cityId": "pune",
+      "signatureItem": "Smash burger",
+      "why": "A diner calls it one of the best smash burger spots in Pune.",
+      "evidence": [
+        {
+          "id": "ev-20261205-124",
+          "type": "blog",
+          "url": "https://www.district.in/dining/pune/the-epic-burger-kalyani-nagar",
+          "title": "District: The Epic Burger, Kalyani Nagar (diner reviews)",
+          "summary": "Per search summary: A reviewer calls it 'definitely one of the best spots for smash burgers in Pune'.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-rastaman__burgers",
+      "restaurantId": "pune-rastaman",
+      "dishId": "burgers",
+      "cityId": "pune",
+      "signatureItem": "Burgers",
+      "why": "In magicpin's burger guide.",
+      "evidence": [
+        {
+          "id": "ev-20261205-125",
+          "type": "blog",
+          "url": "https://magicpin.com/blog/india/pune/food-and-beverage/best-burger-in-pune",
+          "title": "magicpin: Best Burger In Pune",
+          "summary": "Per search summary: Rastaman Soul Food Kitchen, opposite Balewadi High Street, included.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Sloppy Seigneur / The Burger Cafe / Between Your Buns",
+      "area": "",
+      "note": "Often praised in Restaurant Guru and District reviews; pin down pages.",
+      "source": "https://restaurant-guru.in/burgers-Pune-m3/3"
+    },
+    {
+      "name": "Burgeries",
+      "area": "Pimpri",
+      "note": "Mixed reviews.",
+      "source": "https://www.district.in/dining/pune/burgeries-pimpri"
+    },
+    {
+      "name": "Burger Story",
+      "area": "Wakad",
+      "note": "In District's guide; nothing about the food.",
+      "source": "https://www.district.in/blog/burgers-pune"
+    }
+  ]
+}

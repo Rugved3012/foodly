@@ -1,0 +1,196 @@
+{
+  "board": {
+    "cityId": "pune",
+    "dishId": "pasta"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "pune-toscano",
+      "name": "Toscano",
+      "cityId": "pune",
+      "area": "Koregaon Park",
+      "mapsQuery": "Toscano, Koregaon Park, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "italian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-squisito",
+      "name": "Squisito",
+      "cityId": "pune",
+      "area": "Koregaon Park",
+      "mapsQuery": "Squisito, Koregaon Park, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "italian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-alto-vino",
+      "name": "Alto Vino (JW Marriott)",
+      "cityId": "pune",
+      "area": "Senapati Bapat Road",
+      "mapsQuery": "Alto Vino (JW Marriott), Senapati Bapat Road, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "italian",
+        "fine-dining"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-darios",
+      "name": "Dario's",
+      "cityId": "pune",
+      "area": "Koregaon Park",
+      "mapsQuery": "Dario's, Koregaon Park, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "italian",
+        "veg"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "pune-toscano__pasta",
+      "restaurantId": "pune-toscano",
+      "dishId": "pasta",
+      "cityId": "pune",
+      "signatureItem": "Hand-made ravioli, beetroot gnocchi",
+      "why": "A reviewer calls it 'the best best pasta'; guides list the ravioli and gnocchi as must-haves.",
+      "evidence": [
+        {
+          "id": "ev-20261205-130",
+          "type": "blog",
+          "url": "https://wanderlog.com/place/details/6614588/toscano",
+          "title": "Wanderlog: Toscano (reviews)",
+          "summary": "Per search summary: One reviewer says they have 'the Best Best Pasta'.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-20261205-131",
+          "type": "blog",
+          "url": "https://eazydiner.com/food-trends/5-best-italian-restaurants-in-pune",
+          "title": "EazyDiner: 5 Best Italian Restaurants in Pune",
+          "summary": "Per search summary: Must-haves listed include hand-made ravioli and beetroot-stuffed gnocchi. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-squisito__pasta",
+      "restaurantId": "pune-squisito",
+      "dishId": "pasta",
+      "cityId": "pune",
+      "signatureItem": "Pasta",
+      "why": "One reviewer: 'possibly the finest in Pune'.",
+      "evidence": [
+        {
+          "id": "ev-20261205-132",
+          "type": "blog",
+          "url": "https://wanderlog.com/list/geoCategory/52592/best-italian-restaurants-in-pune",
+          "title": "Wanderlog: Best Italian restaurants in Pune",
+          "summary": "Per search summary: A reviewer says Squisito's pasta is 'truly exceptional, possibly the finest in Pune'. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-alto-vino__pasta",
+      "restaurantId": "pune-alto-vino",
+      "dishId": "pasta",
+      "cityId": "pune",
+      "signatureItem": "Pasta",
+      "why": "Called the best pasta choice in one guide.",
+      "evidence": [
+        {
+          "id": "ev-20261205-133",
+          "type": "blog",
+          "url": "https://eazydiner.com/food-trends/5-best-italian-restaurants-in-pune",
+          "title": "EazyDiner: 5 Best Italian Restaurants in Pune",
+          "summary": "Per search summary: Alto Vino's menu called simple yet artistic, with 'the best pasta to choose from'. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-darios__pasta",
+      "restaurantId": "pune-darios",
+      "dishId": "pasta",
+      "cityId": "pune",
+      "signatureItem": "Pumpkin ravioli in sage butter",
+      "why": "Italian with vegan options; pumpkin ravioli named.",
+      "evidence": [
+        {
+          "id": "ev-20261205-134",
+          "type": "blog",
+          "url": "https://lbb.in/pune/best-italian-restaurants-in-pune",
+          "title": "LBB Pune: Best Italian Restaurants In Pune",
+          "summary": "Per search summary: Dario's (Koregaon Park) listed for Italian and vegan dishes, including pumpkin ravioli in sage butter. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Little Italy",
+      "area": "Shivaji Nagar",
+      "note": "Wide menu; nothing pasta-specific.",
+      "source": "https://www.district.in/dining/pune/little-italy-shivaji-nagar"
+    },
+    {
+      "name": "Donna Cucina",
+      "area": "Kalyani Nagar",
+      "note": "Listing only.",
+      "source": "https://www.district.in/dining/pune/donna-cucina-kalyani-nagar"
+    }
+  ]
+}

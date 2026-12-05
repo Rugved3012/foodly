@@ -1,0 +1,206 @@
+{
+  "board": {
+    "cityId": "pune",
+    "dishId": "shawarma"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "pune-marrakesh",
+      "name": "Marrakesh",
+      "cityId": "pune",
+      "area": "Multiple outlets (incl. Dhankawadi)",
+      "mapsQuery": "Marrakesh, Multiple outlets, Pune",
+      "kind": "restaurant",
+      "socials": [
+        {
+          "platform": "other",
+          "url": "https://www.district.in/dining/pune/marrakesh-dhankawadi",
+          "official": false,
+          "label": "District: Dhankawadi outlet"
+        }
+      ],
+      "photos": [],
+      "tags": [
+        "lebanese"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05",
+      "costForTwo": {
+        "min": 900,
+        "max": 900,
+        "currency": "INR",
+        "basis": "editorial-estimate"
+      }
+    },
+    {
+      "id": "pune-shandaar-shawarma",
+      "name": "Shandaar Shawarma",
+      "cityId": "pune",
+      "area": "Balewadi",
+      "mapsQuery": "Shandaar Shawarma, Balewadi, Pune",
+      "kind": "stall",
+      "socials": [
+        {
+          "platform": "other",
+          "url": "https://www.district.in/dining/pune/shandaar-shawarma-balewadi",
+          "official": false,
+          "label": "District listing"
+        }
+      ],
+      "photos": [],
+      "tags": [
+        "street"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-arabian-bites",
+      "name": "Arabian Bites",
+      "cityId": "pune",
+      "mapsQuery": "Arabian Bites, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "lebanese"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-seven-shawarma",
+      "name": "Seven-Shawarma House",
+      "cityId": "pune",
+      "mapsQuery": "Seven-Shawarma House, Pune",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "pune-marrakesh__shawarma",
+      "restaurantId": "pune-marrakesh",
+      "dishId": "shawarma",
+      "cityId": "pune",
+      "signatureItem": "Chicken shawarma",
+      "why": "Tops one '8 best shawarma' list, and diners at the Dhankawadi outlet back it up.",
+      "evidence": [
+        {
+          "id": "ev-20261205-29",
+          "type": "blog",
+          "url": "https://curlytales.com/?p=547997",
+          "title": "Curly Tales: 8 Best Shawarma Spots In Pune",
+          "summary": "Per search summary: Marrakesh ranked at the top of the list; multiple outlets, approx ₹900 for two.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-20261205-30",
+          "type": "blog",
+          "url": "https://www.district.in/dining/pune/marrakesh-dhankawadi",
+          "title": "District: Marrakesh, Dhankawadi (diner reviews)",
+          "summary": "Per search summary: Reviewers praise the shawarma and quick service; one writes it 'serves the best Shawarma'.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-shandaar-shawarma__shawarma",
+      "restaurantId": "pune-shandaar-shawarma",
+      "dishId": "shawarma",
+      "cityId": "pune",
+      "signatureItem": "Shawarma",
+      "why": "Reviewers call it one of the most consistent in Balewadi, with generous portions.",
+      "evidence": [
+        {
+          "id": "ev-20261205-31",
+          "type": "blog",
+          "url": "https://www.district.in/dining/pune/shandaar-shawarma-balewadi",
+          "title": "District: Shandaar Shawarma, Balewadi (diner reviews)",
+          "summary": "Per search summary: Reviewers call it one of the most consistent shawarma places in Balewadi; portions generous, prices reasonable.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-arabian-bites__shawarma",
+      "restaurantId": "pune-arabian-bites",
+      "dishId": "shawarma",
+      "cityId": "pune",
+      "signatureItem": "Shawarma",
+      "why": "Reviewers recommend the shawarma as one of the best in Pune.",
+      "evidence": [
+        {
+          "id": "ev-20261205-32",
+          "type": "blog",
+          "url": "https://wanderlog.com/place/details/1991097/arabian-bites",
+          "title": "Wanderlog: Arabian Bites (reviews)",
+          "summary": "Per search summary: Customers recommend the shawarma, considered one of the best in Pune.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-seven-shawarma__shawarma",
+      "restaurantId": "pune-seven-shawarma",
+      "dishId": "shawarma",
+      "cityId": "pune",
+      "signatureItem": "Shawarma",
+      "why": "On LBB's short list of top shawarma places.",
+      "evidence": [
+        {
+          "id": "ev-20261205-33",
+          "type": "blog",
+          "url": "https://lbb.in/pune/explore-love-lebanese-flavors-best-places-shawarma-starting-inr-40",
+          "title": "LBB Pune: 4 Best Places To Have Shawarma",
+          "summary": "Per search summary: Seven-Shawarma House included in LBB's list of four top shawarma places.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Shawarma Spot",
+      "area": "Swargate (also Kharadi)",
+      "note": "magicpin listing with a high rating; no write-up about the shawarma itself.",
+      "source": "https://magicpin.in/Pune/Swargate/Restaurant/Shawarma-Spot/store/122b47/"
+    }
+  ]
+}

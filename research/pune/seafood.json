@@ -1,0 +1,236 @@
+{
+  "board": {
+    "cityId": "pune",
+    "dishId": "seafood"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "pune-mahesh-lunch-home",
+      "name": "Mahesh Lunch Home",
+      "cityId": "pune",
+      "area": "Camp",
+      "mapsQuery": "Mahesh Lunch Home, Camp, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "mangalorean",
+        "seafood"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05",
+      "costForTwo": {
+        "min": 1300,
+        "max": 1300,
+        "currency": "INR",
+        "basis": "editorial-estimate"
+      }
+    },
+    {
+      "id": "pune-chimbori",
+      "name": "The Chimbori Seafood Kitchen",
+      "cityId": "pune",
+      "area": "Balewadi",
+      "mapsQuery": "The Chimbori Seafood Kitchen, Balewadi, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "seafood"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05",
+      "costForTwo": {
+        "min": 1800,
+        "max": 1800,
+        "currency": "INR",
+        "basis": "editorial-estimate"
+      }
+    },
+    {
+      "id": "pune-coast-and-co",
+      "name": "Coast & Co.",
+      "cityId": "pune",
+      "area": "Aundh",
+      "mapsQuery": "Coast & Co., Aundh, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "seafood"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-malvan-samudraa",
+      "name": "Malvan Samudraa",
+      "cityId": "pune",
+      "area": "Chinchwad",
+      "mapsQuery": "Malvan Samudraa, Chinchwad, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "malvani"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-guru-sawant",
+      "name": "Guru Sawant Malwan Katta",
+      "cityId": "pune",
+      "area": "Karve Nagar",
+      "mapsQuery": "Guru Sawant Malwan Katta, Karve Nagar, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "malvani"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "pune-mahesh-lunch-home__seafood",
+      "restaurantId": "pune-mahesh-lunch-home",
+      "dishId": "seafood",
+      "cityId": "pune",
+      "signatureItem": "Butter garlic crab, prawns gassi",
+      "why": "Known for butter garlic crab and prawns gassi.",
+      "evidence": [
+        {
+          "id": "ev-20261205-113",
+          "type": "blog",
+          "url": "https://www.eazydiner.com/food-trends/punes-coastal-delights-6-best-seafood-restaurants-in-town",
+          "title": "EazyDiner: Pune's Coastal Delights, 6 Best Seafood Restaurants",
+          "summary": "Per search summary: Mahesh Lunch Home (Camp) known for Butter Garlic Crab and Prawns Gassi; about ₹1,300 for two. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-chimbori__seafood",
+      "restaurantId": "pune-chimbori",
+      "dishId": "seafood",
+      "cityId": "pune",
+      "signatureItem": "Crab masala, prawn masala",
+      "why": "Signature crab and prawn masala.",
+      "evidence": [
+        {
+          "id": "ev-20261205-114",
+          "type": "blog",
+          "url": "https://www.eazydiner.com/food-trends/best-seafood-restaurants-in-pune-2026-fresh-fish-seafood-thali-goan-coastal-cuisine",
+          "title": "EazyDiner: Best Seafood Restaurants in Pune (2026)",
+          "summary": "Per search summary: The Chimbori Seafood Kitchen (Balewadi): signature Crab Masala and Prawn Masala; around ₹1,800 for two. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2026-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-coast-and-co__seafood",
+      "restaurantId": "pune-coast-and-co",
+      "dishId": "seafood",
+      "cityId": "pune",
+      "signatureItem": "Prawns rawa fry, prawn curry",
+      "why": "Prawns rawa fry and prawn curry.",
+      "evidence": [
+        {
+          "id": "ev-20261205-115",
+          "type": "blog",
+          "url": "https://www.eazydiner.com/food-trends/best-seafood-restaurants-in-pune-2026-fresh-fish-seafood-thali-goan-coastal-cuisine",
+          "title": "EazyDiner: Best Seafood Restaurants in Pune (2026)",
+          "summary": "Per search summary: Coast & Co. (Aundh) noted for Prawns Rawa Fry and Prawn Curry. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2026-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-malvan-samudraa__seafood",
+      "restaurantId": "pune-malvan-samudraa",
+      "dishId": "seafood",
+      "cityId": "pune",
+      "signatureItem": "Malvani prawns biryani",
+      "why": "Small place; a reviewer says the prawns were perfectly cooked.",
+      "evidence": [
+        {
+          "id": "ev-20261205-116",
+          "type": "blog",
+          "url": "https://www.district.in/dining/pune/malvan-samudraa-4-chinchwad",
+          "title": "District: Malvan Samudraa, Chinchwad (diner reviews)",
+          "summary": "Per search summary: A reviewer praises the Malvani prawns biryani, prawns perfectly cooked; small place.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-guru-sawant__seafood",
+      "restaurantId": "pune-guru-sawant",
+      "dishId": "seafood",
+      "cityId": "pune",
+      "signatureItem": "Prawns, surmai, bangda, crab (Malvani)",
+      "why": "The most Malvani-focused option, but reviews conflict on value and it may be closed.",
+      "evidence": [
+        {
+          "id": "ev-20261205-117",
+          "type": "blog",
+          "url": "https://www.district.in/dining/pune/guru-sawant-malwan-katta-karve-nagar",
+          "title": "District: Guru Sawant Malwan Katta, Karve Nagar",
+          "summary": "Per search summary: Prawns, surmai, bangda and crab 'in a truly authentic Malvani style'; one review praises it, another calls it poor value; listing showed it closed at snapshot time.",
+          "sentiment": "mixed",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Nisarg Seafood",
+      "area": "Kothrud",
+      "note": "Recommended for bombil fry or prawns fry. Check whether this is the seed's 'Nisarga' before merging.",
+      "source": "https://lbb.in/pune/top-seafood-joints-pune"
+    },
+    {
+      "name": "The Sea Secret",
+      "area": "",
+      "note": "Wanderlog listing only.",
+      "source": "https://wanderlog.com/place/details/1441630/the-sea-secret"
+    }
+  ]
+}

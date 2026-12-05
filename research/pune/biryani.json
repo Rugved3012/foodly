@@ -1,0 +1,300 @@
+{
+  "board": {
+    "cityId": "pune",
+    "dishId": "biryani"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "pune-khiva",
+      "name": "Khiva",
+      "cityId": "pune",
+      "mapsQuery": "Khiva, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "mughlai"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-zeeshan",
+      "name": "Zeeshan Restaurant",
+      "cityId": "pune",
+      "area": "Pimple Nilakh; Hinjewadi",
+      "mapsQuery": "Zeeshan Restaurant, Pimple Nilakh; Hinjewadi, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "hyderabadi"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-savya-rasa",
+      "name": "Savya Rasa",
+      "cityId": "pune",
+      "mapsQuery": "Savya Rasa, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "south-indian"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-charcoal-eats",
+      "name": "Charcoal Eats",
+      "cityId": "pune",
+      "mapsQuery": "Charcoal Eats, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "biryani"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "pune-sp-biryani__biryani",
+      "restaurantId": "pune-sp-biryani",
+      "dishId": "biryani",
+      "cityId": "pune",
+      "signatureItem": "Sajuk ghee mutton dum biryani",
+      "why": "In nearly every Pune biryani list: 13+ styles, dark and spicy Maharashtrian, the ghee mutton dum is the famous one.",
+      "evidence": [
+        {
+          "id": "ev-20261205-63",
+          "type": "blog",
+          "url": "https://trip101.com/article/best-biryani-in-pune",
+          "title": "Trip101: 12 Best Spots For Biryani In Pune",
+          "summary": "Per search summary: SP's Biryani House has over 13 styles of biryani and is most famous for its Sajuk Ghee Mutton Dum Biryani. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-20261205-64",
+          "type": "blog",
+          "url": "https://lbb.in/pune/best-biryani-pune",
+          "title": "LBB Pune: Best Biryani In Pune",
+          "summary": "Per search summary: SP's style described as dark, spicy Maharashtrian biryani. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-20261205-65",
+          "type": "blog",
+          "url": "https://curlytales.com/5-restaurants-for-the-best-biryanis-in-pune/amp/",
+          "title": "Curly Tales: 13 Best Biryani Places In Pune (2020)",
+          "summary": "Per search summary: SP's Biryani House appears in the list. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "publishedOn": "2020-01-01",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-blue-nile__biryani",
+      "restaurantId": "pune-blue-nile",
+      "dishId": "biryani",
+      "cityId": "pune",
+      "signatureItem": "Irani-style biryani",
+      "why": "A landmark for Irani-style biryani.",
+      "evidence": [
+        {
+          "id": "ev-20261205-66",
+          "type": "blog",
+          "url": "https://www.eazydiner.com/food-trends/top-6-biryani-places-in-pune",
+          "title": "EazyDiner: 6 Biryani Places in Pune",
+          "summary": "Per search summary: Blue Nile called a landmark establishment known for its Irani-style biryani. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-nawab-asia__biryani",
+      "restaurantId": "pune-nawab-asia",
+      "dishId": "biryani",
+      "cityId": "pune",
+      "signatureItem": "Biryani",
+      "why": "magicpin's guide rates it among the best places for biryani.",
+      "evidence": [
+        {
+          "id": "ev-20261205-67",
+          "type": "blog",
+          "url": "https://magicpin.in/blog/best-biryani-outlets-pune/",
+          "title": "magicpin: Best Biryani Outlets In Pune",
+          "summary": "Per search summary: Nawab Asia called among the best places in Pune to eat 'some awesome biryani'.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-khiva__biryani",
+      "restaurantId": "pune-khiva",
+      "dishId": "biryani",
+      "cityId": "pune",
+      "signatureItem": "Biryani",
+      "why": "In magicpin's biryani guide.",
+      "evidence": [
+        {
+          "id": "ev-20261205-68",
+          "type": "blog",
+          "url": "https://magicpin.in/blog/best-biryani-outlets-pune/",
+          "title": "magicpin: Best Biryani Outlets In Pune",
+          "summary": "Per search summary: Khiva appears in magicpin's biryani guide.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-zeeshan__biryani",
+      "restaurantId": "pune-zeeshan",
+      "dishId": "biryani",
+      "cityId": "pune",
+      "signatureItem": "Hyderabadi biryani",
+      "why": "The pick for Hyderabadi style.",
+      "evidence": [
+        {
+          "id": "ev-20261205-69",
+          "type": "blog",
+          "url": "https://lbb.in/delhi/hyderabadi-biryani-places-in-pune",
+          "title": "LBB: Ditch The Fork & Dig Into The Best Hyderabadi Biryani In Pune",
+          "summary": "Per search summary: Zeeshan (Pimple Nilakh, Hinjewadi) named the choice for Hyderabadi-style biryani. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-savya-rasa__biryani",
+      "restaurantId": "pune-savya-rasa",
+      "dishId": "biryani",
+      "cityId": "pune",
+      "signatureItem": "Kongu mutton biryani",
+      "why": "South Indian regional biryani.",
+      "evidence": [
+        {
+          "id": "ev-20261205-70",
+          "type": "blog",
+          "url": "https://www.eazydiner.com/food-trends/top-6-biryani-places-in-pune",
+          "title": "EazyDiner: 6 Biryani Places in Pune",
+          "summary": "Per search summary: Savya Rasa recommended for South Indian regional styles, naming its Kongu Mutton Biryani. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-charcoal-eats__biryani",
+      "restaurantId": "pune-charcoal-eats",
+      "dishId": "biryani",
+      "cityId": "pune",
+      "signatureItem": "Biryani (20+ varieties)",
+      "why": "Over 20 biryanis, veg and non-veg.",
+      "evidence": [
+        {
+          "id": "ev-20261205-71",
+          "type": "blog",
+          "url": "https://lbb.in/pune/best-biryani-pune",
+          "title": "LBB Pune: Best Biryani In Pune",
+          "summary": "Per search summary: Charcoal Eats has over 20 varieties of biryani, veg and non-veg. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-george__biryani",
+      "restaurantId": "pune-george",
+      "dishId": "biryani",
+      "cityId": "pune",
+      "signatureItem": "Biryani",
+      "why": "Recurs in Pune biryani lists.",
+      "evidence": [
+        {
+          "id": "ev-20261205-72",
+          "type": "blog",
+          "url": "https://trip101.com/article/best-biryani-in-pune",
+          "title": "Trip101: 12 Best Spots For Biryani In Pune",
+          "summary": "Per search summary: George Restaurant (near Camp) recurs among Pune biryani picks. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Aroma's Hyderabad House",
+      "area": "",
+      "note": "Recurring name; no source pinned down.",
+      "source": "https://trip101.com/article/best-biryani-in-pune"
+    },
+    {
+      "name": "Paasha (JW Marriott)",
+      "area": "Senapati Bapat Road",
+      "note": "Recurring name; no source pinned down.",
+      "source": "https://trip101.com/article/best-biryani-in-pune"
+    }
+  ]
+}

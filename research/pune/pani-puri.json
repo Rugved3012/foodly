@@ -1,0 +1,235 @@
+{
+  "board": {
+    "cityId": "pune",
+    "dishId": "pani-puri"
+  },
+  "researchedOn": "2026-12-05",
+  "method": "Web search (search-engine summaries of the pages). The pages themselves could not be opened from the research environment, so NOTHING here is verified. Where a summary drew on several pages at once, the item says 'page-level attribution unconfirmed': a human must open the link and check that this page is the one making the claim before ticking 'verified' in /admin. Reddit could not be reached. Places backed only by a bare listing page are kept as leads, not ranked.",
+  "restaurants": [
+    {
+      "id": "pune-jaishankar-pani-puri",
+      "name": "Jaishankar Pani Puriwala",
+      "cityId": "pune",
+      "area": "Babajan Chowk (Camp)",
+      "mapsQuery": "Jaishankar Pani Puriwala, Babajan Chowk, Pune",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street",
+        "legend"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-murli-pani-puri",
+      "name": "Murli Pani Puri",
+      "cityId": "pune",
+      "area": "Camp (next to Dadu's Sweet Emporio)",
+      "mapsQuery": "Murli Pani Puri, Camp, Pune",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street",
+        "spicy"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-new-bombay-pani-puri",
+      "name": "New Bombay Pani Puri",
+      "cityId": "pune",
+      "area": "Aundh",
+      "mapsQuery": "New Bombay Pani Puri, Aundh, Pune",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-natraj-bhel",
+      "name": "Natraj Bhel & Chaat House",
+      "cityId": "pune",
+      "area": "Viman Nagar",
+      "mapsQuery": "Natraj Bhel & Chaat House, Viman Nagar, Pune",
+      "kind": "stall",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "street",
+        "chaat"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-kalyan-bhel",
+      "name": "Kalyan Bhel",
+      "cityId": "pune",
+      "mapsQuery": "Kalyan Bhel, Pune",
+      "kind": "restaurant",
+      "socials": [],
+      "photos": [],
+      "tags": [
+        "chaat"
+      ],
+      "researchStatus": "needs-research",
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "id": "pune-jaishankar-pani-puri__pani-puri",
+      "restaurantId": "pune-jaishankar-pani-puri",
+      "dishId": "pani-puri",
+      "cityId": "pune",
+      "signatureItem": "Pani puri",
+      "why": "Called the consensus best pani puri in Pune, and still a favourite after about six decades.",
+      "evidence": [
+        {
+          "id": "ev-20261205-8",
+          "type": "blog",
+          "url": "https://lbb.in/pune/best-pani-puris-in-pune/",
+          "title": "LBB Pune: It's Snack Time, We've Found The Best Pani Puri In Pune",
+          "summary": "Per search summary: Jaishankar Pani Puriwala at Babajan Chowk, Camp, serves the best pani puri in Pune 'according to popular consensus'; an all-time Puneri favourite after six decades. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        },
+        {
+          "id": "ev-20261205-9",
+          "type": "blog",
+          "url": "https://holidify.com/blog/pune-street-food-guide",
+          "title": "Holidify: Pune Street Food, 15 Must-Visit Places",
+          "summary": "Per search summary: Jaishankar Pani Puriwala (Camp) named for pani puri. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-murli-pani-puri__pani-puri",
+      "restaurantId": "pune-murli-pani-puri",
+      "dishId": "pani-puri",
+      "cityId": "pune",
+      "signatureItem": "Teekha pani puri with potato or ragda",
+      "why": "Small thela plus a shop in Camp, recommended for people who like it spicy.",
+      "evidence": [
+        {
+          "id": "ev-20261205-10",
+          "type": "blog",
+          "url": "https://lbb.in/pune/best-pani-puris-in-pune/",
+          "title": "LBB Pune: It's Snack Time, We've Found The Best Pani Puri In Pune",
+          "summary": "Per search summary: Murli in Camp serves from a thela and a shop next to Dadu's Sweet Emporio; potato and/or ragda filling; recommended for a spicier flavour. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-new-bombay-pani-puri__pani-puri",
+      "restaurantId": "pune-new-bombay-pani-puri",
+      "dishId": "pani-puri",
+      "cityId": "pune",
+      "signatureItem": "Pani puri with six flavoured waters",
+      "why": "The place for flavoured waters: jeera, lahsun, pudina, nimbu and more.",
+      "evidence": [
+        {
+          "id": "ev-20261205-11",
+          "type": "blog",
+          "url": "https://lbb.in/pune/flavoured-pani-puri-in-pune",
+          "title": "LBB Pune: Chocolate, Chicken & Kairi, Try Different Kinds Of Pani Puri",
+          "summary": "Per search summary: New Bombay Pani Puri in Aundh offers six flavoured waters including jeera, lahsun, pudina and nimbu.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-natraj-bhel__pani-puri",
+      "restaurantId": "pune-natraj-bhel",
+      "dishId": "pani-puri",
+      "cityId": "pune",
+      "signatureItem": "Ragda pani puri",
+      "why": "Said to do some of the best ragda pani puri in the city.",
+      "evidence": [
+        {
+          "id": "ev-20261205-12",
+          "type": "blog",
+          "url": "https://lbb.in/pune/best-pani-puris-in-pune/",
+          "title": "LBB Pune: It's Snack Time, We've Found The Best Pani Puri In Pune",
+          "summary": "Per search summary: Natraj Bhel & Chaat House, Viman Nagar, said to serve some of the best ragda pani puri in Pune. (Page-level attribution unconfirmed: the summary drew on several pages.)",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    },
+    {
+      "id": "pune-kalyan-bhel__pani-puri",
+      "restaurantId": "pune-kalyan-bhel",
+      "dishId": "pani-puri",
+      "cityId": "pune",
+      "signatureItem": "Pani puri",
+      "why": "An old favourite; one visitor put its pani puri first on their list.",
+      "evidence": [
+        {
+          "id": "ev-20261205-13",
+          "type": "blog",
+          "url": "https://lbb.in/delhi/craving-for-some-best-dosas-and-panipuris-kalyan-bhel-is-the-place-to-head-to-15db81",
+          "title": "LBB: Dosas, Pani Puri And More, Kalyan Bhel Is The Old Favourite",
+          "summary": "Per search summary: A visitor found Kalyan Bhel's pani puris excellent and put them first on their list.",
+          "sentiment": "positive",
+          "dishSpecific": true,
+          "local": false,
+          "capturedOn": "2026-12-05",
+          "verified": false
+        }
+      ],
+      "pinnedRank": null,
+      "updatedOn": "2026-12-05"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Cream Craver",
+      "area": "Cantonment",
+      "note": "Noted for mineral water and hygiene rather than taste.",
+      "source": "https://www.thehosteller.com/blogs/must-try-street-foods-pune"
+    },
+    {
+      "name": "Devnarayan Pani Puri Centre",
+      "area": "Bavdhan",
+      "note": "Six flavours for INR 20 at the time of writing; no opinion on taste found.",
+      "source": "https://lbb.in/pune/flavoured-pani-puri-in-pune"
+    }
+  ]
+}

@@ -9,7 +9,7 @@ const place = (id: string): Restaurant => ({
 let n = 0;
 const ev = (p: Partial<Evidence>): Evidence => ({
   id: `e${n++}`, type: "reddit", url: `https://www.reddit.com/r/pune/comments/${n}`, title: "t", summary: "s",
-  sentiment: "positive", dishSpecific: true, local: true, capturedOn: "2026-11-01", verified: true, ...p,
+  sentiment: "positive", dishSpecific: true, local: true, capturedOn: "2026-11-01", publishedOn: "2026-11-01", verified: true, ...p,
 });
 const listing = (rid: string, evidence: Evidence[], pinnedRank: number | null = null): DishListing => ({
   id: `${rid}__x`, restaurantId: rid, dishId: "x", cityId: "pune", signatureItem: "x", why: "x", evidence, pinnedRank, updatedOn: "2026-12-05",
@@ -62,15 +62,28 @@ describe("FoOdLY ranking", () => {
     expect(r.find((x) => x.restaurant.id === "g")!.label.id).toBe("hidden-gem");
   });
 
+  it("needs two sources before calling anything Underrated", () => {
+    const one = listing("u", [ev({ type: "blog", url: "https://blog.example.com/x", publishedOn: "2019-01-01" })]);
+    const big = listing("b", Array.from({ length: 5 }, (_, i) => ev({ url: `https://www.reddit.com/r/x${i}/c`, local: false })));
+    const r = rankListings([one, big], [place("u"), place("b")], undefined, NOW);
+    expect(r.find((x) => x.restaurant.id === "u")!.label.id).not.toBe("underrated");
+  });
+
   it("applies editor pins and marks them", () => {
     const r = rankListings([listing("a", [ev({}), ev({})]), listing("b", [], 1)], [place("a"), place("b")], undefined, NOW);
     expect(r[0].restaurant.id).toBe("b");
     expect(r[0].pinned).toBe(true);
   });
 
+  it("does not treat undated external sources as fresh", () => {
+    const undated = computeSignals([ev({ publishedOn: undefined })], undefined, NOW);
+    const recent = computeSignals([ev({ publishedOn: "2026-10-01" })], undefined, NOW);
+    expect(undated.signals.dishSpecific).toBeLessThan(recent.signals.dishSpecific);
+  });
+
   it("lets old evidence fade", () => {
-    const fresh = computeSignals([ev({ capturedOn: "2026-11-01" })], undefined, NOW);
-    const old = computeSignals([ev({ capturedOn: "2020-01-01" })], undefined, NOW);
+    const fresh = computeSignals([ev({ publishedOn: "2026-11-01" })], undefined, NOW);
+    const old = computeSignals([ev({ publishedOn: "2020-01-01" })], undefined, NOW);
     expect(old.signals.dishSpecific).toBeLessThan(fresh.signals.dishSpecific);
   });
 });

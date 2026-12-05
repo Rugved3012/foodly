@@ -203,6 +203,28 @@ const listings = picks.map(([restaurantId, dishId, signatureItem, why, strength]
   };
 });
 
+// Merge researched boards (research/<city>/<dish>.json). Research wins over the editorial seed.
+import { readdirSync, readFileSync } from "node:fs";
+const RESEARCH = path.join(process.cwd(), "research");
+if (existsSync(RESEARCH)) {
+  for (const c of readdirSync(RESEARCH)) {
+    for (const f of readdirSync(path.join(RESEARCH, c)).filter((x) => x.endsWith(".json"))) {
+      const r = JSON.parse(readFileSync(path.join(RESEARCH, c, f), "utf8"));
+      for (const p of r.restaurants ?? []) {
+        const i = restaurants.findIndex((x) => x.id === p.id);
+        if (i === -1) restaurants.push(p);
+        else restaurants[i] = { ...restaurants[i], ...p };
+      }
+      for (const l of r.listings ?? []) {
+        const i = listings.findIndex((x) => x.id === l.id);
+        if (i === -1) listings.push(l);
+        else listings[i] = l;
+      }
+      console.log(`Merged research ${c}/${f}: ${r.listings?.length ?? 0} listings, ${r.leads?.length ?? 0} open leads`);
+    }
+  }
+}
+
 const out = (f, v) => writeFileSync(path.join(DIR, f), JSON.stringify(v, null, 2) + "\n");
 out("cities.json", cities);
 out("dishes.json", dishes);

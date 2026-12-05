@@ -790,5 +790,190 @@
     ],
     "pinnedRank": null,
     "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-tawa-street__butter-chicken",
+    "restaurantId": "pune-tawa-street",
+    "dishId": "butter-chicken",
+    "cityId": "pune",
+    "signatureItem": "Dilli-style butter chicken with naan",
+    "why": "The name that comes up most across Pune butter chicken round-ups: Delhi-style, and singled out by more than one writer.",
+    "evidence": [
+      {
+        "id": "tawa-lbb-2020-list",
+        "type": "blog",
+        "url": "https://lbb.in/pune/best-butter-chicken-in-pune",
+        "title": "LBB Pune: 'We Can't Wait To Try These Creamiest Of Butter Chickens In Pune Post Lockdown'",
+        "summary": "Per search summary: lists Tawa Street's 'Dilli ka butter chicken' (about ₹190 at the time) and suggests pairing it with hot naan.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2020-01-01",
+        "verified": false
+      },
+      {
+        "id": "tawa-lbb-epic",
+        "type": "blog",
+        "url": "https://lbb.in/delhi/butter-chicken-mutton-galauti-tangri-09e5ec",
+        "title": "LBB: 'Here's Where I Found The Most Epic Butter Chicken In Pune'",
+        "summary": "Per search summary: a first-person write-up naming Tawa Street's butter chicken as a must-try, alongside its mutton galauti and tangri chicken.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "tawa-curlytales-2019",
+        "type": "blog",
+        "url": "https://curlytales.com/best-butter-chicken-places-in-pune/amp/",
+        "title": "Curly Tales: '9 Best Butter Chicken Places In Pune For 2019'",
+        "summary": "Per search summary: says Tawa Street is regarded by many Pune locals as serving the city's best butter chicken (a second-hand claim).",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2019-01-01",
+        "verified": false
+      },
+      {
+        "id": "tawa-yappe",
+        "type": "blog",
+        "url": "https://yappe.in/maharashtra/pune/tawa-street/354239",
+        "title": "Yappe listing: Tawa Street, Viman Nagar",
+        "summary": "Per search summary: aggregated reviews are mixed (about 3.7/5); some say it gets crowded and service is slow, others praise the food and staff. Address differs from LBB's, so verify the current location.",
+        "sentiment": "mixed",
+        "dishSpecific": false,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-delhi-kitchen__butter-chicken",
+    "restaurantId": "pune-delhi-kitchen",
+    "dishId": "butter-chicken",
+    "cityId": "pune",
+    "signatureItem": "Butter chicken",
+    "why": "Aundh Punjabi spot that a Pune round-up calls out for its butter chicken at friendly prices.",
+    "evidence": [
+      {
+        "id": "dk-lbb-2020-list",
+        "type": "blog",
+        "url": "https://lbb.in/pune/best-butter-chicken-in-pune",
+        "title": "LBB Pune: 'We Can't Wait To Try These Creamiest Of Butter Chickens In Pune Post Lockdown'",
+        "summary": "Per search summary: describes Delhi Kitchen as known for Punjabi dishes, especially butter chicken, at affordable prices.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2020-01-01",
+        "verified": false
+      },
+      {
+        "id": "dk-eazydiner",
+        "type": "blog",
+        "url": "https://www.eazydiner.com/pune/delhi-kitchen-aundh-pune-500130/menu",
+        "title": "EazyDiner listing: Delhi Kitchen, Aundh",
+        "summary": "Per search summary: lists about ₹600 for two, with butter chicken as its one recommended dish (by very few diners). The page also raises a 'pure veg?' question, so confirm the menu still has chicken.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-goila-butter-chicken__butter-chicken",
+    "restaurantId": "pune-goila-butter-chicken",
+    "dishId": "butter-chicken",
+    "cityId": "pune",
+    "signatureItem": "Signature smoky butter chicken",
+    "why": "Butter-chicken specialist brand with several Pune delivery kitchens. Opinions are split: some love the smoky gravy, others find it pricey or flat.",
+    "evidence": [
+      {
+        "id": "goila-wanderlog",
+        "type": "blog",
+        "url": "https://wanderlog.com/place/details/12158164/goila-butter-chicken",
+        "title": "Wanderlog reviews: Goila Butter Chicken, Kothrud",
+        "summary": "Per search summary: reviews are mixed. Some call the butter chicken really nice, smoky and spicy; others say it is smokier than expected, a bit pricey, or good quality but lacking taste.",
+        "sentiment": "mixed",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      },
+      {
+        "id": "goila-lbb-delivery",
+        "type": "blog",
+        "url": "https://lbb.in/pune/goila-butter-chicken-food-delivery-service-pune",
+        "title": "LBB Pune: Goila Butter Chicken delivery in Pune",
+        "summary": "Per search summary: covers the brand's arrival in Pune; the Baner outlet is a kitchen that delivers across the city (so mostly not a dine-in spot).",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-cafe-goodluck__butter-chicken",
+    "restaurantId": "pune-cafe-goodluck",
+    "dishId": "butter-chicken",
+    "cityId": "pune",
+    "signatureItem": "Butter chicken",
+    "why": "Deccan's old Irani café, included in a 2019 butter chicken round-up. One source so far.",
+    "evidence": [
+      {
+        "id": "goodluck-curlytales-2019",
+        "type": "blog",
+        "url": "https://curlytales.com/best-butter-chicken-places-in-pune/amp/",
+        "title": "Curly Tales: '9 Best Butter Chicken Places In Pune For 2019'",
+        "summary": "Per search summary: includes Cafe Goodluck (Deccan Gymkhana) in its list of nine butter chicken places.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2019-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-nawab-asia__butter-chicken",
+    "restaurantId": "pune-nawab-asia",
+    "dishId": "butter-chicken",
+    "cityId": "pune",
+    "signatureItem": "Butter chicken",
+    "why": "Multi-outlet Mughlai name, included in a 2019 butter chicken round-up. One source so far.",
+    "evidence": [
+      {
+        "id": "nawab-curlytales-2019",
+        "type": "blog",
+        "url": "https://curlytales.com/best-butter-chicken-places-in-pune/amp/",
+        "title": "Curly Tales: '9 Best Butter Chicken Places In Pune For 2019'",
+        "summary": "Per search summary: includes Nawab Asia (multiple outlets) in its list of nine butter chicken places.",
+        "sentiment": "positive",
+        "dishSpecific": true,
+        "local": false,
+        "capturedOn": "2026-12-05",
+        "publishedOn": "2019-01-01",
+        "verified": false
+      }
+    ],
+    "pinnedRank": null,
+    "updatedOn": "2026-12-05"
   }
 ]

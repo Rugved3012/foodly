@@ -739,5 +739,99 @@
     ],
     "researchStatus": "needs-research",
     "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-tawa-street",
+    "name": "Tawa Street",
+    "cityId": "pune",
+    "area": "Viman Nagar",
+    "mapsQuery": "Tawa Street, Viman Nagar, Pune",
+    "kind": "restaurant",
+    "crowd": {
+      "level": "packed",
+      "basis": "editorial-estimate",
+      "note": "Listing reviews describe it as crowded for its small size, with slow service at times (unverified)."
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "north-indian",
+      "delhi-style"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-delhi-kitchen",
+    "name": "Delhi Kitchen",
+    "cityId": "pune",
+    "area": "Aundh (DP Road)",
+    "mapsQuery": "Delhi Kitchen, DP Road, Aundh, Pune",
+    "kind": "restaurant",
+    "costForTwo": {
+      "min": 500,
+      "max": 700,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "punjabi"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-goila-butter-chicken",
+    "name": "Goila Butter Chicken",
+    "cityId": "pune",
+    "area": "Delivery kitchens (Kothrud, Baner, Kharadi, Wakad, NIBM)",
+    "mapsQuery": "Goila Butter Chicken, Pune",
+    "kind": "restaurant",
+    "costForTwo": {
+      "min": 400,
+      "max": 600,
+      "currency": "INR",
+      "basis": "editorial-estimate"
+    },
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "chain",
+      "delivery"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-cafe-goodluck",
+    "name": "Cafe Goodluck",
+    "cityId": "pune",
+    "area": "Deccan Gymkhana",
+    "mapsQuery": "Cafe Goodluck, Deccan Gymkhana, Pune",
+    "kind": "cafe",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "irani-cafe",
+      "heritage"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
+  },
+  {
+    "id": "pune-nawab-asia",
+    "name": "Nawab Asia",
+    "cityId": "pune",
+    "mapsQuery": "Nawab Asia, Pune",
+    "kind": "restaurant",
+    "socials": [],
+    "photos": [],
+    "tags": [
+      "mughlai"
+    ],
+    "researchStatus": "needs-research",
+    "updatedOn": "2026-12-05"
   }
 ]

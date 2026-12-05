@@ -44,7 +44,10 @@ function sat(x: number, saturation: number) {
 }
 
 function recency(e: Evidence, cfg: RankingConfig, now: number) {
-  const age = Math.max(0, (now - new Date(e.capturedOn).getTime()) / DAY);
+  // External sources with no known publication date get an "unknown age" weight,
+  // so missing metadata can't make old pages look fresh.
+  if (!e.publishedOn && EXTERNAL.includes(e.type)) return 0.5;
+  const age = Math.max(0, (now - new Date(e.publishedOn ?? e.capturedOn).getTime()) / DAY);
   return Math.pow(0.5, age / cfg.halfLifeDays);
 }
 
@@ -159,7 +162,8 @@ function chooseLabel(r: Omit<RankedListing, "label">, median: number): RankLabel
       provisional,
     };
   }
-  if (s.consistency >= 0.8 && r.score < median) {
+  // "Fewer mentions, all glowing" only means something with at least two independent voices.
+  if (s.consistency >= 0.8 && r.score < median && r.evidenceCounts.external + r.evidenceCounts.community >= 2) {
     return {
       id: "underrated",
       title: "Underrated Pick",

@@ -67,8 +67,10 @@ export function RankBoard({ ranked, dish, cityId }: { ranked: RankedListing[]; d
         <div className="sticker-sm flex gap-3 bg-mustard/20 p-3 text-sm">
           <span className="text-xl">🧪</span>
           <p>
-            <b>Provisional board.</b> These spots are editorial starting points: no Reddit threads, reels or blogs have been
-            verified and attached yet, so positions can change a lot as evidence comes in.{" "}
+            <b>Provisional board.</b>{" "}
+            {ranked.some((r) => r.evidenceCounts.external > 0)
+              ? `Linked sources are attached (${ranked.reduce((a, r) => a + r.evidenceCounts.external, 0)} so far) but a human hasn't verified them yet, and no Reddit threads are in. Expect positions to move.`
+              : "These spots are editorial starting points: no Reddit threads, reels or blogs have been attached yet, so positions can change a lot as evidence comes in."}{" "}
             <Link href="/how-we-rank" className="font-bold underline">
               How ranking works
             </Link>
@@ -203,7 +205,7 @@ function Receipts({ r }: { r: RankedListing }) {
                       e.title
                     )}{" "}
                     <span className="font-mono text-[10px] uppercase text-ink-soft">
-                      {e.type} · {e.verified ? "verified" : "unverified"} · {e.capturedOn}
+                      {e.type} · {e.verified ? "verified" : "unverified"} · {e.publishedOn ? `published ${e.publishedOn.slice(0, 4)}` : e.capturedOn}
                     </span>
                   </div>
                   <p className="text-xs text-ink-soft">{e.summary}</p>

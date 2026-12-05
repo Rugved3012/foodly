@@ -48,6 +48,7 @@ export const EvidenceSchema = z
     local: z.boolean(),
     editorialStrength: z.number().int().min(1).max(5).optional(),
     capturedOn: date,
+    publishedOn: date.optional(),
     verified: z.boolean(),
   })
   .refine((e) => ["editorial", "community"].includes(e.type) || !!e.url, { message: "External evidence needs a source URL", path: ["url"] })

@@ -128,7 +128,9 @@ export interface Evidence {
   local: boolean;
   /** Editorial strength 1..5, only for type "editorial". */
   editorialStrength?: number;
-  capturedOn: string; // ISO date
+  capturedOn: string; // ISO date we collected it
+  /** When the source itself was published (year-only dates are stored as YYYY-01-01). Drives recency. */
+  publishedOn?: string;
   /** A human checked the URL and the summary. */
   verified: boolean;
 }

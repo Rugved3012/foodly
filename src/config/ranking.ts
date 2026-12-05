@@ -37,7 +37,7 @@ export const DEFAULT_RANKING: RankingConfig = {
   },
   editorialFactor: 0.35,
   unverifiedFactor: 0.5,
-  halfLifeDays: 540,
+  halfLifeDays: 1095, // 3 years: kitchens change, but not every season
   saturation: 6,
   confidence: { high: 0.7, medium: 0.4 },
 };

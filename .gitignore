@@ -42,3 +42,4 @@ next-env.d.ts
 
 # research output
 data/research-queue.json
+!.env.example

@@ -3,6 +3,7 @@ import { Bricolage_Grotesque, DM_Sans, Space_Mono } from "next/font/google";
 import Link from "next/link";
 import "./globals.css";
 import { Nav } from "@/components/Nav";
+import { VisitCounter } from "@/components/VisitCounter";
 
 const bricolage = Bricolage_Grotesque({ variable: "--font-bricolage", subsets: ["latin"], weight: ["500", "700", "800"] });
 const dmSans = DM_Sans({ variable: "--font-dm-sans", subsets: ["latin"] });
@@ -36,6 +37,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body className="flex min-h-full flex-col">
+        <VisitCounter />
         <Nav />
         <main className="flex-1 pb-28 md:pb-12">{children}</main>
         <footer className="border-t-[3px] border-line bg-surface-2 px-4 py-8 pb-28 text-sm md:pb-8">
